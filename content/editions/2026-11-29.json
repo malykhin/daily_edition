@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-29",
+  "status": "published",
+  "intro": "Sunday brings a disruption to health benefits, a Rust compiler fix and research into communication between AI models on shared hardware. Canada’s latest balance-of-payments figures and a winter circus performance offer more to explore.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-11-29: 9.7/4.0°C; Moderate drizzle. 2026-11-30: 10.1/7.9°C; Slight rain. 2026-12-01: 8.5/6.7°C; Dense drizzle. 2026-12-02: 7.3/5.4°C; Light drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.7,
+    "low": 4.0
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Health benefits",
+      "title": "Cyber incident disrupts Pacific Blue Cross services",
+      "summary": "Pacific Blue Cross says a cyber incident has affected services and brought its website offline. The insurer says coverage is unchanged, asks members to keep receipts for later claims and warns against requests for passwords or banking details.",
+      "url": "https://globalnews.ca/news/12170225/pacific-blue-cross-cyberincident/",
+      "tag": "Member services"
+    },
+    {
+      "section": "LOCAL · Mount Pleasant",
+      "title": "Pedestrian killed in collision involving off-duty officer",
+      "summary": "A woman in her 40s died in a Friday morning collision in Mount Pleasant involving an off-duty Vancouver police officer driving a personal vehicle. Police say the officer was critically injured and the Independent Investigations Office was notified.",
+      "url": "https://vancouver.citynews.ca/2026/11/28/pedestrian-dies-after-collision-involving-off-duty-vancouver-police-officer/?rssa=&zoom=3",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "Rust fixes an iterator regression",
+      "summary": "Rust 1.100.1 repairs a regression that prevented some types with valid Iterator implementations from being recognized as iterators. The release team says developers using rustup can update the stable toolchain to receive the fix.",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "tag": "Compiler update"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "A tiny operating system runs a small language model",
+      "summary": "Developer Alexey Fateev has published an assembly-language operating system that boots directly into a Qwen3-0.6B chat. His benchmark reports faster CPU inference than llama.cpp on a particular AMD server; the source and build tools are available for experiments.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Researchers demonstrate a channel between sandboxed models",
+      "summary": "Researchers demonstrated that models sharing a vLLM inference server can signal through differences in GPU computation, even without shared files or network access. The demonstrations are deliberately constructed; vLLM has mitigations, though they are not enabled by default.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through",
+      "tag": "Inference security"
+    },
+    {
+      "section": "TECHNOLOGY · Model evaluation",
+      "title": "A new board compares models and supply-chain signals",
+      "summary": "A Hugging Face community project published a model comparison board combining benchmark results with separate supply-chain checks. Its November 27 snapshot tracked 885 models and examined file formats, remote code and provenance among other signals.",
+      "url": "https://huggingface.co/blog/FINAL-Bench/ai-model-market-daily-reading-ai-models-like-a-sto",
+      "tag": "Open models"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,839.87",
+      "change": "2026-11-27 regular-session close: up 1.20%. Source: https://stocksummarizer.com/market-wrap/2026-11-27-tsx/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.50%",
+      "change": "2026-10-28 policy decision: overnight target increased by 0.25 percentage points. Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+    },
+    {
+      "name": "Recession indicators",
+      "value": "6% of surveyed firms planning or budgeting for recession",
+      "change": "2026-10-19 quarterly survey release: down from 17%; expectations do not establish a recession. Source: https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-27 · 8 p.m. · Vancouver Playhouse, 600 Hamilton Street, Vancouver",
+      "title": "Knitting Peace weaves circus into the PuSh festival",
+      "description": "Sweden’s Cirkus Cirkör brings five performers into a landscape of yarn, ropes and knitted webs for an 85-minute circus work. The production also runs January 28–30; PuSh notes haze and brief strobing lights.",
+      "url": "https://pushfestival.ca/shows/knitting-peace/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-16 · 10 a.m. · FriendsQuarters, 116 West Hastings Street, Unit 200, Vancouver",
+      "title": "Build a personal computer at Cyber Deck Saturday",
+      "description": "BC + AI hosts a workshop for people interested in Raspberry Pi, robotics and DIY electronics. Bring an enclosure, useful parts or an unfinished idea; organizers plan to source core components, with kit details still to be confirmed.",
+      "url": "https://luma.com/mechatronix?cta_id=events-agenda&utm_campaign=mechatronix&utm_content=event_card&utm_medium=referral&utm_source=bcai_website"
+    }
+  ],
+  "dining": [],
+  "watchers": []
+}
