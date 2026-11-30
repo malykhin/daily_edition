@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "status": "published",
+  "intro": "Monday brings another coastal flood risk, a change in Metro Vancouver’s leadership and a fresh reading on Canadian vacancies. Friday’s market close, a theatre production, an AI gathering and a Gastown dinner offer more to plan around.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-11-30: 10.0/6.4°C; Moderate rain. 2026-12-01: 8.6/4.2°C; Light drizzle. 2026-12-02: 7.8/3.6°C; Light drizzle. 2026-12-03: 6.8/4.8°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 10.0,
+    "low": 6.4
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Coastal flooding",
+      "title": "Delta prepares for another high tide",
+      "summary": "Delta says low-lying areas including Beach Grove, Boundary Bay and Westham Island face a continued risk of flooding, with high tide expected around noon Monday. Residents can report flooding through DeltaConnect or by calling 604-946-4141.",
+      "url": "https://www.delta.ca/community-culture/happening-delta/news/flood-preparedness-high-water-levels-expected-beach-grove",
+      "tag": "Flood preparedness"
+    },
+    {
+      "section": "LOCAL · Regional government",
+      "title": "Metro Vancouver elects a new board chair",
+      "summary": "City of North Vancouver Mayor Linda Buchanan has been elected chair of Metro Vancouver’s board, with Coquitlam Mayor Craig Hodge as vice-chair. The leadership change comes as the provincial government has pledged to reduce the regional board’s size.",
+      "url": "https://globalnews.ca/news/12168925/board-of-metro-vancouver-elects-new-chair/",
+      "tag": "Metro Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Open models",
+      "title": "Lookers releases image-language models",
+      "summary": "AbstractPowered has published Lookers v1.2, a collection of 15 vision-language models trained to produce captions, prompts and other written interpretations of images. The project provides model files, run instructions and training records for developers to explore.",
+      "url": "https://huggingface.co/blog/AbstractPowered/lookers-v1-2",
+      "tag": "Open models"
+    },
+    {
+      "section": "ECONOMY · Employment",
+      "title": "Retail vacancies rose in September",
+      "summary": "Statistics Canada says retail trade job vacancies rose by 5,500 in September, an 11% increase from August. Average weekly earnings across the economy rose 0.5% during the month and were 3.3% higher than a year earlier.",
+      "url": "https://www.statcan.gc.ca/o1/en/plus/9415-weekly-review-november-23-27-2026",
+      "tag": "Labour market"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,839.87",
+      "change": "2026-11-27 regular-session close: up 1.20%. Source: https://stocksummarizer.com/market-wrap/2026-11-27-tsx/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.50%",
+      "change": "2026-10-28 policy decision: overnight target rose 0.25 percentage points. Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "October: 3.1% year over year",
+      "change": "2026-11-16 monthly CPI release: annual inflation matched September’s rate. Source: https://vancouver.citynews.ca/2026/11/16/inflation-october-canada-cost-of-living/"
+    },
+    {
+      "name": "Recession indicators",
+      "value": "6% of surveyed firms planning or budgeting for recession",
+      "change": "2026-10-19 quarterly survey release: down from 17%; expectations alone do not establish a recession. Source: https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-04 · 7:30 p.m. · Vancouver Playhouse, 600 Hamilton Street, Vancouver",
+      "title": "A Peruvian ensemble reimagines Hamlet at PuSh",
+      "description": "Teatro La Plaza brings an adaptation in which eight actors with Down syndrome weave Shakespeare’s play together with their own experiences. The 90-minute production also runs February 5 and 6; tickets are available through the festival.",
+      "url": "https://pushfestival.ca/shows/hamlet/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2026-12-16 · 6 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI adds predictions to its December gathering",
+      "description": "BC + AI’s community meetup will feature Morten Rand-Hendriksen’s predictions for AI in 2027 and the BC + AI ecosystem awards. Doors open at 6 p.m., with the program beginning at 7.",
+      "url": "https://luma.com/dec-vanai"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · L’Abattoir, Gastown, Vancouver",
+      "title": "L’Abattoir plans a New Year’s Eve dinner",
+      "description": "The Gastown restaurant has posted a New Year’s Eve menu with optional pairings. Reservations are prepaid; cancellations are permitted until noon on December 16, less a processing fee, and dietary restrictions may be accommodated with advance notice.",
+      "url": "https://www.labattoir.ca/upcomingdinners"
+    }
+  ],
+  "watchers": []
+}
