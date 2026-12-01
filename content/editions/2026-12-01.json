@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-01",
+  "status": "published",
+  "intro": "December opens with a coastal flooding advisory and a review of BC’s finances. GitHub has changes for app developers, Anthropic is delaying model training, and a ballroom event and holiday omakase offer reasons to plan ahead.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-01: 8/5°C; Slight rain. 2026-12-02: 7/5°C; Light drizzle. 2026-12-03: 7/5°C; Light drizzle. 2026-12-04: 6/2°C; Overcast. Source: https://www.weatherworld.com/14dayweather/ca/bc/vancouver.html",
+    "high": 8,
+    "low": 5
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Coastal conditions",
+      "title": "High tide brings another coastal flood risk",
+      "summary": "Environment Canada says storm surge and high tides could cause minor flooding along exposed shorelines in western Metro Vancouver between 11 a.m. and 2 p.m. today. People in low-lying coastal areas should monitor local alerts.",
+      "url": "https://weather.gc.ca/en/location/index.html?coords=49.278,-123.134",
+      "tag": "Waterfront"
+    },
+    {
+      "section": "LOCAL · Provincial finances",
+      "title": "BC appoints a panel to review its finances",
+      "summary": "Former finance minister Gary Collins will chair a panel examining BC’s deficits, debt and public spending. The province says its recommendations will inform Budget 2027 and be released publicly, including advice on a long-term path to balanced budgets.",
+      "url": "https://news.gov.bc.ca/releases/2026PREM0039-001156",
+      "tag": "Budget 2027"
+    },
+    {
+      "section": "LOCAL · Transportation",
+      "title": "Councillor proposes a wider protected bike network",
+      "summary": "Vancouver councillor Lucy Maloney has proposed 100 kilometres of new and renewed protected bike lanes, including a route on Broadway. The motion is scheduled for council consideration on December 2; it does not itself authorize construction.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-11-30.html",
+      "tag": "City council"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "GitHub sets a deadline for OAuth callback changes",
+      "summary": "Starting February 1, GitHub will reject OAuth authorization requests whose redirect URI contains a URL fragment. Developers with affected GitHub Apps or OAuth apps should remove fragments from callback URLs to prevent authorization failures.",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+      "tag": "Action by February 1"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Copilot for JetBrains gains more agent options",
+      "summary": "GitHub has updated Copilot for JetBrains with automation, additional model choices and expanded change review. Developers can configure Microsoft Foundry and Azure OpenAI models for the agent and select a thinking effort.",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Organization settings",
+      "title": "GitHub fixes Code Quality enablement bugs",
+      "summary": "GitHub says it fixed bugs that prevented organization-level Code Quality settings from applying consistently across repositories. The problems could leave the service running and generating charges after disablement, or stop it running where enabled.",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "ECONOMY · Markets",
+      "title": "Toronto stocks close November with a gain",
+      "summary": "The S&P/TSX Composite rose 110.94 points Monday as gains in utilities and technology helped lift the index. Statistics Canada also reported that real GDP grew 0.5% in the third quarter, supported by domestic demand.",
+      "url": "https://www.baystreet.ca/marketupdates/15578/TSX-Hikes-to-End-November",
+      "tag": "Monday close"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,950.81",
+      "change": "2026-11-30 regular-session close: up 0.32%. Source: https://www.baystreet.ca/marketupdates/15578/TSX-Hikes-to-End-November"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.50%",
+      "change": "2026-10-28 policy decision: overnight target increased by 0.25 percentage points. Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+    },
+    {
+      "name": "Recession indicators",
+      "value": "6% of surveyed firms planning or budgeting for recession",
+      "change": "2026-10-19 quarterly survey release: down from 17%; expectations alone do not establish a recession. Source: https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-05 · 4 p.m. · The Birdhouse, 44 West 4th Avenue, Vancouver",
+      "title": "Black Futures Kiki Ball comes to PuSh",
+      "description": "The Birdhouse hosts an Afrofuturist ballroom event celebrating Black imagination across generations and the diaspora. The ball runs from 4 to 9:30 p.m.; a free PuSh festival after-party follows at 10 p.m.",
+      "url": "https://www.eventbrite.ca/e/the-black-futures-kiki-ball-tickets-2005044133979?aff=oddtdtcreator&keep_tld=true"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2026-12-16 · Northeastern University Vancouver, downtown Vancouver",
+      "title": "Grok Bot meetup brings builders together",
+      "description": "The gathering includes an introduction to Grok Bot, lightning demos, questions and networking. Organizers say attendees need a valid check-in code; register to receive the exact downtown campus location.",
+      "url": "https://luma.com/spacexai-m6af"
+    }
+  ],
+  "dining": [],
+  "watchers": []
+}
