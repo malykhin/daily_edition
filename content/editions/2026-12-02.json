@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-02",
+  "status": "published",
+  "intro": "BC has chosen an engineer for its Massey crossing review, while new open AI tools offer researchers ways to build and test agents. Tuesday’s market close and winter performances offer more to explore.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-02: 7.7/3.7°C; Moderate drizzle. 2026-12-03: 8.1/5.5°C; Dense drizzle. 2026-12-04: 7.4/5.0°C; Overcast. 2026-12-05: 7.7/4.2°C; Overcast. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.7,
+    "low": 3.7
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transportation",
+      "title": "BC awards Massey crossing engineering contract",
+      "summary": "BC has directly awarded COWI North America a four-year engineering contract to support its review of George Massey crossing options. Other engineering firms have until December 9 to challenge the award; the ministry cites COWI’s tunnel and bridge design experience.",
+      "url": "https://vancouver604.ca/news/2026-12-01/bc-government-directly-awards-engineering-contract-for-massey",
+      "tag": "Massey crossing"
+    },
+    {
+      "section": "TECHNOLOGY · Research agents",
+      "title": "Allen Institute releases a research agent and training tools",
+      "summary": "The Allen Institute for AI released DR Tulu 2, a four-billion-parameter research agent, alongside DR-Anything, a framework for creating simulated training environments. Researchers can download the model, training data and code to investigate or adapt the approach.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "tag": "Open research"
+    },
+    {
+      "section": "TECHNOLOGY · Agent tools",
+      "title": "IBM describes configuration options for CUGA",
+      "summary": "IBM Research describes CUGA settings for native function calling, tool selection and structured final answers, informed by tests on the VAKRA benchmark. The options give developers more control over agents that choose among APIs and use results across multiple steps.",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · AI infrastructure",
+      "title": "Amazon publishes weights for its Ergo model",
+      "summary": "Amazon Frontier Model Research released Ergo weights under its open-weights licence. The model card describes a mixture-of-experts system with 1.1 trillion total parameters and 55 billion active per token, making the release principally relevant to teams with substantial computing capacity.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo-bf16",
+      "tag": "Model release"
+    },
+    {
+      "section": "TECHNOLOGY · Open data",
+      "title": "Hugging Face surveys the open AI ecosystem",
+      "summary": "Hugging Face’s fall review examines the growth of open models and datasets alongside questions about AI sovereignty. The platform says it passed 1.1 million datasets in May, illustrating the growing volume of material available to researchers and developers.",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "tag": "Open source"
+    },
+    {
+      "section": "ECONOMY · Markets",
+      "title": "Chip shares help lift Wall Street",
+      "summary": "The S&P 500 gained 0.81% Tuesday, while the Nasdaq Composite rose 1.31%. Semiconductor stocks including Micron and Broadcom advanced, giving technology investors a strong start to December even as the 10-year Treasury yield moved above 5%.",
+      "url": "https://www.metatradingclub.com/close-recap-dec-1-2026-chip-stocks-10-year-yield-5-percent/",
+      "tag": "Tuesday close"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,991.76",
+      "change": "2026-12-01 regular-session close: up 0.12%. Source: https://stocksummarizer.com/market-wrap/2026-12-01-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,404.20",
+      "change": "2026-12-01 regular-session close: up 0.81%. Source: https://www.metatradingclub.com/close-recap-dec-1-2026-chip-stocks-10-year-yield-5-percent/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,800.05",
+      "change": "2026-12-01 regular-session close: up 1.31%. Source: https://www.metatradingclub.com/close-recap-dec-1-2026-chip-stocks-10-year-yield-5-percent/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.50%",
+      "change": "2026-10-28 policy decision: target raised 0.25 percentage points. Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+    },
+    {
+      "name": "Recession indicators",
+      "value": "6% of surveyed firms planning or budgeting for recession",
+      "change": "2026-10-19 quarterly survey release: down from 17%; expectations alone do not establish a recession. Source: https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-02 · 7:30 p.m. · Waterfront Theatre, 1412 Cartwright Street, Vancouver",
+      "title": "Last Rites brings physical theatre to PuSh",
+      "description": "Ad Infinitum’s production follows a Deaf man returning to India for his estranged father’s funeral rites. Ramesh Meyyappan performs using physical theatre and sign language; a post-show talkback follows the February 2 performance.",
+      "url": "https://pushfestival.ca/shows/last-rites/"
+    },
+    {
+      "date": "2027-02-02 · 8 p.m. · The Dance Centre, 677 Davie Street, Vancouver",
+      "title": "Impasse explores how Black bodies are seen",
+      "description": "Choreographer Mufutau Yusuf’s duet uses movement and changing visual forms to confront representations of Black bodies. The 60-minute PuSh performance also runs February 3; the festival advises that it contains haze, flashing lights, loud sounds and nudity.",
+      "url": "https://pushfestival.ca/shows/impasse/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-05 · 6:30 p.m. · Parker Street Studios, 1000 Parker Street, Vancouver",
+      "title": "AI Ethical Futures Lab opens a working room",
+      "description": "BC + AI’s public-interest AI lab brings builders, educators, researchers and community members together for discussion and small-group work. Bring a laptop if available and a question or example about AI’s effects on everyday life.",
+      "url": "https://luma.com/aefl-2027-01"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-24 and 2026-12-25 · Botanist, 1038 Canada Place, Vancouver",
+      "title": "Botanist sets a five-course holiday dinner",
+      "description": "Chef Amanda Healey’s Christmas Eve and Christmas Day tasting menu includes scallop, winter truffle linguine and a choice of duck or Arctic char. A wine pairing is included, with a non-alcoholic alternative available; reservations are recommended.",
+      "url": "https://www.fairmontpacificrim.com/events/holiday-dinner-at-botanist/"
+    },
+    {
+      "date": "December 2026 · Le Crocodile, Vancouver",
+      "title": "Le Crocodile brings back holiday lunches",
+      "description": "The French dining room has introduced seasonal dishes and resumed its holiday lunch service for December. It also plans a five-course New Year’s Eve dinner with two seating windows for guests looking further ahead.",
+      "url": "https://goodlifevancouver.com/le-crocodile-holiday-dining-vancouver-2026/"
+    }
+  ],
+  "watchers": []
+}
