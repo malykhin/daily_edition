@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "status": "published",
+  "intro": "Metro Vancouver home sales remain below their seasonal average, while Harbour Air completes an airline purchase. New tools for web agents and speech recognition join a GitHub reporting update, with winter performances and dinners ahead.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-03: 8.9/6.1°C; Slight rain. 2026-12-04: 7.8/2.9°C; Fog. 2026-12-05: 8.1/4.4°C; Overcast. 2026-12-06: 6.8/5.8°C; Light drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 8.9,
+    "low": 6.1
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Housing",
+      "title": "Metro Vancouver home sales stay below average",
+      "summary": "Greater Vancouver REALTORS reports 1,741 residential sales in November, down 5.7% from a year earlier and 23.4% below the 10-year seasonal average. The figures show continued weakness in regional resale activity.",
+      "url": "https://members.gvrealtors.ca/news/GVR-Stats-Package-November-2026.pdf",
+      "tag": "Housing"
+    },
+    {
+      "section": "LOCAL · Aviation",
+      "title": "Harbour Air completes Pacific Coastal purchase",
+      "summary": "Harbour Air says it has completed its purchase of Pacific Coastal Airlines, following an agreement announced in September. The deal brings two BC regional aviation operators under common ownership, with both expected to retain their brands.",
+      "url": "https://vancouver.citynews.ca/2026/12/01/float-plane-operator-harbour-air-completes-purchase-of-pacific-coastal-airlines/",
+      "tag": "Regional travel"
+    },
+    {
+      "section": "TECHNOLOGY · Web agents",
+      "title": "Allen Institute releases MolmoWeb 2",
+      "summary": "The Allen Institute for AI has released MolmoWeb 2, a visual web agent trained with reinforcement learning on live websites. Its model weights, training data and code let researchers examine and adapt the approach.",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "tag": "Open research"
+    },
+    {
+      "section": "TECHNOLOGY · Speech recognition",
+      "title": "Speech leaderboard adds a test for exact values",
+      "summary": "Voice Code Bench has joined Hugging Face’s Open ASR Leaderboard, testing whether speech recognition preserves values such as file paths and command-line flags. Its 300 recorded clips and public scoring code help developers evaluate voice-driven workflows.",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "Ippon runs decision models on Mac hardware",
+      "summary": "Sqwish has open-sourced ippon, a tool for running decision models locally on Mac GPUs using Apple’s MLX framework. It can download supported models from Hugging Face and uses M5 neural accelerators for some operations.",
+      "url": "https://huggingface.co/blog/Sqwish/ippon",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Developer billing",
+      "title": "GitHub adds token counts to its usage API",
+      "summary": "GitHub’s AI credit usage API now returns per-model input, output and cache token counts for eligible users and administrators. The fields generally cover usage from December 1, allowing teams to add the detail to their own dashboards.",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "tag": "Usage reporting"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,408.14",
+      "change": "2026-12-02 regular-session close: up 1.19%. Source: https://www.northgrowth.com/performance/returns/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,401.26",
+      "change": "2026-12-02 regular-session close: down 0.04%. Source: https://finance.yahoo.com/quote/%5ESPX/history/?p=%5ESPX"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,689.01",
+      "change": "2026-12-02 regular-session close: down 0.45%. Source: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.50%",
+      "change": "2026-10-28 policy decision: target raised by 0.25 percentage points. Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+    },
+    {
+      "name": "Recession indicators",
+      "value": "6% of surveyed firms planning or budgeting for recession",
+      "change": "2026-10-19 quarterly survey release: down from 17%; expectations do not establish a recession. Source: https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-25 · 7:30 p.m. · The Dance Centre, 677 Davie Street, Vancouver",
+      "title": "Carrion imagines life after collapse",
+      "description": "Justin Talplacido Shoulder brings a shape-shifting creature and an imagined future ecosystem to PuSh. The 55-minute performance also runs January 26; the festival advises that it contains haze, flashing lights and nudity.",
+      "url": "https://pushfestival.ca/shows/carrion/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2026-12-07 · 6:30 p.m. · The Beaumont Studios, 316 West 5th Avenue, Vancouver",
+      "title": "AI builders gather for a holiday demo night",
+      "description": "AI Builders Guild plans five short community demonstrations followed by networking. Developers and other builders working with local models, agents or AI applications can register to attend the free evening.",
+      "url": "https://luma.com/ekojkmms"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 plans a seven-course New Year’s Eve dinner",
+      "description": "The hotel restaurant has posted a seven-course menu featuring scallop crudo and truffle chestnut cappellacci. Two seating windows begin at 5:30 p.m. and 8 p.m.; the restaurant lists a separate children’s menu.",
+      "url": "https://www.notch8-dining.com/event/new-years-eve/"
+    }
+  ],
+  "watchers": []
+}
