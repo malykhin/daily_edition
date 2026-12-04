@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-04",
+  "status": "published",
+  "intro": "UBC is extending a campus redevelopment review, while BC backs Vancouver’s bid for a defence bank headquarters. New open vision models, Canadian productivity figures and winter plans round out the morning.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-04: 7.8/3.6°C; Fog. 2026-12-05: 8.2/4.2°C; Overcast. 2026-12-06: 7.5/6.1°C; Moderate drizzle. 2026-12-07: 6.8/5.5°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.8,
+    "low": 3.6
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Campus planning",
+      "title": "UBC extends public safety site review",
+      "summary": "UBC has extended the planning timeline for its five-acre public safety site, adding technical work and another round of community engagement in late January. The proposed redevelopment combines housing with police and fire facilities.",
+      "url": "https://planning.ubc.ca/public-safety-site-redevelopment-plan",
+      "tag": "Campus housing"
+    },
+    {
+      "section": "LOCAL · Economic development",
+      "title": "BC backs Vancouver bid for defence bank",
+      "summary": "The province is supporting Vancouver’s application to host the headquarters of the proposed Defence, Security and Resilience Bank. The city has submitted its bid, with backing from Alberta, Saskatchewan and Yukon; a host has yet to be selected.",
+      "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160",
+      "tag": "Vancouver bid"
+    },
+    {
+      "section": "TECHNOLOGY · Spatial AI",
+      "title": "Ai2 releases Molmo 3 for spatial understanding",
+      "summary": "Ai2 has released Molmo 3 vision-language models with training data and code, adding capabilities such as estimating depth and locating objects across views. The 4B and 8B models give researchers tools for studying spatial perception and robotics.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "tag": "Open research"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "VisionPsy2 targets small devices",
+      "summary": "Tether AI Research has released two VisionPsy2 vision-language models with 850 million and 490 million parameters. Quantized weights and deployment scripts support local experiments with image and document understanding on devices using llama.cpp.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "tag": "On-device models"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "GitHub begins blocking some privileged workflows",
+      "summary": "GitHub Actions now blocks pull_request_target workflows by default in affected public repositories unless an applicable policy permits them. Maintainers should check blocked runs and consider a safer event before allowing a workflow that handles untrusted code.",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "tag": "Action for maintainers"
+    },
+    {
+      "section": "TECHNOLOGY · Developer billing",
+      "title": "GitHub sets a retention limit for billing API reports",
+      "summary": "From January 1, GitHub’s billing usage report API endpoints will return only the preceding 24 months of data. Users and organizations that need older records should export them before the change takes effect.",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "tag": "January 1 deadline"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,471.63",
+      "change": "2026-12-03 regular-session close: up 63.49 points. Source: https://vancouver.citynews.ca/2026/12/03/sp-tsx-composite-down-in-late-morning-trading-u-s-stock-markets-mixed/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,405.98",
+      "change": "2026-12-03 regular-session close: up 0.06%. Source: https://www.stl.news/stock-market-closing-report-december-3-2026/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,773.02",
+      "change": "2026-12-03 regular-session close: up 0.34%. Source: https://www.stl.news/stock-market-closing-report-december-3-2026/"
+    }
+  ],
+  "events": [],
+  "meetups": [
+    {
+      "date": "2027-01-13 · 6 p.m. · Coleman Technologies, 20178 96 Avenue, Unit C400, Langley",
+      "title": "Fraser Valley AI meets for practical use cases",
+      "description": "BC + AI’s Fraser Valley gathering brings business owners, builders and curious neighbours together for short local use cases and an open roundtable. The evening runs until 8 p.m.; registration is available through the organizer.",
+      "url": "https://luma.com/fv-ai-2027-01"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Boulevard Kitchen & Oyster Bar, Vancouver",
+      "title": "Boulevard posts its Christmas dinner menu",
+      "description": "Boulevard’s Christmas dinner menu offers a choice at each course, with mains including charcoal-grilled sablefish, lobster gnocchi and Fraser Valley turkey. Dessert choices include pear pavlova and hazelnut milk chocolate crisp.",
+      "url": "https://boulevardvancouver.ca/wp-content/uploads/2026/11/BLVD-Christmas-Day-Dinner-2026.pdf"
+    }
+  ],
+  "watchers": []
+}
