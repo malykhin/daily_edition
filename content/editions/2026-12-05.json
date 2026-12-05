@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-05",
+  "status": "published",
+  "intro": "BC drivers get another year of stable basic insurance rates, while Canada’s unemployment rate falls. New tools for robots, local AI and document processing join Friday’s market close and winter plans in Vancouver.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-05: 9.3/5.9°C; Overcast. 2026-12-06: 7.5/4.7°C; Moderate rain. 2026-12-07: 6.9/5.8°C; Moderate rain. 2026-12-08: 10.9/6.6°C; Slight rain showers. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.3,
+    "low": 5.9
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Insurance",
+      "title": "BC extends basic auto insurance rate freeze",
+      "summary": "BC’s cabinet has ordered ICBC basic insurance rates frozen through March 31, 2028, extending the existing freeze by a year. The order also exempts ICBC from filing its usual general rate application for the coming policy year.",
+      "url": "https://thinkpol.ca/2026/12/04/cabinet-orders-icbc-basic-rates-frozen-until-2028-skipping-this-years-rate-application/",
+      "tag": "Drivers"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Ash compresses a robot model for edge hardware",
+      "summary": "Multiverse Computing has released Ash-Droid and Ash-Libero, smaller versions of the π0.5 robot model. In the team’s tests, both fit on an 8 GB Jetson Orin Nano Super and used roughly half the original model’s memory.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "tag": "Embedded AI"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "Qwen 4 arrives with multimodal inputs",
+      "summary": "Qwen4-35B-A3B accepts text, images and video and is available under the Apache 2.0 licence. Hugging Face describes quantized checkpoints and support in tools including llama.cpp and MLX, giving developers several options for experiments.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "tag": "Open models"
+    },
+    {
+      "section": "TECHNOLOGY · Voice agents",
+      "title": "EVA-Bench adds multilingual voice tests",
+      "summary": "ServiceNow researchers have extended EVA-Bench to cover 213 enterprise scenarios in nine languages. The benchmark examines problems such as recognizing spelled names and numbers, helping developers test voice agents beyond English-only conversations.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "tag": "AI evaluation"
+    },
+    {
+      "section": "TECHNOLOGY · Documents",
+      "title": "Granite Docling adds two document models",
+      "summary": "IBM’s Granite Docling V2 introduces 500-million- and two-billion-parameter models for converting document pages into structured output. Both use the Apache 2.0 licence and can preserve elements such as tables and reading order for search and other applications.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "tag": "Open source"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,458.83",
+      "change": "2026-12-04 regular-session close: down 0.04%. Source: https://stocksummarizer.com/market-wrap/2026-12-04-tsx/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-04 · 8 p.m. · Performance Works, Vancouver",
+      "title": "The Shaggs inspire a PuSh performance",
+      "description": "UK company IN BED WITH MY BROTHER turns the story of outsider rock band The Shaggs into a 70-minute theatrical work about artistic success. Philosophy of the World also plays February 5; tickets are available through PuSh.",
+      "url": "https://pushfestival.ca/shows/philosophy-of-the-world/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-14 · 6:30 p.m. · Multimodal Media Lab, 375 Water Street, Vancouver",
+      "title": "AI Film Club shares works in progress",
+      "description": "Filmmakers and creative technologists gather for short screenings, tool demonstrations and discussions of how projects were made. Bring a clip, an unfinished piece or a production problem to the Gastown session hosted by Kevin Friel.",
+      "url": "https://luma.com/film-club-2027-01"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Botanist, 1038 Canada Place, Vancouver",
+      "title": "Botanist sets its New Year’s Eve tasting menus",
+      "description": "Executive chef Amanda Healey’s four- and six-course menus include dishes such as birch-glazed quail breast and wood-fired Vancouver Island sablefish. Wine and temperance pairings are available, and the restaurant recommends reserving ahead.",
+      "url": "https://www.fairmontpacificrim.com/events/new-years-eve-at-botanist/"
+    },
+    {
+      "date": "2026-12-31 · Dahlia Restaurant & Bar, AZUR Hotel Vancouver",
+      "title": "Dahlia pairs New Year’s dinner with live music",
+      "description": "Dahlia plans a three-course New Year’s Eve dinner with two seating windows and live music. The hotel says prepayment is required; guests at the second seating can continue at Lavantine, subject to availability.",
+      "url": "https://www.azurhotelvancouver.com/festive-offers/"
+    }
+  ],
+  "watchers": []
+}
