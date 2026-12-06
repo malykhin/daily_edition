@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "status": "published",
+  "intro": "Vancouver’s proposed budget puts property taxes in focus, while BC’s police oversight agency seeks witnesses. Security researchers examine AI assistants and Linux, and winter performances, a meetup and New Year’s dinners offer reasons to plan ahead.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-06: 7.3/3.4°C; Moderate rain. 2026-12-07: 9.6/4.7°C; Moderate rain. 2026-12-08: 10.2/7.9°C; Moderate rain. 2026-12-09: 10.7/6.8°C; Moderate rain showers. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.3,
+    "low": 3.4
+  },
+  "stories": [
+    {
+      "section": "LOCAL · City budget",
+      "title": "Vancouver budget proposes a 10.5% tax increase",
+      "summary": "Vancouver’s proposed operating budget includes a 10.5% property-tax increase, including two percentage points for infrastructure renewal. City staff estimate the increase would add about $424 to the annual bill for a median single-family home; council is scheduled to vote December 15.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-12-05.html",
+      "tag": "Budget"
+    },
+    {
+      "section": "LOCAL · Police oversight",
+      "title": "IIO seeks witnesses to Vancouver incident",
+      "summary": "BC’s Independent Investigations Office is seeking witnesses to a December 5 incident involving Vancouver police. Its case record classifies the incident as serious harm and says the investigation is open; the agency has issued a public appeal for information.",
+      "url": "https://iiobc.ca/cases/2026-313/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Cryptography",
+      "title": "AI labs disclose cryptography findings",
+      "summary": "Anthropic and OpenAI say unreleased models helped researchers find weaknesses in some underlying cryptographic mathematics. The companies say the findings do not affect US post-quantum standards or present an immediate public threat, and plan to accelerate their own migration.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "tag": "Security"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Researchers detail patched Copilot data leaks",
+      "summary": "Cato Networks has described three Microsoft 365 Copilot attack chains in which instructions embedded in an email could cause confidential data to be disclosed. Microsoft released patches between September and November; the research illustrates risks from untrusted content reaching an assistant.",
+      "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+      "tag": "Prompt injection"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,458.83",
+      "change": "2026-12-04 regular-session close: down 0.04%. Source: https://stocksummarizer.com/market-wrap/2026-12-04-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,297.07",
+      "change": "2026-12-04 regular-session close: down 1.47%. Source: https://www.closingnumbersdaily.com/2026-12-04-markets-daily/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,186.78",
+      "change": "2026-12-04 regular-session close: down 2.37%. Source: https://www.closingnumbersdaily.com/2026-12-04-markets-daily/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-27 · 4:30–9:30 p.m. · Roundhouse Community Arts & Recreation Centre, 181 Roundhouse Mews, Vancouver",
+      "title": "Creation Paradigm comes to the Roundhouse",
+      "description": "Joshua Serafin’s PuSh Festival installation combines performance and visual art in a 25-minute loop. It runs through January 31; the highly visual work has no speaking, and the festival advises that it contains nudity.",
+      "url": "https://pushfestival.ca/shows/creation-paradigm/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-27 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI returns to the Space Centre",
+      "description": "BC + AI’s community meetup opens with networking before announcements and presentations at 7 p.m. The organizers will announce the speakers and theme on the registration page; the evening is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-01"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Tutto, Yaletown, Vancouver",
+      "title": "Tutto offers a choice of New Year’s Eve menus",
+      "description": "The Yaletown restaurant has posted a four-course New Year’s Eve tasting menu featuring choices such as sea bream ceviche, white truffle pasta and lobster. Guests can also order individual holiday dishes or from the regular dinner menu.",
+      "url": "https://tuttorestaurant.ca/nye-2026"
+    },
+    {
+      "date": "2026-12-31 · Boulevard Kitchen & Oyster Bar, Vancouver",
+      "title": "Boulevard adds dinner and a late-night celebration",
+      "description": "Boulevard’s New Year’s Eve plans include a three-course early seating, a four-course later seating and a late-night event. DJ Bria is scheduled from 8 p.m. to 1 a.m., with an à la carte menu available during the late event.",
+      "url": "https://boulevardvancouver.ca/new-years-eve-2026/"
+    }
+  ],
+  "watchers": []
+}
