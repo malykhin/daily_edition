@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "status": "published",
+  "intro": "Surrey renters are pressing for stronger redevelopment protections, and Vancouver’s Park Board has set a direction for a recreation hub. Open models, developer tools and longer US trading hours lead a busy Monday digest.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-07: 9.0/5.5°C; Moderate rain. 2026-12-08: 9.8/6.9°C; Moderate rain. 2026-12-09: 9.4/6.0°C; Moderate rain. 2026-12-10: 10.6/6.5°C; Slight rain showers. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.0,
+    "low": 5.5
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Housing",
+      "title": "Surrey tenants rally for redevelopment protections",
+      "summary": "ACORN supporters toured apartment complexes in Surrey and New Westminster over the weekend, calling for stronger protections for renters displaced by redevelopment. Residents of Surrey’s Mayflower Co-op say they fear replacement housing will be unaffordable.",
+      "url": "https://vancouver.citynews.ca/2026/12/06/save-our-homes-bus-tour/",
+      "tag": "Tenants"
+    },
+    {
+      "section": "TECHNOLOGY · Open models",
+      "title": "Prelude 9B opens its training record",
+      "summary": "OpenEuroLLM has released Prelude 9B, a text-only base model, alongside training data, code, checkpoints and logs under Apache 2.0. An instruction-tuned version is still pending, making the current release a foundation for further research and development.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "tag": "Open research"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "NixOS 26.11 arrives with package updates",
+      "summary": "NixOS has released version 26.11 of its Linux distribution, adding 8,486 packages and updating 23,965 existing ones. Users planning an upgrade can consult the release notes for changes that may affect their configurations.",
+      "url": "https://lwn.net/Articles/1111447/",
+      "tag": "Linux"
+    },
+    {
+      "section": "TECHNOLOGY · Developer security",
+      "title": "Varlock joins Cloudflare",
+      "summary": "Cloudflare has acquired Varlock, a tool for validating and protecting environment variables used in applications. The team says it will bring its approach to Cloudflare’s developer platform, where configuration and secrets handling are common deployment concerns.",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "tag": "Developer tools"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,458.83",
+      "change": "2026-12-04 regular-session close: down 0.04%. Source: https://stocksummarizer.com/market-wrap/2026-12-04-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,297.07",
+      "change": "2026-12-04 regular-session close: down 1.47%. Source: https://www.closingnumbersdaily.com/2026-12-04-markets-daily/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,186.78",
+      "change": "2026-12-04 regular-session close: down 2.37%. Source: https://www.closingnumbersdaily.com/2026-12-04-markets-daily/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-18 · Fox Cabaret, Vancouver",
+      "title": "Titanic gets a drag and music makeover",
+      "description": "Sleepy Queers Productions brings Titanic: A Drag & Music Show to Just for Laughs Vancouver. The festival describes a musical drag retelling of the film, with tickets available through its show page.",
+      "url": "https://jflvancouver.com/show/sleepy-queers-productions-presents-titanic-a-drag-music-show-fox-cabaret/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-02-04 · 9 a.m.–6:30 p.m. · The Kent Vancouver, 534 Cambie Street, Vancouver",
+      "title": "Unite Vancouver convenes an AI experimentation forum",
+      "description": "Kameleoon’s forum brings people together to discuss AI experimentation, tackle challenges and meet peers. The organizer also describes a second day in Whistler; the Vancouver registration page lists the February 4 program at The Kent.",
+      "url": "https://www.eventbrite.com/e/unite-vancouver-tickets-2003528512715"
+    }
+  ],
+  "dining": [],
+  "watchers": []
+}
