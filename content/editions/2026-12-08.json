@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "status": "published",
+  "intro": "Metro Vancouver transit has resumed after a threat disrupted Monday’s commute. An SSH change, a Canadian payments breach and an energy deal lead today’s briefing, with market closes and winter plans ahead.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-08: 10.0/5.7°C; Moderate rain. 2026-12-09: 10.1/5.6°C; Moderate rain. 2026-12-10: 10.8/5.8°C; Moderate rain showers. 2026-12-11: 6.6/3.6°C; Overcast. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 10.0,
+    "low": 5.7
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transit",
+      "title": "Transit resumes after Metro Vancouver bomb threat",
+      "summary": "SkyTrain, SeaBus and West Coast Express resumed Monday after police searched trains and stations following a threat involving explosives. Police found no explosive substances, described the call as likely swatting and asked anyone with information to contact Transit Police.",
+      "url": "https://transitpolice.ca/news-posts/transit-police-respond-to-threat-against-skytrain-lines-and-stations/",
+      "tag": "Transit"
+    },
+    {
+      "section": "LOCAL · Road safety",
+      "title": "Police seek witnesses after East Vancouver collision",
+      "summary": "A 90-year-old woman remained in critical condition after a bus struck her at a crosswalk near East 49th Avenue and Victoria Drive on Sunday, Vancouver police said. Investigators are asking witnesses and people with dashcam footage to contact the collision unit.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-12-07.html",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "Hugging Face sets SSH key rotation",
+      "summary": "Hugging Face will rotate SSH host keys on December 9 at 09:00 UTC and stop accepting RSA signatures using SHA-1 on three endpoints. Developers who pin host keys should update local and automated configurations using the published keys.",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "tag": "Action by December 9"
+    },
+    {
+      "section": "TECHNOLOGY · Canadian payments",
+      "title": "Interac reports AI-assisted breach",
+      "summary": "Interac says an unauthorized party accessed administrative reporting tools using AI-assisted methods, affecting information associated with fewer than 3,600 financial institution customers and 4,300 employees. The company says debit, e-Transfer and verification services were unaffected.",
+      "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+      "tag": "Cybersecurity"
+    },
+    {
+      "section": "TECHNOLOGY · Open models",
+      "title": "Ling 3.2 Flash offers multimodal open weights",
+      "summary": "InclusionAI has released Ling 3.2 Flash, a mixture-of-experts model accepting text, images and video, with weights under an MIT licence. Its 560 billion total parameters make the release most practical for teams with substantial computing resources.",
+      "url": "https://huggingface.co/blog/OpenUncensored/ling-3-2-flash-uncensored",
+      "tag": "Open weights"
+    },
+    {
+      "section": "TECHNOLOGY · Hardware",
+      "title": "Open Nvidia driver project targets Windows",
+      "summary": "The open-source nvdriver project is developing a Windows version of its Nvidia GPU driver, with desktop and gaming workloads among its targets. Gains reported for compute workloads on Linux do not establish Windows results, where application compatibility remains a hurdle.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "tag": "Open source"
+    },
+    {
+      "section": "BUSINESS · Energy",
+      "title": "Ovintiv agrees to acquire CSV Midstream",
+      "summary": "Ovintiv has agreed to buy Canadian natural gas infrastructure operator CSV Midstream from Northleaf-managed funds for approximately C$1.7 billion in cash. The proposed deal would add processing assets near Ovintiv’s Montney operations and remains subject to closing conditions.",
+      "url": "https://www.prnewswire.com/news-releases/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp-302959047.html",
+      "tag": "Energy infrastructure"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,298.12",
+      "change": "2026-12-07 regular-session close: down 0.45%. Source: https://investingnews.com/sp-tsx-composite-index/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-13 · Queen Elizabeth Theatre, Vancouver",
+      "title": "The Barber of Seville returns to Vancouver Opera",
+      "description": "Rossini’s comedy opens Vancouver Opera’s February run at the Queen Elizabeth Theatre. Sung in Italian with English projected titles, the production also plays February 18, 20 and 21; tickets are available through the company.",
+      "url": "https://www.vancouveropera.ca/whats-on/the-barber-of-seville/"
+    }
+  ],
+  "meetups": [],
+  "dining": [
+    {
+      "date": "November 2026 · 1345 Clark Drive, Vancouver",
+      "title": "Creatures Coffee joins the Strange Fellows relaunch",
+      "description": "Strange Fellows has added Creatures Coffee alongside a redesigned tasting room and expanded kitchen. The café serves espresso, batch coffee, nitro cold brew and pastries, while the kitchen’s new menu centres on Roman-style pizza.",
+      "url": "https://bc.thegrowler.ca/news/strange-fellows-adds-roman-style-pizza-new-cafe-in-east-vancouver/"
+    }
+  ],
+  "watchers": []
+}
