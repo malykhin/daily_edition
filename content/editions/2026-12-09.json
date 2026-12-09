@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-09",
+  "status": "published",
+  "intro": "Lululemon plans to leave footwear as a BC export terminal expands. Speech models and browser security fixes lead the technology briefing, while Vancouver’s winter calendar offers theatre and a Gastown dinner.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-09: 10.5/6.3°C; Moderate rain. 2026-12-10: 9.8/4.9°C; Moderate rain. 2026-12-11: 6.5/3.5°C; Overcast. 2026-12-12: 4.3/2.5°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 10.5,
+    "low": 6.3
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Business",
+      "title": "Lululemon plans to exit footwear",
+      "summary": "Vancouver-based lululemon plans to stop selling footwear in the first half of 2027 after third-quarter revenue fell 9%. The company also lowered its annual revenue outlook and expects charges associated with the exit.",
+      "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+      "tag": "Retail"
+    },
+    {
+      "section": "LOCAL · Energy",
+      "title": "Prince Rupert export terminal gets expansion approval",
+      "summary": "AltaGas and Vopak have approved an expansion of their Ridley Island Energy Export Facility in Prince Rupert. The project would more than double its propane and butane shipping capacity by the end of the decade.",
+      "url": "https://vancouver.citynews.ca/2026/12/08/altagas-vopak-approve-next-expansion-to-bc-petroleum-gas-export-terminal/",
+      "tag": "BC infrastructure"
+    },
+    {
+      "section": "TECHNOLOGY · Open models",
+      "title": "Cohere releases two speech recognition models",
+      "summary": "Cohere has released Transcribe 2 and a smaller Nano model with open weights under Apache 2.0. Both support 14 languages and word-level timestamps, giving developers options for transcription workloads on different hardware.",
+      "url": "https://docs.cohere.com/v2/changelog",
+      "tag": "Open weights"
+    },
+    {
+      "section": "TECHNOLOGY · Browser security",
+      "title": "Firefox 162 fixes high-impact vulnerabilities",
+      "summary": "Mozilla’s Firefox 162 security update addresses high-impact flaws including sandbox escapes and a same-origin policy bypass. Firefox users and administrators should update to the fixed release and check Mozilla’s separate advisories for extended-support versions.",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+      "tag": "Update browser"
+    },
+    {
+      "section": "TECHNOLOGY · Server security",
+      "title": "Microsoft patches critical IIS and ASP.NET flaw",
+      "summary": "Microsoft’s December security updates address a critical .NET Framework vulnerability that can allow remote code execution on affected IIS servers with ASP.NET enabled. Administrators should prioritize updates for internet-facing servers and review Microsoft’s mitigation guidance.",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "UiPath makes agent memory generally available",
+      "summary": "UiPath says its agent memory feature is generally available, allowing agents to recall context across runs. Shared memory spaces can retain past cases, feedback and escalation decisions, giving developers another way to build continuity into workflows.",
+      "url": "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2026",
+      "tag": "AI agents"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,425.11",
+      "change": "2026-12-08 regular-session close: up 0.36%. Source: https://stocksummarizer.com/market-wrap/2026-12-08-tsx/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-02-04 · 7:30 p.m. · Vancouver Playhouse, 600 Hamilton Street, Vancouver",
+      "title": "Teatro La Plaza reimagines Hamlet",
+      "description": "PuSh presents a Hamlet adaptation in which eight young actors with Down syndrome weave Shakespeare’s play together with their own experiences. The 90-minute production also runs February 5 and 6; the festival advises that it contains haze.",
+      "url": "https://pushfestival.ca/shows/hamlet/"
+    }
+  ],
+  "meetups": [],
+  "dining": [
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir sets a five-course New Year’s Eve dinner",
+      "description": "The Gastown restaurant’s menu includes bluefin crudo, maple-roasted sablefish and a choice of salmon or beef. Reservations are prepaid and refundable until December 16; the restaurant says dietary preferences and restrictions cannot be accommodated for this event.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    }
+  ],
+  "watchers": []
+}
