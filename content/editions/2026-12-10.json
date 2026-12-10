@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "status": "published",
+  "intro": "Vancouver renters have more choice as vacancies rise, while the Bank of Canada increases its policy rate. Database security, open AI research and winter plans round out the morning briefing.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-10: 10.9/4.7°C; Slight rain. 2026-12-11: 5.9/3.7°C; Overcast. 2026-12-12: 4.7/2.5°C; Slight rain. 2026-12-13: 5.3/2.4°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 10.9,
+    "low": 4.7
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Housing",
+      "title": "Vancouver rental vacancies remain elevated",
+      "summary": "CMHC puts Vancouver’s purpose-built rental vacancy rate at 3.6% in 2026, with average two-bedroom rent at $2,419. New supply has increased competition among landlords, giving renters more choice even as affordability remains a concern.",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres?ap=a1-p1",
+      "tag": "Rentals"
+    },
+    {
+      "section": "LOCAL · Weather",
+      "title": "Heavy rain raises travel concerns across Metro Vancouver",
+      "summary": "A rainfall warning issued Wednesday covered Metro Vancouver and communities north to Whistler, with the heaviest rain expected near Squamish and the North Shore mountains. Environment Canada warned of pooling water, reduced visibility and possible travel delays through Thursday morning.",
+      "url": "https://vancouver.citynews.ca/2026/12/09/rainfall-warning-issued-for-metro-vancouver-3/?rssa=&zoom=3",
+      "tag": "South Coast"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "SQLite urges upgrades after new release",
+      "summary": "SQLite 3.55.0 addresses issues found among more than 600 bug reports filed since its previous release. The project recommends upgrading, particularly when applications accept untrusted SQL statements or database files.",
+      "url": "https://sqlite.org/news.html",
+      "tag": "Developer security"
+    },
+    {
+      "section": "TECHNOLOGY · Data infrastructure",
+      "title": "Meta contributes Velox to Linux Foundation",
+      "summary": "Meta has contributed the Velox data-processing project to the Linux Foundation, which intends to establish a dedicated foundation. Velox supplies reusable execution components for data systems, giving analytics and AI infrastructure projects a shared foundation for development.",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-intent-to-launch-velox-foundation",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Open-weight model tested on cyber ranges",
+      "summary": "The UK AI Security Institute tested Kimi K3.1 Pro on simulated network attacks and found performance comparable to Claude Mythos 5 on three new ranges. Small samples and the absence of active defenders limit conclusions about real-world attacks.",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "tag": "Cybersecurity"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,679.24",
+      "change": "2026-12-09 regular-session close: up 0.72%. Source: https://stocksummarizer.com/market-wrap/2026-12-09-tsx/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,063.38",
+      "change": "2026-12-09 regular-session close: up 0.16%. Source: https://www.stl.news/stock-market-closing-report-december-9-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-26 · The Improv Centre, Granville Island, Vancouver",
+      "title": "The Heat brings international improv to Vancouver",
+      "description": "The Improv Centre’s comedy festival runs through January 31, with performances, a community talkback and workshops. Visiting groups include performers from Scotland, New Zealand and the Philippines; the festival page has the program and ticket links.",
+      "url": "https://theimprovcentre.ca/the-heat/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-27 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI gathers at the Space Centre",
+      "description": "BC + AI’s community meetup opens with networking, followed by announcements and presentations at 7 p.m. Organizers will announce the speakers and theme on the registration page; the evening is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-01"
+    }
+  ],
+  "dining": [
+    {
+      "date": "Spring 2027 · English Bay, Vancouver",
+      "title": "Vagabond plans a live-fire grill in English Bay",
+      "description": "Chef Andrey Durbach and restaurateur Sean Sherwood plan to open Vagabond in early spring. The steak and seafood restaurant will cook over live fire, with a menu drawing on South American and Argentine flavours as well as Durbach’s travels.",
+      "url": "https://www.westernrestaurantnews.com/news-releases"
+    }
+  ],
+  "watchers": []
+}
