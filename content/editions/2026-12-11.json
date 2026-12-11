@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "status": "published",
+  "intro": "A second atmospheric river has disrupted power across BC, while fresh US inflation figures show prices still rising over the year. Open AI research, market closes and winter plans round out the morning.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-11: 6.6/1.5°C; Overcast. 2026-12-12: 5.6/1.0°C; Moderate rain. 2026-12-13: 4.8/2.5°C; Moderate rain. 2026-12-14: 9.1/4.8°C; Moderate rain showers. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.6,
+    "low": 1.5
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Storm",
+      "title": "Second atmospheric river knocks out power across BC",
+      "summary": "Strong winds and a second atmospheric river left about 50,000 BC Hydro customers without power Thursday, with many outages in the Lower Mainland. The storm also prompted evacuation measures and flood warnings elsewhere in the province.",
+      "url": "https://globalnews.ca/news/12187923/bc-second-atmospheric-river-power-outages-evacuations-warnings/",
+      "tag": "South Coast"
+    },
+    {
+      "section": "TECHNOLOGY · Open research",
+      "title": "Ai2 trains its next Olmo on Google Cloud TPUs",
+      "summary": "Ai2 is developing its next Olmo model with Google Cloud, adapting its open training recipe to a different hardware and software stack. The team targets an early 2027 release and plans to share training resources and fuller performance details after post-training.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "tag": "Open models"
+    },
+    {
+      "section": "TECHNOLOGY · Speech",
+      "title": "TranscribePsy2 targets multilingual speech recognition",
+      "summary": "QVAC has introduced TranscribePsy2, a multilingual speech-recognition model family designed for hardware ranging from phones to GPUs. The release gives developers another option for testing transcription locally across different device and language requirements.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "tag": "On-device AI"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "A benchmark tests what coding-agent memory can retrieve",
+      "summary": "The recall-eval benchmark uses coding-agent and chat transcripts to test whether memory tools can find answers across sessions. Developers can score their own tools against the dataset, making retrieval quality a more concrete part of agent evaluation.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "tag": "Agent evaluation"
+    },
+    {
+      "section": "TECHNOLOGY · Software optimization",
+      "title": "Artemis decision model tackles optimization choices",
+      "summary": "TurinTech has introduced Artemis-Decision-9B, a model intended to help software optimization agents choose among candidate actions. Decision models assign probabilities to options, helping an agent decide which possibilities deserve the expense of measurement.",
+      "url": "https://huggingface.co/blog/turintech/artemis-decision",
+      "tag": "AI agents"
+    }
+  ],
+  "markets": [
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,334.34",
+      "change": "2026-12-10 regular-session close: down 3.03%. Source: https://www.stl.news/stock-market-closing-report-december-10-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-28 · 8 p.m. · Fei and Milton Wong Experimental Theatre, 149 West Hastings Street, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s 40-minute performance draws on Filipino folklore and queer mythology through movement and visual art. It also plays January 29; PuSh advises that the production contains haze, flashing lights, loud sounds and nudity.",
+      "url": "https://pushfestival.ca/shows/void/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-02-24 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI gathers at the Space Centre",
+      "description": "BC + AI’s February meetup opens with networking before community announcements and presentations at 7 p.m. Speakers and the theme will be announced on the registration page; the organizers say the evening is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "November 2026 · 2892 Commercial Drive, Vancouver",
+      "title": "Haisan brings a tasting menu to Commercial Drive",
+      "description": "Chef-owner Steven Che’s new restaurant serves a multi-course tasting menu combining Chinese and Pacific Northwest cooking. The Commercial Drive dining room offers a fresh option for an occasion meal; check reservations before making plans.",
+      "url": "https://www.finedininglovers.ca/explore/articles/new-vancouver-restaurant-openings-winter-2026-27"
+    }
+  ],
+  "watchers": []
+}
