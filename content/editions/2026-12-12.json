@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-12",
+  "status": "published",
+  "intro": "BC’s coast is drying out after another atmospheric river, while charges put an Oakridge construction site in focus. Open AI infrastructure, Canadian building permits and Friday’s market closes lead the morning briefing.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-12: 5.2/0.5°C; Moderate rain. 2026-12-13: 6.4/3.5°C; Slight snowfall. 2026-12-14: 9.4/5.5°C; Slight rain showers. 2026-12-15: 7.6/4.0°C; Light drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 5.2,
+    "low": 0.5
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Workplace safety",
+      "title": "Oakridge contractor faces safety charges",
+      "summary": "EllisDon faces 11 Workers Compensation Act charges over two 2024 incidents at Vancouver’s Oakridge Park construction site. The allegations concern incidents separate from a fatal crane accident; arraignment hearings are scheduled for January 20.",
+      "url": "https://vancouver.citynews.ca/2026/12/11/contractor-in-major-vancouver-housing-development-charged-with-safety-violations/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "Cloudflare opens its Rust inference engine",
+      "summary": "Cloudflare has open-sourced Infire, an inference engine it built in Rust to experiment with GPU throughput and memory use. The release gives developers access to the engine and the company’s account of its design choices.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "tag": "AI infrastructure"
+    },
+    {
+      "section": "TECHNOLOGY · AI evaluation",
+      "title": "EU manipulation tests get open evaluation records",
+      "summary": "Researchers have shared standardized run details for 16 evaluations from an EU AI Office report on harmful manipulation. The records expose choices such as prompts and automated judges, helping researchers inspect and compare the reported results.",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "tag": "AI safety"
+    },
+    {
+      "section": "TECHNOLOGY · AI infrastructure",
+      "title": "MiniMax releases SSD cache transport code",
+      "summary": "MiniMax has open-sourced MFlashKV, an engine for moving AI key-value cache data between accelerators and NVMe storage. The release offers a transport layer for developers; reported speed comparisons depend on the hardware and workload.",
+      "url": "https://www.techradar.com/pro/ssd-backed-kv-matched-all-hbm-chinas-minimax-open-sources-the-flash-engine-behind-its-2-74-trillion-parameter-m4-but-the-speed-match-comes-with-an-hbm-caveat-in-tow",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "Grafana releases a model for investigating systems",
+      "summary": "Grafana Labs has introduced O11y-1 Flash, an open-weight model designed to build dashboards, write queries and investigate incidents. Teams can run the 27-billion-parameter model on their own infrastructure and adapt it under the Apache 2.0 licence.",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "tag": "Open models"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,711.97",
+      "change": "2026-12-11 regular-session close: down 0.38%. Source: https://stocksummarizer.com/market-wrap/2026-12-11-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,066.17",
+      "change": "2026-12-11 regular-session close: up 0.28%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,587.96",
+      "change": "2026-12-11 regular-session close: up 1.09%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-28 · 8 p.m. · Fei and Milton Wong Experimental Theatre, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s 40-minute performance draws on Filipino folklore and queer mythology through movement and visual art. The PuSh Festival presentation also plays January 29; the festival advises that it contains haze, flashing lights, loud sounds and nudity.",
+      "url": "https://pushfestival.ca/shows/void/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-02-24 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI returns to the Space Centre",
+      "description": "BC + AI’s meetup opens with networking, followed by community announcements and presentations at 7 p.m. Speakers and the theme will be announced on the registration page; organizers say the evening is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    },
+    {
+      "date": "2027-01-02 · 10 a.m. · Golden Horn, 2857 Cambie Street, Vancouver",
+      "title": "Vibe coders meet for a Saturday build",
+      "description": "Vancouver Vibe Coders hosts a weekly gathering for designers, developers and creative technologists building with AI. The January 2 session offers a place to work alongside other builders and share ideas over a Saturday morning.",
+      "url": "https://www.meetup.com/vancouver-vibe-coders/events/ffzwbvykccbdb/?eventOrigin=group_upcoming_events"
+    }
+  ],
+  "dining": [
+    {
+      "date": "December 2026 · Fairmont Pacific Rim, Vancouver",
+      "title": "Linh Noodle Bar opens in Coal Harbour",
+      "description": "Linh Cafe’s new concept at Fairmont Pacific Rim centres on Northern Vietnamese noodle soups and local ingredients. Chicken and beef pho share the menu with starters such as fried tofu with scallions and fish sauce.",
+      "url": "https://www.finedininglovers.ca/explore/articles/new-vancouver-restaurant-openings-winter-2026-27"
+    }
+  ],
+  "watchers": []
+}
