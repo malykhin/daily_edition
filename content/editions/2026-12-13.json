@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-13",
+  "status": "published",
+  "intro": "A North Island power outage and a Yaletown fire lead the BC briefing. Canadian household debt and building permits share space with coding-agent research, security updates and plans for Vancouver’s winter calendar.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-13: 6.6/2.6°C; Slight snowfall. 2026-12-14: 10.3/6.2°C; Heavy rain. 2026-12-15: 7.9/3.8°C; Light drizzle. 2026-12-16: 5.8/4.2°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.6,
+    "low": 2.6
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Power",
+      "title": "BC Hydro sends crews to North Island outage",
+      "summary": "BC Hydro mobilized crews from across the province after heavy rain and a debris flow damaged a Nimpkish River transmission line. Its December 12 update said approximately 8,200 North Island customers were affected; residents can check the utility’s outage page for restoration updates.",
+      "url": "https://www.bchydro.com/news/press_centre/news_releases/2026/north-island-power-outage.html",
+      "tag": "Vancouver Island"
+    },
+    {
+      "section": "LOCAL · Fire",
+      "title": "Yaletown penthouse balcony catches fire",
+      "summary": "A fire broke out Friday night on a 32nd-floor penthouse balcony at 1483 Homer Street, sending flames above the Yaletown building. Firefighters contained it within about 25 minutes; no injuries were reported and the cause remains under investigation.",
+      "url": "https://vancouver.citynews.ca/2026/12/12/fire-yaletown-balcony/?rssa=&zoom=3",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Road safety",
+      "title": "West Vancouver police warn after racing crash",
+      "summary": "West Vancouver police say two teenage drivers were ticketed after an investigation into a November 26 street-racing incident that left one car overturned and on fire. The crash damaged two utility poles and a tree; the other car was impounded for seven days.",
+      "url": "https://vancouver.citynews.ca/2026/12/12/west-van-street-racing/?rssa=&zoom=3",
+      "tag": "West Vancouver"
+    },
+    {
+      "section": "LOCAL · Road safety",
+      "title": "Burnaby police seek footage after serious collision",
+      "summary": "Three people were taken to hospital after a two-vehicle collision near Gaglardi Way and Broadway Avenue on Wednesday evening. Burnaby RCMP are investigating and have asked witnesses or drivers with relevant dashcam footage to contact them.",
+      "url": "https://vancouver.citynews.ca/2026/12/10/burnaby-crash-three-hospital/",
+      "tag": "Burnaby"
+    },
+    {
+      "section": "TECHNOLOGY · Developer security",
+      "title": "Vercel sets a deadline for two-factor authentication",
+      "summary": "Vercel says every account must enable two-factor authentication by January 20, 2027. Developers and teams using the hosting platform can enable it ahead of the deadline to protect their accounts and avoid an interruption.",
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "Canada warns of exploited F5 vulnerabilities",
+      "summary": "The Canadian Centre for Cyber Security says F5 has reported exploitation of vulnerabilities affecting BIG-IP APM and its AI Guardrails and Red Team products. Administrators should review the affected versions and apply available updates.",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+      "tag": "Security updates"
+    },
+    {
+      "section": "TECHNOLOGY · Email security",
+      "title": "Cisco urges fixes for exploited email gateway flaw",
+      "summary": "Cisco is urging customers to update Secure Email Gateway after discovering active exploitation of a remote-code-execution vulnerability. The US Cybersecurity and Infrastructure Security Agency has added the flaw to its known exploited vulnerabilities catalog.",
+      "url": "https://www.techradar.com/pro/security/cisco-patches-new-zero-day-in-secure-email-gateway-urges-users-to-apply-the-fix",
+      "tag": "Security updates"
+    },
+    {
+      "section": "TECHNOLOGY · Public services",
+      "title": "Cyber incidents disrupt US state services",
+      "summary": "A shared technology vendor took health insurance marketplaces in nine US states offline after a potential security incident, while Texas shut down five workforce portals following attacks. Pennsylvania and Illinois extended enrolment deadlines because of the marketplace outage.",
+      "url": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/",
+      "tag": "Cybersecurity"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Malware campaign repurposes a coding agent",
+      "summary": "Microsoft researchers describe a campaign targeting cryptocurrency users that installs the legitimate OpenCode coding agent on compromised Windows devices and directs it with attacker-supplied prompts. The report offers investigation guidance for defenders examining the surrounding files and activity.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "tag": "AI and security"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Microsoft publishes a hosted coding-agent recipe",
+      "summary": "A Microsoft Foundry engineer has documented running the open-source OpenCode and Pi coding harnesses as hosted agents using their own Entra identity. The example gives platform teams a way to test isolated sessions and retained files without an API key.",
+      "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "BUSINESS · Construction",
+      "title": "Canadian building permit values rise in October",
+      "summary": "The value of Canadian building permits increased 9.0% in October to $13.6 billion, according to Nova Scotia’s analysis of Statistics Canada data. Residential permits rose 15.3%, while non-residential permits edged down; monthly permit values can be volatile.",
+      "url": "https://novascotia.ca/finance/statistics/archive_news.asp?df=&dg=%2C2&dti=3&dto=0&id=22574",
+      "tag": "Housing and construction"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,711.97",
+      "change": "2026-12-11 regular-session close: down 0.38%. Source: https://stocksummarizer.com/market-wrap/2026-12-11-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,066.17",
+      "change": "2026-12-11 regular-session close: up 0.28%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,587.96",
+      "change": "2026-12-11 regular-session close: up 1.09%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-24 · Jack Poole Plaza, 1055 Canada Place, Vancouver",
+      "title": "Christmas Market runs through Christmas Eve",
+      "description": "The Vancouver Christmas Market’s European-style village brings seasonal shopping, food and entertainment to Jack Poole Plaza through December 24. The organizer’s ticket page has admission options and market hours for planning a visit.",
+      "url": "https://www.vancouverchristmasmarket.com/"
+    },
+    {
+      "date": "2027-01-20 · 7:30 p.m. · ANNEX, 823 Seymour Street, Vancouver",
+      "title": "Opera for the Dead brings a cyber-opera to PuSh",
+      "description": "Mindy Meng Wang and Monica Lim combine Chinese mourning traditions, electronic sound and interactive visuals in a concert about loss and remembrance. The 45-minute work also plays January 21; PuSh advises that it contains haze and flashing lights.",
+      "url": "https://pushfestival.ca/shows/opera-for-the-dead/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-02-02 · 7–10 p.m. · Blarney Stone, Vancouver",
+      "title": "AI and tech networking comes to Blarney Stone",
+      "description": "Ascent Valley’s gathering invites founders, investors, AI practitioners and other technology professionals to meet and exchange feedback on projects. The organizer’s Eventbrite listing provides registration for the February evening.",
+      "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-vancouver-by-ascent-valley-tickets-2006230134338?aff=ebdssbdestsearch"
+    },
+    {
+      "date": "2027-02-24 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI meets at the Space Centre",
+      "description": "BC + AI’s community gathering begins with networking, followed by announcements and presentations. Organizers plan to announce the theme and speakers on the registration page; the evening is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "Opening planned · Mount Pleasant, Vancouver",
+      "title": "Cómo Ultramar prepares a seafood-focused opening",
+      "description": "The team behind Cómo Taperia is preparing a Mount Pleasant restaurant inspired by the seafood cooking of northern Spain. Plans include shellfish cooked on a plancha and whole fish grilled over an open flame.",
+      "url": "https://www.finedininglovers.ca/explore/articles/new-vancouver-restaurant-openings-winter-2026-27"
+    }
+  ],
+  "watchers": []
+}
