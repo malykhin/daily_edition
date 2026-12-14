@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-14",
+  "status": "published",
+  "intro": "Vancouver’s Park Board revisits contested votes as North Shore residents press for longer animal shelter staffing. Coding-agent tools, a Canadian auto plant agreement and the interest-rate outlook share the page with winter concerts and holiday dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-14: 9.4/4.3°C; Dense drizzle. 2026-12-15: 7.1/2.7°C; Overcast. 2026-12-16: 6.4/2.8°C; Moderate snowfall. 2026-12-17: 7.1/4.2°C; Moderate rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.4,
+    "low": 4.3
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Parks",
+      "title": "Park Board schedules new votes after court challenge",
+      "summary": "Vancouver’s Park Board has scheduled a special meeting for Monday to repeat votes from its November inaugural session, after a former candidate challenged the session as unlawfully closed. The meeting is set for 5:15 p.m.",
+      "url": "https://voche.me/news/park-board-special-meeting-inaugural-lawsuit-december-14-2026",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Animal welfare",
+      "title": "North Vancouver council weighs shelter staffing",
+      "summary": "District staff recommend maintaining current service levels at the North Vancouver animal shelter, where dogs can be without staff on site for up to 15 hours. Residents are seeking longer staffing and a dog-walking program; council considers the report Monday.",
+      "url": "https://vancouver.citynews.ca/2026/12/13/animal-shlter-unstaffed/?rssa=&zoom=3",
+      "tag": "North Vancouver"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Police investigate injuries at Matsqui Institution",
+      "summary": "Two inmates were seriously injured and a correctional officer received minor injuries after a fight at the Abbotsford prison Saturday night, police say. Abbotsford’s major crime unit is investigating after officers secured the scene and reviewed surveillance footage.",
+      "url": "https://vancouver.citynews.ca/2026/12/13/inmate-stabbing-matsqui/?rssa=&zoom=3",
+      "tag": "Abbotsford"
+    },
+    {
+      "section": "LOCAL · Traffic",
+      "title": "Driver arrested after Yaletown traffic stop",
+      "summary": "Vancouver police say a driver fled an attempted traffic stop Friday night and crashed into another vehicle at Hamilton and Nelson streets. Nobody was injured; police arrested the driver and recommended charges to Crown counsel.",
+      "url": "https://vancouver.citynews.ca/2026/12/13/vpd-boxed-in-car/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "OpenHands adds conversation budgets",
+      "summary": "OpenHands 1.54.0 adds a default conversation budget and support for self-hosted GitLab hosts in merge requests, issues and links. The open-source coding-agent release also broadens discovery of agent communication protocol providers, giving teams more configuration options.",
+      "url": "https://github.com/OpenHands/OpenHands/releases",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "Copilot previews decision models for workflows",
+      "summary": "GitHub has opened a public preview of decision models through the Copilot SDK and command-line workflows. They return probabilities for structured choices such as routing or scoring, allowing developers to test classification without a full conversational response.",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "tag": "AI agents"
+    },
+    {
+      "section": "TECHNOLOGY · Software testing",
+      "title": "Google tests stronger checks for coding agents",
+      "summary": "Google Cloud researchers tested coding-agent workflows against independent answer keys and mutation tests. In one reported trial, feedback from surviving mutations reduced gaps in weak tests, illustrating why teams should check agent-written tests against independent evidence.",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
+      "tag": "Software quality"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "VirusTotal adds scanning for agent skills",
+      "summary": "Google has introduced VirusTotal Skills Scan to analyze agent skill packages for potentially harmful instructions and code. Google says the service combines threat intelligence with model-based analysis; findings also appear in Wiz’s security graph for its customers.",
+      "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz",
+      "tag": "Supply-chain security"
+    },
+    {
+      "section": "TECHNOLOGY · Data infrastructure",
+      "title": "Google makes its updated managed Spark service available",
+      "summary": "Google says Managed Service for Apache Spark 4.0 is generally available for serverless and managed clusters. The update includes a redesigned code-first console and AI-assisted job troubleshooting, giving data teams another managed option for running Spark workloads.",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
+      "tag": "Data engineering"
+    },
+    {
+      "section": "TECHNOLOGY · Server security",
+      "title": "Researchers report wider attacks on IIS servers",
+      "summary": "Security researchers have reported a surge in exploitation of the recently patched NemesIIS flaw affecting classic ASP.NET on IIS. The attacks add urgency to Microsoft’s December fix: administrators should update affected servers and investigate signs of compromise.",
+      "url": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
+      "tag": "Security update"
+    },
+    {
+      "section": "BUSINESS · Economic outlook",
+      "title": "RBC revisits its rate outlook after energy shock",
+      "summary": "RBC’s December forecast says a global energy shock pushed inflation higher and brought Canadian interest-rate increases forward into 2026. Its economists expect another half-point of increases in the first half of 2027, a forecast dependent on incoming data.",
+      "url": "https://www.rbc.com/en/economics/financial-markets-monthly/2026-closes-on-growth-resilience-and-tighter-monetary-policy/",
+      "tag": "Interest rates"
+    },
+    {
+      "section": "BUSINESS · Bonds",
+      "title": "Canadian bond yields fall as energy costs ease",
+      "summary": "TD Economics says falling oil prices and equity weakness helped drive Canadian government bond yields to their lowest level since early August. Easing energy costs and labour-market slack have also reduced market expectations for further rate increases next year.",
+      "url": "https://economics.td.com/ca-weekly-bottom-line?linkId=105655238",
+      "tag": "Canadian economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,711.97",
+      "change": "2026-12-11 regular-session close: down 0.38%. Source: https://stocksummarizer.com/market-wrap/2026-12-11-tsx/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,066.17",
+      "change": "2026-12-11 regular-session close: up 0.28%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,587.96",
+      "change": "2026-12-11 regular-session close: up 1.09%. Source: https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · 2:30 p.m. · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings orchestra, singers and dancers together for a program of waltzes, overtures, arias and duets. The Vancouver Symphony Orchestra listing gives an approximate two-hour running time, including an intermission.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-29 · Orpheum, Vancouver",
+      "title": "VSO pairs Grieg and Fung with Liszt and Strauss",
+      "description": "The Vancouver Symphony Orchestra’s program brings together music by Grieg and Vivian Fung with Liszt’s Les préludes and Strauss’s Death and Transfiguration. The orchestra’s event page lists the performance and ticket options for advance planning.",
+      "url": "https://www.vancouversymphony.ca/event/grieg-liszt-fung-strauss/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-16 · 10 a.m. · FriendsQuarters, 116 W Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday hosts a robotics workshop",
+      "description": "A Saturday robotics workshop brings the Cyber Deck community to FriendsQuarters in January. The organizer’s listing offers a registration route for builders interested in an in-person gathering around robotics and making.",
+      "url": "https://luma.com/mechatronix?cta_id=events-agenda"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Boulevard Kitchen & Oyster Bar, Vancouver",
+      "title": "Boulevard sets its Christmas dinner menu",
+      "description": "Boulevard’s Christmas Day menu includes roasted Fraser Valley turkey, slow-cooked lamb shank and prime rib, with desserts such as pear pavlova. The restaurant has published the seasonal menu for diners planning a holiday meal.",
+      "url": "https://boulevardvancouver.ca/wp-content/uploads/2026/11/BLVD-Christmas-Day-Dinner-2026.pdf"
+    },
+    {
+      "date": "December 2026 · 227 East Pender Street, Vancouver",
+      "title": "Moonies Bagels plans a Chinatown opening",
+      "description": "Vancouver Foodster lists Moonies Bagels as planning a December opening on East Pender Street. The opening date is not specified, so prospective visitors should check the business’s updates before making a special trip.",
+      "url": "https://vancouverfoodster.com/openings/"
+    },
+    {
+      "date": "2026-12-24 to 2027-01-01 · Dahlia, Vancouver",
+      "title": "Dahlia sets a festive dining program",
+      "description": "Dahlia has published a holiday dining program running from Christmas Eve through New Year’s Day in downtown Vancouver. Its festive page provides details for planning a meal, including New Year’s Eve arrangements and reservations.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    }
+  ],
+  "watchers": []
+}
