@@ -1,23 +1,21 @@
 ---
 import LinkedText from '../../components/LinkedText.astro';
 import Base from '../../layouts/Base.astro';
-import { formatDate, latest } from '../../lib/editions';
+import { editions, formatDate, latest } from '../../lib/editions';
+import { upcomingEvents } from '../../lib/upcoming-events.mjs';
 
-const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Vancouver' }).format(new Date());
-const upcoming = (items: NonNullable<typeof latest.events>) => items.filter((item) => {
-  const date = item.date.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
-  return !date || date >= today;
-});
+const now = new Date();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '') + '/';
 const sections = [
-  { title: 'Arts & culture', items: upcoming(latest.events ?? []) },
-  { title: 'Meetups & conferences', items: upcoming(latest.meetups ?? []) },
+  { title: 'Arts & culture', items: upcomingEvents(editions, latest, 'events', now) },
+  { title: 'Meetups & conferences', items: upcomingEvents(editions, latest, 'meetups', now) },
 ].filter((section) => section.items.length > 0);
 ---
 <Base title="Vancouver Events — The Daily Edition">
   <div class="hero">
     <span class="eyebrow">Your calendar radar</span>
     <h1>What's next.</h1>
-    <p>Upcoming Vancouver events and meetups from the {formatDate(latest.date)} edition.</p>
+    <p>Upcoming Vancouver events and meetups from The Daily Edition.</p>
   </div>
   {latest.status === 'sample' && <aside class="notice">These are illustrative event categories, not actual event announcements.</aside>}
   {sections.length > 0 ? <div class:list={{ 'feature-grid': sections.length > 1 }}>
@@ -27,7 +25,13 @@ const sections = [
         <small>{event.date}</small>
         <h3>{event.url ? <a class="link" href={event.url} target="_blank" rel="noopener noreferrer">{event.title} ↗</a> : event.title}</h3>
         <p><LinkedText text={event.description}/></p>
+        <p class="event-source">From the <a class="link" href={base + 'edition/' + event.sourceEditionDate + '/'}><time datetime={event.sourceEditionDate}>{formatDate(event.sourceEditionDate)}</time> edition</a>.</p>
       </article>)}
     </section>)}
-  </div> : <aside class="notice">No verified upcoming events are listed in the latest edition. Check back after the next daily update.</aside>}
+  </div> : <aside class="notice">No verified upcoming events are listed. Check back after the next daily update.</aside>}
 </Base>
+
+<style>
+  .event-source { margin-bottom: 0; font-size: .75rem; }
+  .event-source a { text-decoration: underline; text-underline-offset: 2px; }
+</style>
