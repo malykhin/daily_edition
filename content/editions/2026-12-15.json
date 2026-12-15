@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-15",
+  "status": "published",
+  "intro": "Broadway’s final subway construction closure is nearing its end as Canadian inflation cools and factory sales rise. The technology briefing covers coding agents, GPU memory and security, while the Vancouver Symphony looks ahead to winter concerts.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-15: 6.8/3.2°C; Overcast. 2026-12-16: 6.9/4.0°C; Moderate rain. 2026-12-17: 6.5/3.8°C; Slight rain. 2026-12-18: 8.4/6.3°C; Moderate rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.8,
+    "low": 3.2
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transit construction",
+      "title": "Broadway lanes set to reopen ahead of schedule",
+      "summary": "Four lanes of Broadway between Cambie and Alberta streets are due to reopen this week, about a month early, ending the final full road closure needed for subway construction. Wider sidewalk work will continue into early 2027.",
+      "url": "https://news.gov.bc.ca/releases/2026MOTI0113-001185",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Crisis-screening tool expands across the Lower Mainland",
+      "summary": "BC says police in White Rock, Langley, Maple Ridge and Pitt Meadows have launched HealthIM, a screening tool for mental-health-related calls. Further detachments and municipal departments are expected to come online in the coming months.",
+      "url": "https://news.gov.bc.ca/releases/2026PSSG0080-001184",
+      "tag": "Lower Mainland"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Burnaby police report arrests in mail-room theft case",
+      "summary": "Burnaby RCMP say two people were arrested on December 3 after a November break-in at an apartment mail room near Arcola Street and Sperling Avenue. Police say the investigation continues; the release did not announce charges.",
+      "url": "https://apnanews.ca/burnaby-apartment-mail-room-package-thefts-two-arrested/",
+      "tag": "Burnaby"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Vancouver police warn after four reported sexual assaults",
+      "summary": "Vancouver police have asked the public to be alert after four sexual assaults were reported in East Vancouver in one week. Investigators believe two incidents on December 7, near Kingsway, involved the same suspect.",
+      "url": "https://vancouver.citynews.ca/2026/12/11/four-sexual-assaults-one-week/?rssa=&zoom=3",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Google opens a coding-agent pilot for Ultra subscribers",
+      "summary": "Google AI Ultra subscribers can use a separate allowance of Gemini models in seven eligible third-party coding tools, including OpenCode, Pi and Amp. The pilot runs through January 9, with account connection managed through each supported tool.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "Experimental project shares memory across unlike GPUs",
+      "summary": "The open-source VRAMShare project lets supported Nvidia and AMD graphics cards share video memory on Linux using shared buffers. Its developer has demonstrated mixed-vendor workloads; the project remains experimental and hardware configuration affects its usefulness.",
+      "url": "https://github.com/Cinderella-Man/vramshare",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Ransomware",
+      "title": "International operation targets Akira infrastructure",
+      "summary": "The US Justice Department says an international operation against the Akira ransomware group led to an arrest in Romania, hundreds of servers being taken offline and cryptocurrency seizures. Authorities also notified victims as part of the coordinated disruption.",
+      "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "tag": "Cybersecurity"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "6,984.58",
+      "change": "2026-12-14 regular-session close: down 1.15%. Source: https://www.investech.com/daily-data/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,308.75",
+      "change": "2026-12-14 regular-session close: down 1.18%. Source: https://www.investech.com/daily-data/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-22 · 7:30 p.m. · Orpheum, Vancouver",
+      "title": "Brahms, Sibelius and Debussy at the Orpheum",
+      "description": "The Vancouver Symphony Orchestra pairs Debussy’s Prélude à l’après-midi d’un faune and Sibelius’s Violin Concerto with Brahms’s Fourth Symphony. The program also runs January 23 and 24, offering several dates for advance planning.",
+      "url": "https://www.vancouversymphony.ca/event/brahms-sibelius-debussy/"
+    },
+    {
+      "date": "2027-01-31 · 4 p.m. · Orpheum, Vancouver",
+      "title": "VSO marks Lunar New Year",
+      "description": "Conductor Trevor Wilson and violinist Ning Feng join the Vancouver Symphony Orchestra for a Lunar New Year program including the Butterfly Lovers’ Concerto. An afternoon family zone and lion dance precede the concert in the Orpheum lobby.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [],
+  "dining": [
+    {
+      "date": "December 2026 · 2156 West 41st Avenue, Vancouver",
+      "title": "Bento Cafe plans a December opening",
+      "description": "Vancouver Foodster lists Bento Cafe as preparing to open on West 41st Avenue in December. An exact opening day is not given, so check the business’s updates before making a special trip to the neighbourhood.",
+      "url": "https://vancouverfoodster.com/openings/"
+    },
+    {
+      "date": "December 2026 · Oakridge Park, Vancouver",
+      "title": "% Arabica opens a permanent Vancouver kiosk",
+      "description": "Kyoto coffee chain % Arabica has opened a permanent Vancouver location at Oakridge Park, according to Noms Magazine. The kiosk serves its coffee menu and soft serve, adding a café stop to the developing shopping district.",
+      "url": "https://nomsmagazine.com/new-vancouver-restaurants-open/"
+    }
+  ],
+  "watchers": []
+}
