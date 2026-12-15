@@ -48,7 +48,7 @@ export function upcomingEvents(editions, latest, field, now = new Date()) {
       const key = `${date ?? ''}|${eventKey(item)}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      items.push(item);
+      items.push({ ...item, sourceEditionDate: edition.date });
     }
   }
 

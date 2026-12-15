@@ -1,10 +1,11 @@
 ---
 import LinkedText from '../../components/LinkedText.astro';
 import Base from '../../layouts/Base.astro';
-import { editions, latest } from '../../lib/editions';
+import { editions, formatDate, latest } from '../../lib/editions';
 import { upcomingEvents } from '../../lib/upcoming-events.mjs';
 
 const now = new Date();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '') + '/';
 const sections = [
   { title: 'Arts & culture', items: upcomingEvents(editions, latest, 'events', now) },
   { title: 'Meetups & conferences', items: upcomingEvents(editions, latest, 'meetups', now) },
@@ -24,7 +25,13 @@ const sections = [
         <small>{event.date}</small>
         <h3>{event.url ? <a class="link" href={event.url} target="_blank" rel="noopener noreferrer">{event.title} ↗</a> : event.title}</h3>
         <p><LinkedText text={event.description}/></p>
+        <p class="event-source">From the <a class="link" href={base + 'edition/' + event.sourceEditionDate + '/'}><time datetime={event.sourceEditionDate}>{formatDate(event.sourceEditionDate)}</time> edition</a>.</p>
       </article>)}
     </section>)}
   </div> : <aside class="notice">No verified upcoming events are listed. Check back after the next daily update.</aside>}
 </Base>
+
+<style>
+  .event-source { margin-bottom: 0; font-size: .75rem; }
+  .event-source a { text-decoration: underline; text-underline-offset: 2px; }
+</style>
