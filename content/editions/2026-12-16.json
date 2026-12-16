@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-16",
+  "status": "published",
+  "intro": "BC has changed its litigation policy for First Nations cases, while Metro Vancouver residents have weighed in on emergency-room waits. Today’s briefing also covers coding agents, chip controls, interest rates and winter technology gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-16: 6.5/2.8°C; Moderate rain. 2026-12-17: 8.4/4.8°C; Moderate rain. 2026-12-18: 8.3/6.5°C; Light drizzle. 2026-12-19: 6.8/3.6°C; Moderate drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.5,
+    "low": 2.8
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Indigenous rights",
+      "title": "BC changes legal policy on First Nations lawsuits",
+      "summary": "The BC government has reversed restrictions on arguments its lawyers can use in court disputes involving First Nations. Attorney General Caroline Elliott says the change gives government counsel greater freedom to use available legal arguments and procedures.",
+      "url": "https://globalnews.ca/news/12193714/bc-government-legal-policy-first-nations-lawsuits/",
+      "tag": "BC courts"
+    },
+    {
+      "section": "LOCAL · Health care",
+      "title": "Metro Vancouver residents give emergency waits poor marks",
+      "summary": "A CityNews-OMNI poll found 68% of surveyed Metro Vancouver residents rated emergency-department wait times bad or terrible. The survey of 1,374 residents was conducted from September 28 to October 14 and also asked about access to family doctors.",
+      "url": "https://vancouver.citynews.ca/2026/12/15/metro-vancouver-emergency-room-wait-times-poll/?rssa=&zoom=3",
+      "tag": "Metro Vancouver"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Teen charged in Downtown Eastside shooting",
+      "summary": "Vancouver police say a 17-year-old has been charged following their investigation into a January 2025 shooting in the Downtown Eastside. The BC Prosecution Service approved three charges on December 12, including attempted murder.",
+      "url": "https://vpd.ca/news/2026/12/15/teen-charged-with-attempted-murder-in-downtown-eastside-shooting/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Aviation",
+      "title": "North Burnaby residents raise aircraft-noise concerns",
+      "summary": "North Burnaby residents say changes to aircraft arrival routes have brought frequent noise since full implementation this fall, according to a BC news briefing citing CBC. Residents are collecting measurements; community engagement sessions are scheduled for January 15 and 16.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-12-15.html",
+      "tag": "Burnaby"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Kiro CLI runs research subagents in parallel",
+      "summary": "Kiro CLI 3.10.3 lets multiple subagents called in one response run at the same time in a V3 session. Developers can distribute independent research or review tasks without waiting for each one to finish sequentially.",
+      "url": "https://kiro.dev/changelog/cli/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · AI models",
+      "title": "DeepSeek updates Flash coding model",
+      "summary": "DeepSeek says its updated V4.1 Flash model was trained using Nvidia GPUs and Huawei Ascend accelerators. The company reports faster Ascend kernel generation in its own tests and has made the update available through its existing chat and API services.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+      "tag": "AI infrastructure"
+    },
+    {
+      "section": "TECHNOLOGY · Semiconductors",
+      "title": "US restricts exports of advanced chip-design tools",
+      "summary": "New US export controls cover software and technology used to design and produce chips with backside power delivery. The rules took effect December 15 and could require licences for chipmakers and design-tool suppliers working across borders.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+      "tag": "Chip manufacturing"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Nvidia releases an open-weight decision model",
+      "summary": "Nvidia has published Nemotron 3.5 Decision, an eight-billion-parameter model that assigns probabilities to supplied choices. It can run with vLLM, SGLang and llama.cpp, giving developers another model to test for routing and other structured decisions.",
+      "url": "https://talkingfingers.net/topics/models-compute/2026/12/",
+      "tag": "Open weights"
+    },
+    {
+      "section": "BUSINESS · Interest rates",
+      "title": "Bank of Canada explains its second consecutive rate increase",
+      "summary": "The Bank of Canada raised its policy rate by a quarter percentage point to 2.75% on December 9. In remarks published by the Bank for International Settlements, its leaders said future decisions will depend on incoming growth and inflation data.",
+      "url": "https://www.bis.org/speeches/20261215-monetary-policy-decision",
+      "tag": "Canadian economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,220.90",
+      "change": "2026-12-15 regular-session close: down 0.50%. Source: https://marketclerk.com/today/2026-12-15"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,106.43",
+      "change": "2026-12-15 regular-session close: down 0.87%. Source: https://chartbrk.com/en/us/close/2026-12-15"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-09 policy announcement: increased by 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision"
+    }
+  ],
+  "events": [],
+  "meetups": [
+    {
+      "date": "2027-01-08 · 4–7 p.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns to FriendsQuarters",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its monthly Friday gathering. The organizer’s ticket page lists the downtown venue and says the room is capped at 60 people.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings together Indigenous innovators, founders, communities and technology partners for panels, workshops and an expo. Its opening day features the expo and discussion circles, followed by an evening reception.",
+      "url": "https://luma.com/IITC"
+    }
+  ],
+  "dining": [],
+  "watchers": []
+}
