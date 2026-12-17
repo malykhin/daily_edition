@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "status": "published",
+  "intro": "Vancouver has postponed its budget decision while new rental financing reaches two BC communities. Today’s edition also covers coding tools, software security, driverless freight, Canadian population growth and winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-17: 8.7/4.4°C; Moderate rain. 2026-12-18: 8.4/4.6°C; Moderate rain. 2026-12-19: 5.6/3.0°C; Overcast. 2026-12-20: 3.1/1.1°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 8.7,
+    "low": 4.4
+  },
+  "stories": [
+    {
+      "section": "LOCAL · City budget",
+      "title": "Vancouver postpones its budget decision",
+      "summary": "Vancouver council has deferred a decision on its proposed 2027 budget until January. The proposal includes a 10.5% property-tax increase, but councillors have yet to approve that increase.",
+      "url": "https://vancouver.citynews.ca/2026/12/16/vancouver-city-council-budget-decision-delayed/?rssa=&zoom=3",
+      "tag": "City hall"
+    },
+    {
+      "section": "LOCAL · Housing",
+      "title": "Coquitlam places hold on some multiplex applications",
+      "summary": "Coquitlam council has approved an interim hold on some new small-scale housing applications while it reviews its approach. The hold has geographic and project exceptions, so owners should check the applicable rules before planning an application.",
+      "url": "https://www.samtabrizi.com/post/coquitlam-council-multiplex-hold-december-2026",
+      "tag": "Coquitlam"
+    },
+    {
+      "section": "LOCAL · Parks",
+      "title": "Park Board backs operating budget and lower beach parking rate",
+      "summary": "Vancouver’s Park Board has backed a $203-million operating plan and a lower parking rate at Spanish Banks. It also asked city council for additional funding to keep recreation admission, pass, lesson and program fees at 2026 levels.",
+      "url": "https://www.thenortherncurrent.com/stories/cs-7ee350f5-7c74-85b7-a0ec-b9884fc390ae",
+      "tag": "Vancouver parks"
+    },
+    {
+      "section": "TECHNOLOGY · Software security",
+      "title": "HashiCorp investigates access to build systems",
+      "summary": "HashiCorp says its investigation includes possible unauthorized access to credentials associated with software building, signing and distribution. It has not identified evidence that published community or enterprise releases were compromised; customers should follow the company’s updates.",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844",
+      "tag": "Supply-chain security"
+    },
+    {
+      "section": "TECHNOLOGY · Coding models",
+      "title": "Kimi K3.1 Pro becomes available in Copilot",
+      "summary": "GitHub has made Moonshot AI’s open-weight Kimi K3.1 Pro generally available in Copilot. Developers can select the model for coding work, while organizations can review their Copilot settings before making it available to teams.",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Autonomous vehicles",
+      "title": "Driverless truck begins daily IKEA freight runs",
+      "summary": "Kodiak says it is hauling IKEA freight daily without a person in the cab between Dallas and Houston, after its first driverless delivery on the route December 5. The service tests autonomous trucking on a commercial highway corridor.",
+      "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+      "tag": "Robotics"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "Surfshark opens its VPN protocol code",
+      "summary": "Surfshark has made its Dausos VPN protocol open source. The protocol combines post-quantum cryptography with multistream technology; publishing the code gives outside developers and security researchers an opportunity to examine its design.",
+      "url": "https://www.techradar.com/vpn/vpn-services/surfshark-makes-its-post-quantum-dausos-vpn-protocol-open-source",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Google releases tools for agents working with CEL",
+      "summary": "Google has open-sourced CEL Skills, a collection of agent skills and command-line tools for authoring, testing and debugging Common Expression Language rules. CEL is used in infrastructure including Kubernetes and access-control systems, where rule errors can affect authorization.",
+      "url": "https://opensource.googleblog.com/2026/12/",
+      "tag": "Open source"
+    },
+    {
+      "section": "BUSINESS · Retail",
+      "title": "US retail sales hold steady in November",
+      "summary": "US retail and food-service sales were virtually unchanged in November from October, according to advance Census Bureau estimates, and rose 6.2% from a year earlier. The seasonally adjusted figures are not adjusted for price changes.",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf?os=httpwww.bing.com",
+      "tag": "US economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,241.10",
+      "change": "2026-12-16 regular-session close: up 0.06%. Source: https://beurs.fd.nl/noteringen/190118496/sp-tsx-composite-index/historie"
+    },
+    {
+      "name": "S&P 500",
+      "value": "6,974.08",
+      "change": "2026-12-16 regular-session close: up 1.17%. Source: https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,448.50",
+      "change": "2026-12-16 regular-session close: up 1.48%. Source: https://www.stl.news/stock-market-closing-report-december-16-2026/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-09 policy announcement: up 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-24 · Jack Poole Plaza, Vancouver",
+      "title": "Christmas Market continues through Christmas Eve",
+      "description": "The Vancouver Christmas Market brings seasonal food, shopping and entertainment to its European-style village at Jack Poole Plaza. Christmas Eve is its final listed day, with admission and hours available through the organizer’s site.",
+      "url": "https://www.vancouverchristmasmarket.com/"
+    },
+    {
+      "date": "2027-01-20 · 7:30 p.m. · ANNEX, 823 Seymour Street, Vancouver",
+      "title": "Opera for the Dead opens at PuSh",
+      "description": "Mindy Meng Wang and Monica Lim combine Chinese mourning traditions, electronic sound and interactive visuals in a performance about loss and remembrance. The work also plays January 21; the festival notes haze and flashing lights.",
+      "url": "https://pushfestival.ca/shows/opera-for-the-dead/"
+    },
+    {
+      "date": "2027-01-26 · The Improv Centre, Granville Island, Vancouver",
+      "title": "The Heat brings improv to Granville Island",
+      "description": "The Improv Centre’s international comedy festival brings visiting performers and local audiences together for shows, workshops and a community talkback. Its festival page provides the program and ticket links for advance planning.",
+      "url": "https://theimprovcentre.ca/the-heat/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · 4–7 p.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour at FriendsQuarters",
+      "description": "BC + AI invites people to bring a question or a half-built project to its monthly Friday gathering. The downtown session offers a casual setting for meeting other people working with AI; registration is on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-16 · 10 a.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday robotics workshop",
+      "description": "The Cyber Deck community gathers for a Saturday workshop focused on robotics and making. Builders can register through the organizer’s event page and meet other people interested in hands-on technology projects.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-02-24 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI meets at the Space Centre",
+      "description": "BC + AI’s community evening opens with networking before announcements and presentations. The organizer plans to announce the theme and speakers on the registration page and says the event is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-20 · Oceans 999, Pan Pacific Vancouver",
+      "title": "Pan Pacific sets a festive Sunday brunch",
+      "description": "Oceans 999’s Santa Sunday brunch returns December 20, with a buffet, live festive music and a visit from Santa. The hotel has published the menu for diners planning a seasonal meal by the waterfront.",
+      "url": "https://www.panpacific.com/content/dam/pphg-revamp/en/ppyvr/pphg2-0/dining/festive-events/PPYVR_FestiveBuffets_Santa_Brunch_Menu2026.pdf"
+    }
+  ],
+  "watchers": []
+}
