@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-18",
+  "status": "published",
+  "intro": "BC is changing course on the Massey crossing as Vancouver reviews Broadway redevelopment. Today’s edition also covers holiday transit, provincial finances, coding tools, open models, robotics and places to eat and gather this winter.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-18: 9.0/3.0°C; Moderate rain. 2026-12-19: 5.0/1.8°C; Light drizzle. 2026-12-20: 4.3/1.3°C; Light drizzle. 2026-12-21: 1.8/-0.8°C; Overcast. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.0,
+    "low": 3.0
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transportation",
+      "title": "BC chooses a bridge to replace the Massey Tunnel",
+      "summary": "BC has cancelled the proposed replacement tunnel under the Fraser River and will plan a bridge instead. The province says further analysis will establish the bridge’s cost, scope and timeline, with a business case expected in 2027.",
+      "url": "https://news.gov.bc.ca/releases/2026PREM0041-001193",
+      "tag": "Metro Vancouver"
+    },
+    {
+      "section": "LOCAL · Housing",
+      "title": "Vancouver orders review of Broadway redevelopment pace",
+      "summary": "Vancouver council has directed staff to examine limits on redevelopment and rezoning along the Broadway corridor, including ways to reduce renter displacement. A report is due by the third quarter of 2027; the motion does not immediately freeze development.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-12-17.html",
+      "tag": "Broadway"
+    },
+    {
+      "section": "LOCAL · Transit",
+      "title": "Metro Vancouver transit will be free on New Year’s Eve",
+      "summary": "TransLink and ICBC will offer free transit across the network from 5 p.m. December 31 until 5 a.m. January 1. Riders planning a night out can check the holiday guide for service information before travelling.",
+      "url": "https://buzzer.translink.ca/2026/12/how-to-ride-transit-free-on-new-years-eve",
+      "tag": "Getting around"
+    },
+    {
+      "section": "LOCAL · Road safety",
+      "title": "Woman dies after East Vancouver bus collision",
+      "summary": "A 90-year-old woman has died in hospital after being struck by a transit bus on December 6, Vancouver police say. The collision occurred at a crosswalk at East 49th Avenue and Victoria Drive.",
+      "url": "https://connectfm.ca/en/news/bc",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Copilot becomes available in Xcode’s built-in assistant",
+      "summary": "GitHub Copilot is generally available in Xcode 27.3’s built-in coding assistant. Developers can configure it in Xcode’s Intelligence settings to work with code and files; the separate Copilot extension remains available.",
+      "url": "https://releasebot.io/updates/github",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "GCPU experiments with agent tools inside GPU memory",
+      "summary": "The open-source GCPU project runs an agent’s supporting tools inside Nvidia GPU memory, including versions of Bash, Git and Python. Its developers are exploring whether keeping work on the GPU can reduce repeated trips to the CPU.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "tag": "AI infrastructure"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "Google patches excessive writes in Antigravity",
+      "summary": "Google has patched an Antigravity issue associated with excessive background writes to solid-state drives. The AI development tool normally updates automatically, but users concerned about drive wear can check which release they are running.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
+      "tag": "Software update"
+    },
+    {
+      "section": "TECHNOLOGY · Network security",
+      "title": "Arista updates guidance on nginx vulnerabilities",
+      "summary": "Arista has updated its advisory on nginx vulnerabilities, including the list of fixed EOS releases and a software extension. Administrators can check the advisory for affected products and remedies appropriate to their installations.",
+      "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25277-security-advisory-0231?format=pdf&tmpl=component",
+      "tag": "Security advisory"
+    },
+    {
+      "section": "TECHNOLOGY · Open models",
+      "title": "Mistral previews two open-weight models",
+      "summary": "Mistral has introduced Mistral 5 Nano and Flash, two open models developed with Nvidia and the Nemotron Coalition. The preview gives developers another set of weights and API options to evaluate for their own workloads.",
+      "url": "https://mistral.ai/fr/news/mistral-5/",
+      "tag": "Open weights"
+    },
+    {
+      "section": "TECHNOLOGY · Research agents",
+      "title": "Perplexity shares an open-weight research model",
+      "summary": "Perplexity has released Hydra 1 Flash, an open-weight model for research agents, alongside a standalone harness and command-line interface. Its research paper describes experiments in which multiple agents divide and coordinate web-research tasks.",
+      "url": "https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf",
+      "tag": "AI agents"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Amazon details a robot manipulation model",
+      "summary": "Amazon’s Frontier AI & Robotics team has described FAR-1 Manipulation and its work evaluating the model on real robots. The research also examines how the robot’s actuators and control system affect movement, linking model development with hardware design.",
+      "url": "https://far.amazon/blog/far-1-manipulation/",
+      "tag": "Robotics"
+    },
+    {
+      "section": "BUSINESS · BC finances",
+      "title": "BC forecasts a $14-billion deficit",
+      "summary": "BC’s fall fiscal update forecasts a $14-billion deficit for 2026–27, higher than in its first quarterly report, and $140.3 billion in taxpayer-supported debt. Rising debt-service costs will put pressure on money available for public services.",
+      "url": "https://news.gov.bc.ca/releases/2026FIN0037-001191",
+      "tag": "Provincial finances"
+    }
+  ],
+  "markets": [
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-09 policy announcement: increased by 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-20 · 7:30 p.m. · ANNEX, 823 Seymour Street, Vancouver",
+      "title": "Opera for the Dead opens at PuSh",
+      "description": "Mindy Meng Wang and Monica Lim combine Chinese mourning traditions, electronic sound and interactive visuals in a performance about loss and remembrance. The work also plays January 21; the festival notes haze and flashing lights.",
+      "url": "https://pushfestival.ca/shows/opera-for-the-dead/"
+    },
+    {
+      "date": "2027-01-26 · The Improv Centre, Granville Island, Vancouver",
+      "title": "The Heat brings improv to Granville Island",
+      "description": "The Improv Centre’s international comedy festival brings visiting performers and local audiences together for shows, workshops and a community talkback. Its festival page provides the program and ticket links for advance planning.",
+      "url": "https://theimprovcentre.ca/the-heat/"
+    },
+    {
+      "date": "2027-01-31 · 4 p.m. · Orpheum, Vancouver",
+      "title": "VSO marks Lunar New Year",
+      "description": "Conductor Trevor Wilson and violinist Ning Feng join the Vancouver Symphony Orchestra for a Lunar New Year program including the Butterfly Lovers’ Concerto. A family zone and lion dance precede the concert in the Orpheum lobby.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · 4–7 p.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour at FriendsQuarters",
+      "description": "BC + AI invites people to bring a question or a half-built project to its monthly Friday gathering. The downtown session offers a casual setting for meeting other people working with AI; registration is on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-16 · 10 a.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday robotics workshop",
+      "description": "The Cyber Deck community gathers for a Saturday workshop focused on robotics and making. Builders can register through the organizer’s event page and meet other people interested in hands-on technology projects.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-02-24 · 6–10 p.m. · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI meets at the Space Centre",
+      "description": "BC + AI’s community evening opens with networking before announcements and presentations. The organizer plans to announce the theme and speakers on the registration page and says the event is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "November 2026 · 1164 Robson Street, Vancouver",
+      "title": "Cafe Avero takes over the former PAUL space",
+      "description": "Local brand Avero opened an all-day European-style café in the former PAUL space on Robson Street in November. The café serves brunch, baking and coffee, with familiar pastries joined by new dishes.",
+      "url": "https://www.chopsbook.com/en/blogs/avero-vancouver-cafe-robson-seymour"
+    },
+    {
+      "date": "2026-11-30 to 2026-12-23 · P2B Restaurant, Vancouver",
+      "title": "P2B serves a festive menu through December 23",
+      "description": "P2B Restaurant at the Pinnacle Hotel Harbourfront is serving a festive dining menu through December 23. Diners can choose seasonal à la carte dishes or a three-course menu for a downtown holiday meal.",
+      "url": "https://pinnacleharbourfronthotel.com/blog/holiday-dining-p2b-restaurant-vancouver-2026/"
+    },
+    {
+      "date": "December 2026 · 1101 Denman Street, Vancouver",
+      "title": "Sodam brings Korean chicken dishes to Denman",
+      "description": "Sodam Korean Dining and Bar has opened in the West End under chef Jacob Jung and his co-owners. Its chicken-focused menu includes whole-chicken hot pot, country-style fried chicken and dakgomtang, a Korean chicken soup.",
+      "url": "https://dailyhive.com/vancouver/now-open-restaurants-vancouver-december-2026"
+    }
+  ],
+  "watchers": []
+}
