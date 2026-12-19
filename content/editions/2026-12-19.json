@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-19",
+  "status": "published",
+  "intro": "The Whitecaps have won their first MLS Cup, while BC restores student loans at private-school locations. This morning’s edition also covers Canadian retail spending, coding tools, model security, winter dining and upcoming gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-19: 6.0/1.7°C; Overcast. 2026-12-20: 5.6/0.8°C; Overcast. 2026-12-21: 3.4/0.2°C; Overcast. 2026-12-22: 2.3/-0.2°C; Overcast. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.0,
+    "low": 1.7
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Sports",
+      "title": "Whitecaps win their first MLS Cup at home",
+      "summary": "Vancouver defeated the New England Revolution 1–0 at BC Place on Friday to win its first MLS Cup. Substitute Mathías Laborda scored the winner before a Whitecaps MLS-era home record crowd of 54,620.",
+      "url": "https://www.mlssoccer.com/news/vancouver-whitecaps-fc-win-2026-mls-cup-presented-by-audi",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Education",
+      "title": "BC restores student loans at 185 private-school locations",
+      "summary": "BC has lifted its suspension of student-loan payments for students at 185 private post-secondary institution locations. The province says funding could begin reaching affected students in the coming week while a review of irregularities continues.",
+      "url": "https://news.gov.bc.ca/releases/2026FIN0040-001201",
+      "tag": "Student aid"
+    },
+    {
+      "section": "LOCAL · Recreation",
+      "title": "Grouse and Cypress open their ski slopes",
+      "summary": "Grouse Mountain and Cypress Mountain have opened their ski slopes earlier than they did last season. Grouse says recent snowfall, supplemented by snowmaking, helped it prepare the mountain for skiers and snowboarders.",
+      "url": "https://vancouver.citynews.ca/2026/12/18/cypress-and-grouse-ski-slopes-open-earlier-than-in-2025/",
+      "tag": "North Shore"
+    },
+    {
+      "section": "LOCAL · Housing",
+      "title": "Court approval sought for Birch Street rental tower sale",
+      "summary": "A proposed $130.5-million sale of an insolvent rental tower at Broadway and Birch Street awaits BC Supreme Court approval. The court-appointed monitor selected the offer because it provided the largest recovery for BC Housing, the principal secured creditor.",
+      "url": "https://businessexaminer.ca/real-estate/item/2538-birch-street-tower-sale-bc-housing-shortfall/",
+      "tag": "Fairview"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Cohere introduces North Code for enterprise teams",
+      "summary": "Cohere has introduced North Code, combining coding agents and code review with centralized governance. It runs on dedicated Cohere infrastructure now; deployment in customers’ own cloud accounts and on premises is planned for 2027.",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "Voyage AI releases a compressor for agent logs",
+      "summary": "Voyage AI has released ilogs, an open-source tool that uses a small language model to compress text losslessly, including AI agent logs. Its reported results depend on the hardware and data used; compression can trade speed for smaller files.",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "tag": "AI infrastructure"
+    },
+    {
+      "section": "TECHNOLOGY · Browser security",
+      "title": "Firefox update fixes a high-impact vulnerability",
+      "summary": "Mozilla has issued Firefox 162.0.1 to fix a high-impact vulnerability involving generated content, lists and counters. Firefox users can update their browser to receive the fix and reduce exposure while browsing.",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Locai releases a compressed Nemotron model",
+      "summary": "Locai Labs says it has released Locai-Nemotron-3.5-59GB, a compressed version of Nvidia’s Nemotron 3.5 Super VL model. The company positions it for local coding-agent workloads; its performance comparisons are based on its own measurements.",
+      "url": "https://www.einpresswire.com/article-pdf/963472371/locai-labs-compresses-nvidia-nemotron-3-5-super-vl-to-run-up-to-50-concurrent-coding-agents-on-a-single-gpu",
+      "tag": "Local AI"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Driverless robotaxi trial expands in Zagreb",
+      "summary": "Pony.ai and Verne say their fully driverless trial now covers more than 100 kilometres of Zagreb roads, beyond its initial airport route. Invited passengers can book rides through the Verne app as the companies expand the test.",
+      "url": "https://blog.pony.ai/verne-and-pony-ai-expand-fully-driverless-robotaxi-rides-for-invited-passengers-in-zagreb/",
+      "tag": "Autonomous vehicles"
+    },
+    {
+      "section": "TECHNOLOGY · Model security",
+      "title": "Researchers find malicious model files on Hugging Face",
+      "summary": "Kaspersky says it found malicious model files on Hugging Face that could give an attacker remote access when loaded. Developers should verify downloaded files and their publishers; the researchers recommend safer formats such as safetensors where available.",
+      "url": "https://www.kaspersky.com/about/press-releases/kaspersky-finds-malicious-ai-models-on-hugging-face-getting-remote-access-to-victims-devices",
+      "tag": "AI security"
+    },
+    {
+      "section": "BUSINESS · Housing",
+      "title": "Canadian home sales retreat in November",
+      "summary": "The Canadian Real Estate Association says home sales recorded over Canadian MLS systems fell 4.4% from October to November on a seasonally adjusted basis. The decline returned activity to levels seen early in the year.",
+      "url": "https://creastats.crea.ca/en-ca/",
+      "tag": "Housing market"
+    },
+    {
+      "section": "BUSINESS · Interest rates",
+      "title": "Bank of Japan raises its policy rate",
+      "summary": "The Bank of Japan raised its short-term policy rate to around 1.5% in its December decision. The change continues Japan’s move away from exceptionally low rates and matters for global borrowing and currency markets.",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "tag": "Global economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,779.31",
+      "change": "2026-12-18 regular-session close: up 0.72%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "change": "2026-12-18 regular-session close: up 1.46%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,888.18",
+      "change": "2026-12-18 regular-session close: up 1.92%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published account of the December 9 policy announcement: increased by 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-24 · Jack Poole Plaza, Vancouver",
+      "title": "Christmas Market continues through Christmas Eve",
+      "description": "The Vancouver Christmas Market brings seasonal food, shopping and entertainment to its European-style village at Jack Poole Plaza. Christmas Eve is its final listed day; the organizer’s site has hours and admission options.",
+      "url": "https://www.vancouverchristmasmarket.com/"
+    },
+    {
+      "date": "2027-01-26 · The Improv Centre, Granville Island, Vancouver",
+      "title": "The Heat brings improv to Granville Island",
+      "description": "The Improv Centre’s international comedy festival runs January 26–31, with visiting performers joining a program of shows and workshops. The festival page lists the schedule and ticket options for planning an evening.",
+      "url": "https://theimprovcentre.ca/the-heat/"
+    },
+    {
+      "date": "2027-01-28 · 8 p.m. · Fei and Milton Wong Experimental Theatre, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s performance draws on Filipino folklore and queer mythology through movement and visual art. The 40-minute PuSh Festival presentation also plays January 29; the festival provides ticket and accessibility information.",
+      "url": "https://pushfestival.ca/shows/void/"
+    },
+    {
+      "date": "2027-01-31 · 4 p.m. · Orpheum, Vancouver",
+      "title": "VSO marks Lunar New Year",
+      "description": "The Vancouver Symphony Orchestra presents a Lunar New Year concert featuring violinist Ning Feng and conductor Trevor Wilson. The program includes the Butterfly Lovers’ Concerto, with a family zone and lion dance before the performance.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · 4–7 p.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour at FriendsQuarters",
+      "description": "BC + AI invites people to bring a question or a half-built project to its January gathering. The downtown session offers a casual setting to meet others working with AI and share ideas.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-16 · 10 a.m. · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday brings makers together",
+      "description": "BC + AI hosts a hands-on workshop for people interested in portable computers, Raspberry Pi and robotics. Participants can bring an idea or parts and work through design and troubleshooting with other builders.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders, communities and technology partners together for panels, workshops and an expo. Its opening day includes discussion circles and an evening reception; registration is available through the organizer.",
+      "url": "https://luma.com/IITC"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 plans Christmas dinner",
+      "description": "Notch8 at Fairmont Hotel Vancouver has scheduled a multi-course Christmas dinner from 5 to 9:30 p.m. The hotel’s event page provides the menu and reservation information for diners planning a downtown holiday meal.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/christmas-dinner-notch8/"
+    },
+    {
+      "date": "2026-12-31 · Showcase Restaurant & Bar, Vancouver",
+      "title": "Showcase sets a New Year’s Eve dinner",
+      "description": "Showcase Restaurant & Bar has published a four-course New Year’s Eve menu featuring choices such as scallops, sablefish and Wagyu sirloin. Its page also lists a later cocktail party with live music and canapés.",
+      "url": "https://www.showcaserestaurant.com/events-and-promotions/"
+    },
+    {
+      "date": "Through 2026-12-31 · Time Out Market, Oakridge Park, Vancouver",
+      "title": "Oakridge food hall serves a holiday menu",
+      "description": "Time Out Market Vancouver’s seasonal menu brings together dishes from more than a dozen kitchens and bars through December 31. Choices include confit turkey, soba and a Christmas-tree-shaped chestnut croissant.",
+      "url": "https://www.timeout.com/vancouver/news/time-out-market-vancouver-is-serving-up-a-festive-feast-for-its-first-holiday-season-121826"
+    }
+  ],
+  "watchers": []
+}
