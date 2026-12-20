@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-20",
+  "status": "published",
+  "intro": "South Coast drivers face winter preparations as Vancouver police warn about vehicle and home thefts. This morning’s edition also covers local AI software, security updates, US construction, a silver-mining deal and winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-20: 5.4/1.0°C; Overcast. 2026-12-21: 3.9/0.4°C; Overcast. 2026-12-22: 2.7/0.2°C; Slight snowfall. 2026-12-23: 5.0/1.4°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 5.4,
+    "low": 1.0
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transportation",
+      "title": "Province prepares bridges for winter weather",
+      "summary": "BC is preparing for possible snow and ice across the South Coast, including on the Port Mann, Alex Fraser and stal̕əw̓asəm bridges. Drivers should allow extra time: intermittent Port Mann HOV-lane closures are planned for winter maintenance.",
+      "url": "https://news.gov.bc.ca/releases/2026MOTI0115-001200",
+      "tag": "Road conditions"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Richmond retail-theft operation leads to 21 arrests",
+      "summary": "Richmond RCMP say a two-day retail-theft operation led to 21 arrests and the recovery of approximately $2,700 in merchandise. Police said ten people were facing theft charges and one person was being referred to restorative justice.",
+      "url": "https://vancouver.citynews.ca/2026/12/19/richmond-boost-bust-2/?rssa=&zoom=3",
+      "tag": "Richmond"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Police seek suspect in west-side home break-ins",
+      "summary": "Vancouver police say a suspect is linked to at least 39 west-side break-ins since 2025, often late at night while residents were asleep. Investigators say the suspect generally entered through unlocked back doors and advise residents to lock them.",
+      "url": "https://vpd.ca/news/2026/12/18/vpd-seek-prolific-blue-glove-man-after-39-break-and-enters-on-west-side/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Vancouver reports rise in catalytic-converter thefts",
+      "summary": "Vancouver police say they have received 165 reports of stolen catalytic converters since September 1, with nearly half reported in the previous six weeks. The warning gives vehicle owners a reason to take precautions and report suspicious activity.",
+      "url": "https://vpd.ca/news/2026/12/17/vpd-investigates-spike-in-catalytic-converter-thefts-across-vancouver/",
+      "tag": "Vehicle theft"
+    },
+    {
+      "section": "LOCAL · Recreation",
+      "title": "Federal funding supports Surrey recreation-centre expansion",
+      "summary": "Ottawa is contributing $3.5 million to the planned Chuck Bailey Recreation Centre expansion in Surrey. The project includes a second gym, fitness facilities, arts and culture spaces and child care; a construction or opening date has not been announced.",
+      "url": "https://apnanews.ca/ottawa-35-million-chuck-bailey-recreation-centre-expansion-surrey/",
+      "tag": "Surrey"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "LocalAI adds agent handoffs and inference controls",
+      "summary": "LocalAI 5.3.0 adds a patched llama.cpp backend, messaging-app handoffs to saved agents and live worker statistics. Its release notes also flag changes to model storage and outputs on some hardware, so operators should review them before upgrading.",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+      "tag": "Local AI"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "OpenCode restores its session sidebar",
+      "summary": "OpenCode 2.6.4 restores a configurable session sidebar and expands browser support for its web interface. The coding tool also updates its experimental desktop plugin system, giving developers more ways to customize the interface.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Software security",
+      "title": "PHP releases fix for shell-escaping vulnerability",
+      "summary": "PHP maintainers have published patched versions addressing a shell-escaping vulnerability affecting certain character-set configurations. Developers should check the advisory against their deployed version and upgrade, particularly where applications pass user-controlled data to shell-related functions.",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Email security",
+      "title": "Barracuda updates guidance on exploited gateway flaw",
+      "summary": "Barracuda says an Email Security Gateway vulnerability has been exploited and advises customers to confirm its security patch is installed. Applying the patch prevents further exploitation but does not remove changes already made to a compromised appliance.",
+      "url": "https://trust.barracuda.com/security/cve-2026-151754",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Account security",
+      "title": "1Password describes fake-interview route into breach",
+      "summary": "1Password says a recent breach began after an employee accepted a fake job interview, leading to stolen GitHub credentials and access to source code. The account illustrates a risk for developers approached with unsolicited recruiting opportunities.",
+      "url": "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview",
+      "tag": "Security"
+    },
+    {
+      "section": "BUSINESS · US housing",
+      "title": "US housing starts fall in November",
+      "summary": "US housing starts fell 7.1% in November, according to TD Economics’ weekly review, with single-family starts at their lowest level since May 2020. The decline points to softer construction activity in a market that matters to Canadian suppliers.",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261218.pdf",
+      "tag": "Construction"
+    },
+    {
+      "section": "BUSINESS · Prices",
+      "title": "US producer prices ease as energy costs fall",
+      "summary": "US producer prices fell 0.1% in November as energy costs dropped, while prices excluding food and energy rose 0.4%. The mixed readings show why businesses and interest-rate watchers continue to monitor underlying price pressures.",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
+      "tag": "US economy"
+    },
+    {
+      "section": "BUSINESS · Mining",
+      "title": "First Majestic agrees to buy Endeavour Silver",
+      "summary": "First Majestic Silver has agreed to acquire Endeavour Silver in a transaction valued at approximately US$2.6 billion. The proposed combination would bring together seven producing silver mines in Mexico and Peru, reshaping the companies’ mining portfolios.",
+      "url": "https://www.investcom.com/2026-12-17/market-report/first-majestic-to-buy-endeavour-silver-in-2-6bn-deal.htm",
+      "tag": "Mining deal"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,779.31",
+      "change": "2026-12-18 regular-session close: up 0.72%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "change": "2026-12-18 regular-session close: up 1.46%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,888.18",
+      "change": "2026-12-18 regular-session close: up 1.92%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision: up 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest gathers independent bands and artists",
+      "description": "United Fest brings 13 bands to two stages at the Waldorf, alongside a local art market. Doors open at 7 p.m. and music starts at 8; the ticket listing includes the lineup and admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Movement and Performance Summit comes to the PNE",
+      "description": "The Exchange Movement & Performance Summit brings circus, stage and sport together at the PNE Forum. The January 30–31 program includes live performances, interactive workshops and demonstrations for visitors interested in movement and performance.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-06 · Karma Lounge, 1161 West Georgia Street, Vancouver",
+      "title": "AI, tech and finance networking",
+      "description": "Sum of Five hosts an evening for founders, engineers, finance professionals and investors at Karma Lounge. The organizer describes a chance to meet potential collaborators and discuss technology and investment; advance tickets are available through Eventbrite.",
+      "url": "https://www.eventbrite.ca/e/vancouver-ai-tech-finance-networking-event-tickets-2003914641637"
+    },
+    {
+      "date": "2027-01-16 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday brings makers together",
+      "description": "BC + AI hosts a hands-on workshop for people interested in portable computers, Raspberry Pi and robotics. Participants can bring an idea or parts and work through design and troubleshooting with other builders.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer plans to announce the theme and speakers on the registration page and notes that the gathering is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "December 2026 · Haisan, Commercial Drive, Vancouver",
+      "title": "Haisan serves a Cantonese-Pacific Northwest tasting menu",
+      "description": "Chef-owner Steven Che’s Haisan combines Cantonese flavours with Pacific Northwest ingredients in a multi-course tasting menu on Commercial Drive. The new restaurant is an option for diners planning a more elaborate evening out.",
+      "url": "https://www.finedininglovers.ca/explore/articles/new-vancouver-restaurant-openings-winter-2026-27"
+    },
+    {
+      "date": "2026-12-19 to 2027-01-10 · Torafuku, Vancouver",
+      "title": "Torafuku offers a limited holiday weekend promotion",
+      "description": "Torafuku lists a holiday promotion on weekends from December 19 through January 10, available between 10 a.m. and noon. Its restaurant page also lists the regular dinner tasting menu and holiday opening information.",
+      "url": "https://www.torafuku.ca/"
+    }
+  ],
+  "watchers": []
+}
