@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-21",
+  "status": "published",
+  "intro": "BC travellers face ferry booking changes and winter road disruptions, while Canadian retail and construction spending have slipped. The edition also covers coding tools, local AI hardware, chip legislation and winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-21: 4.8/0.4°C; Overcast. 2026-12-22: 3.4/-0.2°C; Overcast. 2026-12-23: 5.1/0.7°C; Moderate snowfall. 2026-12-24: 5.0/2.4°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 4.8,
+    "low": 0.4
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Travel",
+      "title": "BC Ferries pauses app bookings after security issue",
+      "summary": "BC Ferries has disabled the Book Now and My Bookings functions in its mobile app after identifying a security vulnerability. Customers can still make and manage reservations on the operator’s website and check schedules in the app.",
+      "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability/",
+      "tag": "Holiday travel"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Coquitlam police report 15 retail-theft arrests",
+      "summary": "Coquitlam RCMP say a two-day retail-theft operation led to 15 arrests and the recovery of approximately $7,120 in merchandise. Police also executed outstanding warrants during the operation, which took place on December 9 and 11.",
+      "url": "https://news.gkmmedia.com/coquitlam-rcmp-retail-theft-operation-december-2026/",
+      "tag": "Coquitlam"
+    },
+    {
+      "section": "LOCAL · Backcountry safety",
+      "title": "Teen dies in avalanche near Golden",
+      "summary": "A 14-year-old Calgary boy died after an avalanche in the Quartz Creek snowmobiling area west of Golden, police say. Search and rescue teams responded after he was caught while snowmobiling with his father in the backcountry Saturday.",
+      "url": "https://calgary.citynews.ca/2026/12/20/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c/",
+      "tag": "BC Interior"
+    },
+    {
+      "section": "LOCAL · Transportation",
+      "title": "Snow and a landslide disrupt BC highway travel",
+      "summary": "Highway 1 between Revelstoke and Golden remained closed for avalanche control on Saturday, while Vancouver Island’s Highway 4 reopened to alternating single-lane traffic after a landslide. Travellers should check current road conditions before setting out.",
+      "url": "https://vancouver.citynews.ca/2026/12/19/traffic-slowly-resumes-but-still-affected-across-british-columbia-after-snowfall/",
+      "tag": "Road conditions"
+    },
+    {
+      "section": "TECHNOLOGY · AI models",
+      "title": "Google introduces Gemini Helium for frequent tasks",
+      "summary": "Google has introduced Gemini Helium across its API, AI Studio and other products, positioning it for high-volume work and coding subagents. Developers can evaluate it for scoped tasks and tool calls alongside larger models.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?linkId=64688560",
+      "tag": "AI development"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Qwen Code adds login and local-agent controls",
+      "summary": "Qwen Code 0.30.9 adds DingTalk login to its web shell and an optional pre-warmed worker pool for locally managed agents. The release also fixes a retry problem introduced in the preceding version.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "CrewAI fixes imports on default installations",
+      "summary": "CrewAI’s 1.15.54 release fixes imports of the agent framework and its tools on a default installation. Developers whose new environments fail at import can check the patch before continuing their setup.",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+      "tag": "Software update"
+    },
+    {
+      "section": "TECHNOLOGY · Voice agents",
+      "title": "Meta makes its real-time voice model available to developers",
+      "summary": "Meta has made Muse Realtime Voice available to outside developers through its model API and integrations including LiveKit and Pipecat. The speech-to-speech model gives application builders another option for conversational voice agents.",
+      "url": "https://tsnmedia.org/meta-muse-realtime-voice/",
+      "tag": "Voice AI"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "AMD demonstrates a large DeepSeek model on one PC",
+      "summary": "AMD has demonstrated DeepSeek V4.1 Flash on a Ryzen AI Max+ system with 192 GB of shared memory, moving part of the model to an SSD. Its preliminary speed figures come from AMD’s own test; hardware configuration matters.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "tag": "Local AI"
+    },
+    {
+      "section": "TECHNOLOGY · Semiconductors",
+      "title": "US Senate passes chip export-control legislation",
+      "summary": "The US Senate has passed legislation that would require licences for certain advanced chip exports to entities connected to countries of concern. The measure would also provide congressional review of proposed licences; it has not become law.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/pdf/CREC-2026-12-19.pdf",
+      "tag": "Chip policy"
+    },
+    {
+      "section": "BUSINESS · Economic outlook",
+      "title": "RBC sees a modest October rebound and a soft quarter",
+      "summary": "RBC economists estimate that Canadian GDP rose 0.1% in October after September’s decline, below Statistics Canada’s initial advance estimate. They say the expected reading presents downside risk to their fourth-quarter growth forecast.",
+      "url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
+      "tag": "Canadian economy"
+    },
+    {
+      "section": "BUSINESS · Technology deals",
+      "title": "Renesas agrees to acquire engineering software firm Aras",
+      "summary": "Japanese chipmaker Renesas plans to acquire Aras, a provider of product lifecycle management software, for a base price of US$2.25 billion in cash. The deal is expected to close in the first half of 2027, subject to approvals.",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-acquisition-aras-corporation",
+      "tag": "Acquisitions"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,779.31",
+      "change": "2026-12-18 regular-session close: up 0.72%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "change": "2026-12-18 regular-session close: up 1.46%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,888.18",
+      "change": "2026-12-18 regular-session close: up 1.92%. Source: https://www.investcom.com/2026-12-18/market-report/nasdaq-up-1-92-and-sp-500-up-1-46-as-us-stocks-rally.htm"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision: up 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The afternoon performance is scheduled to last about two hours, including an intermission.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs independent music with an art market",
+      "description": "United Fest brings 13 bands to two stages at the Waldorf, with a local art market alongside the music. Doors open at 7 p.m. and the show starts at 8.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-28 · Fei and Milton Wong Experimental Theatre, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s performance draws on Filipino folklore and queer mythology through movement and visual art. The 40-minute PuSh Festival presentation also plays January 29; the festival page provides ticket and accessibility information.",
+      "url": "https://pushfestival.ca/shows/void/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns to FriendsQuarters",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering. The downtown event runs from 4 to 7 p.m., with tickets available through the organizer.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-16 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday brings makers together",
+      "description": "BC + AI hosts a hands-on workshop for people interested in portable computers, Raspberry Pi and robotics. Participants can bring an idea or parts and work through design and troubleshooting with other builders.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders and technology partners together for panels, workshops and an expo. The opening day includes discussion circles and an evening reception; the organizer lists registration options online.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community gathers at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer plans to announce the theme and speakers on the registration page and notes that the gathering is photographed and recorded.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "Through 2026-12-23 · P2B Restaurant, Pinnacle Hotel Harbourfront, Vancouver",
+      "title": "P2B’s festive menu runs through Wednesday",
+      "description": "P2B is serving its seasonal dining menu until December 23, with individual dishes and a three-course option. The downtown hotel restaurant offers a timely choice for a holiday lunch or dinner.",
+      "url": "https://pinnacleharbourfronthotel.com/blog/holiday-dining-p2b-restaurant-vancouver-2026/"
+    },
+    {
+      "date": "2026-12-25 · Boulevard Kitchen & Oyster Bar, Vancouver",
+      "title": "Boulevard publishes its Christmas dinner menu",
+      "description": "Boulevard’s Christmas dinner menu includes baked oysters and beef carpaccio among the first courses, followed by seasonal mains. The restaurant has posted the full menu for diners planning a Christmas Day meal downtown.",
+      "url": "https://boulevardvancouver.ca/wp-content/uploads/2026/11/BLVD-Christmas-Day-Dinner-2026.pdf"
+    },
+    {
+      "date": "2026-12-31 · Showcase Restaurant & Bar, Vancouver",
+      "title": "Showcase sets a New Year’s Eve dinner",
+      "description": "Showcase Restaurant & Bar has published a four-course New Year’s Eve menu featuring choices such as scallops, sablefish and Wagyu sirloin. Its page also lists a later cocktail party with live music and canapés.",
+      "url": "https://www.showcaserestaurant.com/events-and-promotions/"
+    }
+  ],
+  "watchers": []
+}
