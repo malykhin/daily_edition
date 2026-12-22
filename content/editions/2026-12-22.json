@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-22",
+  "status": "published",
+  "intro": "Surrey faces decisions on an arena and a community centre, while police investigate two shootings. Today’s edition also covers open-source agents, Canadian exports, market closes and winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-22: 1.9/-2.7°C; Overcast. 2026-12-23: 6.0/1.4°C; Moderate rain. 2026-12-24: 6.3/2.6°C; Slight snowfall. 2026-12-25: 5.9/3.9°C; Slight rain showers. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 1.9,
+    "low": -2.7
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Vancouver police investigate shooting and vehicle fire",
+      "summary": "A man was seriously injured in a shooting near West Pender and Jervis streets Sunday evening, Vancouver police say. Investigators are examining a vehicle fire reported later and are seeking witnesses or dashcam footage.",
+      "url": "https://vancouver.citynews.ca/2026/12/21/vancouver-police-shooting-vehicle-fire/?rssa=&zoom=3",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · City finances",
+      "title": "Surrey weighs $478-million arena proposal",
+      "summary": "Surrey council has been asked to choose between proceeding with a proposed City Centre arena estimated at $478 million and closing the project. The alternative would redirect available funding toward priorities including pools and a property-tax freeze.",
+      "url": "https://thinkpol.ca/2026/12/21/surrey-council-to-choose-between-478-million-arena-and-four-year-tax-freeze/",
+      "tag": "Surrey"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Surrey police investigate Newton shooting",
+      "summary": "A 27-year-old man was taken to hospital with non-life-threatening injuries after a shooting near 120 Street and 64 Avenue early Monday. Surrey police have asked anyone with information or relevant camera footage to contact investigators.",
+      "url": "https://news.gkmmedia.com/newton-shooting-dec-21-2026/",
+      "tag": "Surrey"
+    },
+    {
+      "section": "LOCAL · Community facilities",
+      "title": "Surrey considers changes to Newton community centre",
+      "summary": "Surrey council is considering options for the planned Newton Community Centre, including removing its library component. A local briefing on the council reports says that change would save an estimated $35.7 million on the $310.6-million project.",
+      "url": "https://apnanews.ca/surrey-morning-briefing-monday-december-21-2026/",
+      "tag": "Newton"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Micro1 agrees to acquire OpenHands",
+      "summary": "AI training-data company micro1 has agreed to acquire OpenHands, the open-source platform for building and running agents. OpenHands says users will retain their choice of models and where agents run as its team joins micro1.",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Shanghai AI Laboratory releases a smaller research model",
+      "summary": "Shanghai AI Laboratory has released Sage-A1.5-27B, a downloadable research-agent model under the Apache 2.0 licence. Its model card describes serving with SGLang or vLLM; the reported benchmark results are the developers’ own.",
+      "url": "https://aiexplorershub.com/2026-12-21/",
+      "tag": "Open weights"
+    },
+    {
+      "section": "TECHNOLOGY · AI infrastructure",
+      "title": "Fixstars adds two models to its Japan-hosted service",
+      "summary": "Fixstars says its inference cloud now offers Inkling 2 Small and GLM-5.3-Flash, with access also available through GMO Pepabo’s AI gateway. The additions give developers using the Japan-hosted service two more model choices.",
+      "url": "https://financedetour.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221500100",
+      "tag": "AI services"
+    },
+    {
+      "section": "BUSINESS · Trade",
+      "title": "Canadian exports to non-US markets rise",
+      "summary": "Canadian exports to markets outside the United States reached $225.5 billion from January through October, up more than 30% from a year earlier, according to figures provided to The Canadian Press. Diversifying destinations remains a priority for exporters facing trade uncertainty.",
+      "url": "https://www.hashtaginvesting.com/blog/canadas-non-u-s-exports-surge-as-carney-pursues-new-trading-partners",
+      "tag": "Trade"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "34,956.56",
+      "change": "2026-12-21 regular-session close: up 0.51%. Source: https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-composite-closes-0-51-prozent-higher-as-tech-supports-gains/70693669"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The Vancouver Symphony Orchestra’s event page has ticket information for the afternoon performance.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest brings bands and an art market to the Waldorf",
+      "description": "United Fest gathers independent bands across two stages, with a local art market alongside the music. The ticket listing provides admission options for an evening of live music on East Hastings.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-16 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "Cyber Deck Saturday brings makers together",
+      "description": "BC + AI hosts a hands-on gathering for people interested in portable computers, Raspberry Pi and robotics. Builders can bring parts or an idea and work through projects with others at FriendsQuarters.",
+      "url": "https://luma.com/mechatronix"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders and technology partners together for panels, workshops and an expo. The organizer’s registration page lists ticket options for the gathering at the Sheraton Vancouver Airport Hotel.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, Vancouver",
+      "title": "Vancouver AI community gathers at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer lists registration options and plans to announce the theme and speakers on its event page.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia serves Christmas dinner downtown",
+      "description": "Dahlia’s Christmas Day dinner offers three courses with live music. The menu includes turkey roulade, porchetta and squid ink risotto, with dessert choices including pistachio tiramisù and chocolate-hazelnut cake.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir plans a five-course New Year’s Eve dinner",
+      "description": "The Gastown restaurant will serve a five-course New Year’s Eve dinner from executive chef Jasper Cruickshank and chef de cuisine Baker Hsu. An optional wine pairing accompanies the year-end menu.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    },
+    {
+      "date": "2026-12-31 · Botanist, Vancouver",
+      "title": "Botanist sets a four-course New Year’s Eve menu",
+      "description": "Botanist’s year-end tasting menu includes lobster tortellini with caviar and wood-fired Vancouver Island sablefish. Diners can choose wine or non-alcoholic pairings with the four-course meal, followed by a pastry finale.",
+      "url": "https://www.botanistrestaurant.com/event/new-years-eve-dinner/"
+    },
+    {
+      "date": "December 2026 · La Mezcaleria, 1622 Commercial Drive, Vancouver",
+      "title": "La Mezcaleria introduces a new menu",
+      "description": "The Commercial Drive Mexican restaurant and mezcal bar has introduced a December menu with new moles, seafood diabla and a chef’s parrillada for sharing. Its website lists reservations and the updated menu.",
+      "url": "https://www.lamezcaleria.ca/"
+    }
+  ],
+  "watchers": []
+}
