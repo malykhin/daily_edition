@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-23",
+  "status": "published",
+  "intro": "Surrey has cancelled its arena and advanced planning for a hospital site, while US consumer confidence has weakened. Today’s edition also covers local AI, coding tools, robotics, winter dining and upcoming Vancouver gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-23: 6.2/0.6°C; Moderate rain. 2026-12-24: 8.3/4.8°C; Moderate rain. 2026-12-25: 6.0/3.0°C; Slight rain showers. 2026-12-26: 6.2/3.2°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 6.2,
+    "low": 0.6
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Municipal spending",
+      "title": "Surrey cancels its planned City Centre arena",
+      "summary": "Surrey council has voted to cancel the proposed 10,000-seat City Centre arena, which had been intended as a new home for the Vancouver Giants. A city report put the revised total cost at $478 million.",
+      "url": "https://newsforbc.com/bc-daily-brief-2026-12-22.html",
+      "tag": "Surrey"
+    },
+    {
+      "section": "LOCAL · Home energy",
+      "title": "BC rebate pause leaves some homeowners facing January deadlines",
+      "summary": "Provincially funded residential energy rebates have been paused, with different rules for people already in the application process. Some Energy Savings Program participants must complete eligible upgrades by January 15 or their eligibility-code expiry, whichever comes first.",
+      "url": "https://homeperformance.ca/cleanbc-rebate-programs-paused-on-december-1-2026/",
+      "tag": "Homeowners"
+    },
+    {
+      "section": "LOCAL · Health care",
+      "title": "Surrey advances zoning for a hospital site",
+      "summary": "Surrey council approved a staff report setting up two bylaws for a city-owned site at King George Boulevard and 70 Avenue, including a hospital zone. The zoning work is intended to prepare the land before provincial plans are drawn.",
+      "url": "https://nerranetwork.com/vancouver-summaries.html",
+      "tag": "Surrey"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Pi Roam opens a shared workspace for agents",
+      "summary": "Earendil has released an early version of Pi Roam, an open-source workspace where several people can build and run agents and small applications together. It can run as a desktop application or self-hosted server, with different access roles.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Cloud security",
+      "title": "AWS patches a serverless agent deployment tool",
+      "summary": "AWS has fixed a vulnerability in its Serverless MCP Server’s web application deployment tool. Operators using affected versions with write access should upgrade and review previously deployed CloudFormation stacks for unexpected resources.",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "GitHub retires two Copilot model choices",
+      "summary": "GitHub has deprecated Kimi K3 and MAI-Code-1.1-Flash across Copilot. Developers can move to the replacement models identified in GitHub’s announcement; organization administrators may need to review model policies before teams can use them.",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "tag": "Copilot"
+    },
+    {
+      "section": "TECHNOLOGY · AI models",
+      "title": "Moonshot introduces Kimi K3.2 Flash",
+      "summary": "Moonshot has introduced Kimi K3.2 Flash, a smaller model that accepts images and video and is rolling out across Kimi products. The company says API access and model weights are planned for the coming weeks.",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "tag": "AI models"
+    },
+    {
+      "section": "TECHNOLOGY · Audio models",
+      "title": "Mistral previews a new family of audio models",
+      "summary": "Mistral has made four Voxtral 3.1 models available in public preview through its API and AI Studio. They cover recorded and real-time transcription as well as text-to-speech, giving application developers more audio options to evaluate.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "tag": "Speech technology"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "Pydantic AI changes how agents track withdrawn tools",
+      "summary": "Pydantic AI 2.84.0 records tools removed during an agent run and refuses calls to them, including after a conversation is compacted. The release also adds options for retaining selected capability information through compaction.",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+      "tag": "Agent frameworks"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Google expands its robotics development plugins",
+      "summary": "Google has expanded its Antigravity robotics suite with tools for simulation, hardware design, robot control and human-robot interaction. The company says developers can use MuJoCo to test scenes and printable parts before working with physical hardware.",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "tag": "Robotics"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Magnitude streams a large model from an SSD",
+      "summary": "The open-source Magnitude engine has demonstrated a heavily compressed DeepSeek model on a PC with a 12 GB graphics card by streaming much of it from an SSD. Its reported speed depends on the hardware and storage configuration.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "tag": "Local AI"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,318.07",
+      "change": "2026-12-22 regular-session close: down 0.42%. Source: https://ournews.live/sources/us-markets-december-22-2026-regular-session-data"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,745.98",
+      "change": "2026-12-22 regular-session close: down 1.08%. Source: https://ournews.live/sources/us-markets-december-22-2026-regular-session-data"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The afternoon performance runs approximately two hours, including an intermission; the Vancouver Symphony Orchestra’s page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest brings music and art to the Waldorf",
+      "description": "United Fest brings independent bands to two stages at the Waldorf, with a local art market alongside the music. Doors open at 7 p.m. and the show starts at 8; the listing provides admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-28 · Fei and Milton Wong Experimental Theatre, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s performance draws on Filipino folklore and queer mythology through movement and visual art. The PuSh Festival presentation also plays January 29; the festival page provides tickets and accessibility information.",
+      "url": "https://pushfestival.ca/shows/void/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-02 · Golden Horn Turkish Bakery & Cafe, 2857 Cambie Street, Vancouver",
+      "title": "Vancouver Vibe Coders hosts a Saturday build",
+      "description": "Designers, developers and creative technologists meet for a morning of building with AI at the Cambie Street café. The organizer describes open time to code, design, try tools or ask other participants for help.",
+      "url": "https://www.meetup.com/vancouver-vibe-coders/events/ffzwbvykccbdb/"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders and technology partners together for panels, workshops and an expo. The organizer’s registration page lists ticket options for the gathering at the airport hotel.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer lists registration options and plans to announce the theme and speakers on its event page.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia serves Christmas dinner downtown",
+      "description": "Dahlia’s Christmas Day dinner offers three courses with live music. The menu includes turkey roulade, porchetta and squid ink risotto, with dessert choices including pistachio tiramisu and chocolate-hazelnut cake; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir plans a five-course New Year’s Eve dinner",
+      "description": "The Gastown restaurant will serve a five-course New Year’s Eve dinner from executive chef Jasper Cruickshank and chef de cuisine Baker Hsu. An optional wine pairing accompanies the menu; reservations are prepaid and now non-refundable.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    },
+    {
+      "date": "2026-12-31 · Botanist, Vancouver",
+      "title": "Botanist sets a four-course New Year’s Eve menu",
+      "description": "Botanist’s year-end tasting menu includes lobster tortellini with caviar and wood-fired Vancouver Island sablefish. Diners can choose wine or non-alcoholic pairings with the four-course meal, followed by a pastry finale.",
+      "url": "https://www.botanistrestaurant.com/event/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
