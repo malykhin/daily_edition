@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-24",
+  "status": "published",
+  "intro": "A coastal storm has disrupted holiday travel, while Surrey has approved a winter shelter site. This morning also brings Canadian growth figures, software security updates, local AI tools and plans for Vancouver’s winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-24: 7.7/3.9°C; Moderate rain. 2026-12-25: 5.9/2.4°C; Slight snowfall. 2026-12-26: 5.0/3.3°C; Slight rain. 2026-12-27: 6.5/3.5°C; Moderate rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.7,
+    "low": 3.9
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Holiday travel",
+      "title": "Storm disrupts BC ferry sailings and highway travel",
+      "summary": "Wind forced BC Ferries to cancel sailings on a busy holiday travel day, while snowfall warnings covered highways between Hope and the Interior. Travellers should check current ferry and road conditions before leaving.",
+      "url": "https://globalnews.ca/news/12204737/bc-storm-disrupts-holiday-travel-bc-ferries/",
+      "tag": "Travel"
+    },
+    {
+      "section": "LOCAL · Shelter",
+      "title": "Surrey approves winter shelter site in Whalley",
+      "summary": "Surrey council has approved an extreme-weather response shelter on city land at 10681 135A Street for the winter. The decision adds an emergency shelter location as the region moves through its cold and wet season.",
+      "url": "https://apnanews.ca/surrey-morning-briefing-wednesday-december-23-2026/",
+      "tag": "Surrey"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Charges approved after two Vancouver break-ins",
+      "summary": "BC prosecutors have approved two break-and-enter charges following a Vancouver police investigation into incidents at two homes on December 16. Police say a safe containing cash and family heirlooms was allegedly stolen from one residence.",
+      "url": "https://www.sherepunjabradio.ca/news-details/1798050587",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Supply-chain security",
+      "title": "PyMilvus removes compromised Python releases",
+      "summary": "Two compromised PyMilvus builds were removed from public package repositories after unauthorized releases appeared through the project’s publishing workflow. Teams should check installed environments and rebuild affected systems; researchers advise rotating credentials accessible to compromised installations.",
+      "url": "https://malwaretips.com/blogs/pymilvus-3-0-6-compromise-check-python-environment-rebuild/",
+      "tag": "Security update"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "SGLang expands support for open model serving",
+      "summary": "The open-source SGLang project has released version 1.0.1 with support and deployment recipes for additional models. Self-hosted operators have more options to evaluate, including Qwen4 and newer Nemotron systems, when planning inference deployments.",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Local AI",
+      "title": "oMLX updates its prompt-processing accelerator",
+      "summary": "oMLX 0.8.9 adds a second version of its Prefill Accelerator, which can stream model layers from a helper system during prompt processing. The maintainer’s reported speeds depend on the model and connected hardware.",
+      "url": "https://github.com/jundot/omlx/releases/",
+      "tag": "Local inference"
+    },
+    {
+      "section": "TECHNOLOGY · AI development",
+      "title": "OpenAI offers selected partners early access to advanced models",
+      "summary": "OpenAI has introduced a program giving selected companies early access to emerging AI capabilities. The company says its initial model has been tested on tasks including chip design and software optimization, although access remains limited to partners.",
+      "url": "https://www.itpro.com/artificial-intelligence/generative-ai/openai-courts-partners-for-early-access-to-advanced-models",
+      "tag": "AI development"
+    },
+    {
+      "section": "TECHNOLOGY · Security",
+      "title": "Researchers report AI-assisted attacks on chip industry",
+      "summary": "A reported campaign against US semiconductor and government targets used an agentic security-testing framework, according to an Okta investigation. The findings underline the importance of reviewing privileged accounts, multifactor authentication and access controls.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "tag": "Cybersecurity"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "Vercel adds batch processing to its AI Gateway",
+      "summary": "Vercel has added beta support for asynchronous AI jobs through its gateway, including evaluations and bulk extraction. Developers can receive results by webhook, but batch requests do not qualify for zero-data-retention modes because providers retain inputs and outputs temporarily.",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "tag": "AI infrastructure"
+    },
+    {
+      "section": "BUSINESS · Canadian economy",
+      "title": "Canadian GDP rebounds modestly in October",
+      "summary": "Canada’s economy grew 0.2% in October after a 0.3% September contraction, with resource extraction and manufacturing offsetting weakness in retail and wholesale trade. Statistics Canada’s preliminary estimate points to a 0.1% November decline.",
+      "url": "https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/",
+      "tag": "GDP"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,274.84",
+      "change": "2026-12-23 regular-session close: up 0.92%. Source: https://canadanewsmedia.ca/tsx-closes-up-323-points-as-miners-and-banks-gain/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "change": "2026-12-23 regular-session close: up 0.82%. Source: https://canadanewsmedia.ca/tsx-closes-up-323-points-as-miners-and-banks-gain/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,028.96",
+      "change": "2026-12-23 regular-session close: up 1.14%. Source: https://canadanewsmedia.ca/tsx-closes-up-323-points-as-miners-and-banks-gain/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: preliminary November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The afternoon performance begins at 2:30 p.m.; the concert page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs independent music with an art market",
+      "description": "United Fest brings independent bands to two stages at the Waldorf, alongside a local art market. Doors open at 7 p.m. and the show starts at 8; the ticket listing has admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-28 · Fei and Milton Wong Experimental Theatre, Vancouver",
+      "title": "VOID brings movement and mythology to PuSh",
+      "description": "Joshua Serafin’s performance draws on Filipino folklore and queer mythology through movement and visual art. The PuSh Festival presentation also plays January 29, and the festival page provides tickets and accessibility information.",
+      "url": "https://pushfestival.ca/shows/void/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns to FriendsQuarters",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering. The downtown drop-in runs from 4 to 7 p.m. and offers a chance to compare notes with other people working with AI.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders and technology partners together for panels, workshops and discussion circles. The organizer lists registration options for the gathering at the Sheraton Vancouver Airport Hotel.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer lists registration options and plans to announce the theme and speakers on the event page.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia serves Christmas dinner downtown",
+      "description": "Dahlia’s Christmas Day dinner offers three courses with live music. The menu includes turkey roulade, porchetta and squid ink risotto, with dessert choices including pistachio tiramisu and chocolate-hazelnut cake; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir plans a five-course New Year’s Eve dinner",
+      "description": "The Gastown restaurant will serve a five-course New Year’s Eve dinner from executive chef Jasper Cruickshank and chef de cuisine Baker Hsu. An optional wine pairing accompanies the menu; reservations are prepaid and non-refundable.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    },
+    {
+      "date": "2026-12-31 · Botanist, Vancouver",
+      "title": "Botanist sets a four-course New Year’s Eve menu",
+      "description": "Botanist’s year-end tasting menu includes lobster tortellini with caviar and wood-fired Vancouver Island sablefish. Diners can choose wine or non-alcoholic pairings with the four-course meal, followed by a pastry finale.",
+      "url": "https://www.botanistrestaurant.com/event/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
