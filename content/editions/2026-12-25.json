@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "status": "published",
+  "intro": "Christmas morning brings a new timeline for BC salmon farms, an airport incident and a warning about scams. There are also developments in coding tools, robotics, security, trade and US business investment, plus winter gatherings and dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-25: 7.6/4.3°C; Moderate snowfall. 2026-12-26: 7.2/3.9°C; Moderate rain. 2026-12-27: 6.3/4.1°C; Slight rain. 2026-12-28: 5.6/3.0°C; Dense drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.6,
+    "low": 4.3
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Education",
+      "title": "BC audit identifies unusual student-loan growth",
+      "summary": "A BC government audit found unusually high growth in student-loan disbursements at about 60 private post-secondary institutions, according to an affidavit. The filing adds detail to the investigation behind November’s loan-payment freeze.",
+      "url": "https://vancouver.citynews.ca/2026/12/23/b-c-post-secondary-audit-found-60-institutions-where-loans-soared/?rssa=",
+      "tag": "Student aid"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Police renew warning after East Vancouver blessing scam",
+      "summary": "Vancouver police say a woman handed cash and jewellery to three strangers on December 21 and later found the valuables had been switched. Police advise people facing alarming demands to speak with someone they trust.",
+      "url": "https://vpd.ca/news/2026/12/22/pressure-and-urgency-are-the-tactics-warns-the-vpd-about-blessing-scams/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Aviation",
+      "title": "Aircraft make contact at Vancouver airport",
+      "summary": "An Air Canada aircraft bound for London made contact with a parked Air New Zealand plane while pushing back at Vancouver International Airport. Air Canada says it is reviewing the incident and took its aircraft out of service for inspection.",
+      "url": "https://toronto.citynews.ca/2026/12/24/air-canada-reviewing-contact-with-parked-air-new-zealand-airplane-in-vancouver/",
+      "tag": "Travel"
+    },
+    {
+      "section": "LOCAL · Weather",
+      "title": "Coastal flooding statement follows BC storm",
+      "summary": "A coastal flooding statement was issued across BC’s coast as a storm surge arrived Thursday, while heavy snow disrupted Interior highways. Travellers should check current road conditions and warnings before setting out.",
+      "url": "https://www.winnipegfreepress.com/canada/2026/12/24/heavy-snowfall-hampers-travel-on-major-b-c-highways-on-christmas-eve",
+      "tag": "Travel"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Copilot for JetBrains adds scheduled automations",
+      "summary": "GitHub’s December 24 update adds preview scheduling and cancellation for Copilot automations in JetBrains, alongside remote chat and MCP interaction improvements. Developers can evaluate scheduled runs and their repository permissions before relying on unattended work.",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Anthropic and Arm work on a framework for physical agents",
+      "summary": "Anthropic and Arm are developing a shared framework intended to help AI agents find and interact with equipment from different manufacturers. The research preview explores coordination between software agents and devices in laboratories and factories.",
+      "url": "https://www.techradar.com/pro/we-actually-dont-know-everywhere-it-will-take-us-anthropic-and-arm-want-to-help-take-ai-agents-out-into-the-real-world-could-a-new-generation-of-smarter-more-capable-robots-be-just-around-the-corner",
+      "tag": "Embedded systems"
+    },
+    {
+      "section": "TECHNOLOGY · Agent security",
+      "title": "Researchers identify prompt-injection risk in Odysseus",
+      "summary": "Security researchers found that untrusted material, including feed headlines and calendar invitations, could carry harmful instructions to the Odysseus AI agent. The report discusses restricting check-ins or using the latest development release while awaiting a stable patch.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "tag": "Security"
+    },
+    {
+      "section": "TECHNOLOGY · AI infrastructure",
+      "title": "Cohere and Aleph Alpha complete merger",
+      "summary": "Cohere and Germany’s Aleph Alpha have completed their merger, combining their enterprise AI work across Canada and Europe. The companies say they will continue investing in both countries and infrastructure intended to give customers control over deployments.",
+      "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+      "tag": "AI companies"
+    },
+    {
+      "section": "TECHNOLOGY · Software security",
+      "title": "1Password changes developer security after breach",
+      "summary": "Following its recently disclosed breach, 1Password has tightened release procedures and limited access to production publishing credentials. The company is also moving away from corporate Linux PCs after identifying gaps in available endpoint security tools.",
+      "url": "https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools",
+      "tag": "Security"
+    },
+    {
+      "section": "TECHNOLOGY · Open-source security",
+      "title": "Vercel removes malicious agent skills",
+      "summary": "Vercel removed malicious listings from its skills.sh directory after attackers impersonated popular AI-agent skills, according to a security report. Users should check installation sources carefully; the platform is adding warnings for skills that have not been scanned.",
+      "url": "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials",
+      "tag": "Supply chain"
+    },
+    {
+      "section": "TECHNOLOGY · Makers",
+      "title": "Raspberry Pi plans to close its Cambridge store",
+      "summary": "Raspberry Pi will close its flagship Cambridge store on December 31. The shop has offered hardware and accessories as well as demonstrations and hands-on learning; the company has not ruled out future pop-up stores.",
+      "url": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
+      "tag": "Raspberry Pi"
+    },
+    {
+      "section": "BUSINESS · Trade",
+      "title": "Canadian export diversification remains uneven",
+      "summary": "A Reuters analysis found rising non-US sales of commodities including gold, crude oil and canola, while manufacturers faced greater difficulty finding replacement markets. Integrated supply chains and shipping costs complicate diversification for businesses exposed to US tariffs.",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/23/business-20261223-1-1797974151.pdf?ts=1797974151#page=3",
+      "tag": "Trade"
+    },
+    {
+      "section": "BUSINESS · US economy",
+      "title": "US durable-goods orders fall in November",
+      "summary": "US durable-goods orders fell 1.6% in November after a revised increase in October, with lower aircraft orders contributing to the decline. KPMG says shipments of core capital goods point to slower business equipment spending in the fourth quarter.",
+      "url": "https://kpmg.com/us/en/articles/2026/november-2026-durable-goods.html",
+      "tag": "Investment"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,460.25",
+      "change": "2026-12-24 shortened-session close: up 0.53%. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "2026-12-24 shortened-session close: up 52.49 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,187.15",
+      "change": "2026-12-24 shortened-session close: up 158.19 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The afternoon performance begins at 2:30 p.m.; the concert page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs independent music with an art market",
+      "description": "United Fest brings independent bands to two stages at the Waldorf, alongside a local art market. Doors open at 7 p.m. and the show starts at 8; the ticket listing has admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-31 · Orpheum, Vancouver",
+      "title": "VSO marks Lunar New Year",
+      "description": "The Vancouver Symphony Orchestra presents a Lunar New Year concert featuring violinist Ning Feng and conductor Trevor Wilson. The program includes the Butterfly Lovers’ Concerto, with a family zone and lion dance before the performance.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns to FriendsQuarters",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering. The downtown session runs from 4 to 7 p.m. and offers a chance to compare notes with others working with AI.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day conference brings Indigenous innovators, founders and technology partners together for panels, workshops and discussion circles. The organizer lists registration options for the gathering at the Sheraton Vancouver Airport Hotel.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer lists registration options and plans to announce the theme and speakers on the event page.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-25 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia serves Christmas dinner downtown",
+      "description": "Dahlia’s Christmas Day dinner offers three courses with live music. The menu includes turkey roulade, porchetta and squid ink risotto, with dessert choices including pistachio tiramisu and chocolate-hazelnut cake; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir plans a five-course New Year’s Eve dinner",
+      "description": "The Gastown restaurant will serve a five-course New Year’s Eve dinner from executive chef Jasper Cruickshank and chef de cuisine Baker Hsu. An optional wine pairing accompanies the menu; reservations are prepaid and non-refundable.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    },
+    {
+      "date": "2026-12-31 · Botanist, Vancouver",
+      "title": "Botanist sets a four-course New Year’s Eve menu",
+      "description": "Botanist’s year-end tasting menu includes lobster tortellini with caviar and wood-fired Vancouver Island sablefish. Diners can choose wine or non-alcoholic pairings with the four-course meal, followed by a pastry finale.",
+      "url": "https://www.botanistrestaurant.com/event/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
