@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-26",
+  "status": "published",
+  "intro": "Boxing Day brings revised northern ferry schedules and a Surrey beach decision. There are also developments in Python security, local AI, Canadian wholesale trade and US shopping, plus winter concerts and dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-26: 8.5/3.9°C; Slight snowfall. 2026-12-27: 7.3/3.9°C; Light drizzle. 2026-12-28: 6.0/3.9°C; Slight rain. 2026-12-29: 6.8/3.8°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 8.5,
+    "low": 3.9
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Travel",
+      "title": "Northern ferry schedules change after coastal storm",
+      "summary": "BC Ferries has revised some northern route schedules for December 26–28 because of adverse weather forecasts and warned of possible Boxing Day cancellations on a Haida Gwaii route. Passengers should check their sailing before travelling.",
+      "url": "https://infonews.ca/news/8018386/coastal-flooding-snow-statements-in-place-for-parts-of-bc-on-christmas-day/",
+      "tag": "BC Ferries"
+    },
+    {
+      "section": "LOCAL · Surrey",
+      "title": "Surrey votes to remove Crescent Beach fencing",
+      "summary": "Surrey council has voted to remove fencing along Bayview Street at Crescent Beach. Former mayor Brenda Locke has criticized the decision, while some people living in the area welcome the change.",
+      "url": "https://vancouver.citynews.ca/video/2026/12/24/surrey-city-council-votes-to-remove-crescent-beach-fencing/",
+      "tag": "Crescent Beach"
+    },
+    {
+      "section": "TECHNOLOGY · Supply-chain security",
+      "title": "Compromised AdalFlow releases targeted developer credentials",
+      "summary": "StepSecurity reports that nine malicious AdalFlow releases on PyPI ran a credential stealer when imported. Teams that used versions 1.1.5 through 1.1.13 should treat affected environments as compromised and rotate exposed credentials from a clean system.",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "tag": "Python security"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Open-source project turns Xbox consoles into local AI servers",
+      "summary": "The xllama project runs language models on Xbox Series X and S consoles in Developer Mode, with a local-network API and chat interface. The experiment gives owners another way to explore inference on hardware they already have.",
+      "url": "https://www.windowscentral.com/gaming/xbox/this-open-source-project-turns-an-xbox-series-x-s-console-into-a-local-ai-server-with-fascinating-results",
+      "tag": "Local AI"
+    },
+    {
+      "section": "TECHNOLOGY · Embedded systems",
+      "title": "Tiny speech model fits inside a QR code",
+      "summary": "Ampixa Labs has compressed a text-to-speech model into a QR code, although a separate speech program still converts text into sounds. A larger version has also been demonstrated on an ESP32-S3, showing a possible route to small-device speech.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+      "tag": "Speech models"
+    },
+    {
+      "section": "TECHNOLOGY · AI research",
+      "title": "Analysis compares laptop-sized models with frontier systems",
+      "summary": "An analysis using the Epoch Capabilities Index compares compressed models small enough for a 48 GB laptop with leading AI systems. It finds progress in smaller models, while the gap with the current frontier remains substantial and varies by task.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "tag": "Local inference"
+    },
+    {
+      "section": "TECHNOLOGY · Agent security",
+      "title": "AWS details third-party checks for AI agents",
+      "summary": "AWS has described how third-party guardrails can check prompts, model responses and tool interactions through Bedrock AgentCore policy. Teams can evaluate policy results in a non-blocking mode before deciding how to enforce controls on agent actions.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Robot navigation startup Tera raises funding",
+      "summary": "Tera, which is developing spatial reasoning technology for robot navigation, has raised US$16 million in a Series A round led by Tamarack and King River. The funding supports its work on how autonomous machines interpret their surroundings.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "tag": "Robotics"
+    },
+    {
+      "section": "BUSINESS · Canadian economy",
+      "title": "Wholesale sales likely rebounded in November",
+      "summary": "Statistics Canada’s advance indicator points to a 1.3% rise in November wholesale sales, helped by vehicles and building materials. The estimate excludes petroleum and grain categories and is more subject to revision than the regular monthly release.",
+      "url": "https://economist.media/canada-november-2026-wholesale-sales-advance-indicator/",
+      "tag": "Wholesale trade"
+    },
+    {
+      "section": "BUSINESS · Economic outlook",
+      "title": "TD identifies trade and investment as 2027 tests",
+      "summary": "TD Economics says trade and energy developments could have the largest near-term effects on Canada’s economy in 2027. Its year-end outlook also points to labour-market growth and business investment as areas to watch.",
+      "url": "https://economics.td.com/ca-weekly-bottom-line?linkId=105655238",
+      "tag": "Outlook"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,460.25",
+      "change": "2026-12-24 shortened-session close: up 185.41 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "2026-12-24 shortened-session close: up 52.49 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,187.15",
+      "change": "2026-12-24 shortened-session close: up 158.19 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision: up 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-17 · Fortune Sound Club, 147 East Pender Street, Vancouver",
+      "title": "Worakls brings his orchestral show to Fortune Sound",
+      "description": "Composer and producer Worakls brings his cinematic orchestral show to Chinatown following the release of From One Blink To Another. Fortune Sound Club lists tickets for the January performance, which is restricted to attendees aged 19 and over.",
+      "url": "https://www.fortunesoundclub.com/events/worakls26"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs independent music and an art market",
+      "description": "United Fest brings bands to two stages at the Waldorf, with a local art market alongside the music. Doors open at 7 p.m. and the show starts at 8; the listing has ticket options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-31 · Orpheum, Vancouver",
+      "title": "VSO marks Lunar New Year",
+      "description": "The Vancouver Symphony Orchestra presents a Lunar New Year concert featuring violinist Ning Feng and conductor Trevor Wilson. The program includes the Butterfly Lovers’ Concerto, with a family zone and lion dance before the performance.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites people to bring a question or a half-built project to its January gathering at FriendsQuarters. The Friday session runs from 4 to 7 p.m.; tickets are listed on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings founders, professionals, Nations and technology partners together. Its themes include digital futures, Indigenous innovation and critical infrastructure, with registration options on the organizer’s page.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-02-24 · H.R. MacMillan Space Centre, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening combines networking with announcements and presentations at the Space Centre. The organizer lists registration options and plans to announce the theme and speakers on the event page.",
+      "url": "https://luma.com/vanai-2027-02"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · L’Abattoir, 217 Carrall Street, Vancouver",
+      "title": "L’Abattoir prepares a New Year’s Eve dinner",
+      "description": "The Gastown restaurant is planning a five-course New Year’s Eve dinner, with an optional wine pairing. Reservations are prepaid and are now non-refundable; the restaurant asks diners with menu questions to contact it before booking.",
+      "url": "https://www.labattoir.ca/upcomingdinners/nye2026"
+    },
+    {
+      "date": "2026-12-31 · Botanist, Vancouver",
+      "title": "Botanist offers a four-course year-end menu",
+      "description": "Botanist’s New Year’s Eve dinner includes lobster tortellini with caviar and wood-fired Vancouver Island sablefish. Diners can choose wine or non-alcoholic pairings with the four-course meal, followed by a pastry finale.",
+      "url": "https://www.botanistrestaurant.com/event/new-years-eve-dinner/"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 plans seven courses for New Year’s Eve",
+      "description": "Notch8’s year-end dinner features a seven-course menu with scallop crudo, truffle chestnut cappellacci and a choice of mains. The hotel restaurant lists two seating periods; later diners may stay for the countdown.",
+      "url": "https://www.notch8-dining.com/event/new-years-eve/"
+    },
+    {
+      "date": "2026-12-31 · Tutto Restaurant & Bar, 901 Homer Street, Vancouver",
+      "title": "Tutto offers a tasting menu and à la carte dining",
+      "description": "Tutto has set a four-course chef’s tasting menu for New Year’s Eve in Yaletown. Diners can also order individual dishes from the special menu or choose from the regular dinner menu throughout the evening.",
+      "url": "https://tuttorestaurant.ca/nye-2026"
+    }
+  ],
+  "watchers": []
+}
