@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-27",
+  "status": "published",
+  "intro": "Boxing Day brought power outages across British Columbia and followed a delayed ferry sailing. Today’s edition also looks at robot training, software security, Canadian economic indicators, winter performances and New Year’s Eve dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-27: 7.3/4.0°C; Dense drizzle. 2026-12-28: 9.0/4.8°C; Light drizzle. 2026-12-29: 7.0/4.9°C; Slight rain. 2026-12-30: 8.7/5.6°C; Slight rain. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.3,
+    "low": 4.0
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Power",
+      "title": "Windstorm leaves thousands without electricity",
+      "summary": "BC Hydro’s outage map showed approximately 16,600 customers without power across the province on Boxing Day, including households on southern Vancouver Island, the Lower Mainland and the Sunshine Coast. Customers can check the utility’s current map for restoration estimates.",
+      "url": "https://globalnews.ca/news/12207228/atlantic-canada-chrirtmas-storms-power-returns/",
+      "tag": "BC Hydro"
+    },
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Police dog recovering after West End break-in",
+      "summary": "A Vancouver police dog needed surgery after being cut by broken glass while searching for a suspect following a Christmas morning break-in near Davie and Burrard streets. Police say the suspect was not found and are seeking information or dashcam footage.",
+      "url": "https://vancouver.citynews.ca/2026/12/26/police-dog-injured/?rssa=&zoom=3",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · Ferries",
+      "title": "Smoking vehicle delays Christmas sailing",
+      "summary": "A Horseshoe Bay-to-Nanaimo sailing left 42 minutes late on Christmas morning after heavy smoke came from a vehicle on the Queen of Cowichan’s car deck. BC Ferries warned subsequent trips could also run late; travellers should check current sailing information.",
+      "url": "https://canadanewsmedia.ca/bc-ferries-queen-of-cowichan-vehicle-smoke-christmas/",
+      "tag": "Travel"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Figure puts a fleet to work on one household task",
+      "summary": "Figure AI has shown 400 humanoid robots practising loading dishwashers at its research facility, with their experiences uploaded to a shared system every five minutes. The experiment tests fleet learning on a practical task; the demonstration does not establish household-ready performance.",
+      "url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
+      "tag": "Robotics"
+    },
+    {
+      "section": "TECHNOLOGY · Embedded systems",
+      "title": "Renesas and Atom explore chips for humanoid robots",
+      "summary": "Renesas and Tokyo robotics company Atom have signed a memorandum to study semiconductors for humanoid robots and potential robot use at chip manufacturing sites. Their proposed work brings together real-time control, power management and testing in industrial environments.",
+      "url": "https://www.automation-mag.com/news/119091-semiconductors-and-physical-ai-for-humanoid-robotics",
+      "tag": "Semiconductors"
+    },
+    {
+      "section": "TECHNOLOGY · Open-source security",
+      "title": "Red Hat reports progress on Java vulnerability fixes",
+      "summary": "Red Hat says Lightwell, its initiative with IBM, has identified and remediated more than 1,000 previously unknown Java vulnerabilities. The companies’ reported work highlights the continuing task of finding, testing and deploying fixes across software dependencies.",
+      "url": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat",
+      "tag": "Software security"
+    },
+    {
+      "section": "TECHNOLOGY · Developer tools",
+      "title": "t3os alpha addresses security-review findings",
+      "summary": "The t3os project’s alpha 0.0.5 release addresses two issues identified during a security review, including SSH password handling and ownership of agent screens. Anyone experimenting with the early release should review the changes before continuing to use an older build.",
+      "url": "https://newruntime.com/posts/t3os-alpha-0-0-5-fixes-ssh-password-d14f8b/",
+      "tag": "Open source"
+    },
+    {
+      "section": "PROMOTION · Local AI",
+      "title": "Bring a Nekoni demo to Vancouver AI",
+      "summary": "BC + AI invites builders to bring demos to its January 27 community meetup at the H.R. MacMillan Space Centre. A practical local-agent walkthrough could introduce Nekoni to a relevant audience and point interested attendees to https://github.com/nekonihq/nekoni.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp",
+      "tag": "Opportunity"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,460.25",
+      "change": "2026-12-24 shortened-session close: up 185.41 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "2026-12-24 shortened-session close: up 52.49 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,187.15",
+      "change": "2026-12-24 shortened-session close: up 158.19 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision: raised 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-17 · Fortune Sound Club, 147 East Pender Street, Vancouver",
+      "title": "Worakls plays Fortune Sound Club",
+      "description": "Composer and producer Worakls brings his orchestral show to Chinatown on a Sunday evening. Fortune Sound Club lists the performance for 7:30 to 10 p.m. and links to tickets from its event page.",
+      "url": "https://www.fortunesoundclub.com/events/worakls26"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest combines bands and a local art market",
+      "description": "United Fest gathers 13 bands across two stages at the Waldorf, alongside a local art market. Doors open at 7 p.m. and the show starts at 8; admission options are listed by the ticket seller.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange brings circus, sport and performance together",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with demonstrations, workshops, a marketplace and live performances. Saturday admission includes the evening circus showcase; the ticket seller also lists show-only admission.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    },
+    {
+      "date": "2027-01-31 · Orpheum, Vancouver",
+      "title": "Vancouver Symphony celebrates Lunar New Year",
+      "description": "The Vancouver Symphony Orchestra presents its Lunar New Year concert at the Orpheum on Sunday afternoon. The program includes Li Huanzhi’s Spring Festival Overture, and the orchestra’s event page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/lunar-new-year-with-the-vso/"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The event runs from 4 to 7 p.m.; the organizer’s page provides tickets and venue details.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings innovators, founders, Nations and technology partners together for panels, workshops and an expo. Its themes include digital futures, Indigenous innovation and critical infrastructure; registration is listed by the organizer.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community gathers at the Space Centre",
+      "description": "BC + AI’s community evening opens with networking at 6 p.m. and moves to announcements and presentations at 7. Builders are invited to bring a demo; the organizer will announce the speakers and theme on its event page.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia sets a three-course New Year’s Eve dinner",
+      "description": "Dahlia’s year-end menu offers choices including scallops with cauliflower velouté and filet mignon, followed by panna cotta or chocolate-hazelnut torta. The restaurant lists two seating periods and live music; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · The Observatory, Grouse Mountain, North Vancouver",
+      "title": "The Observatory plans a mountaintop tasting menu",
+      "description": "The Observatory is serving a six-course New Year’s Eve menu with seafood, foie gras and a choice of venison or rainbow trout. Reservations include mountain admission from 4 p.m.; dinner seatings begin at 5 and 8:30.",
+      "url": "https://www.grousemountain.com/the-observatory/new-year-s-eve-dinner"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 pairs seven courses with live music",
+      "description": "Notch8’s New Year’s Eve dinner includes seven courses and live music through the evening. The hotel restaurant lists an early seating and a later seating that runs through midnight, with a children’s menu also available.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
