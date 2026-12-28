@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-28",
+  "status": "published",
+  "intro": "This morning brings a Surrey homicide investigation, a Nanaimo transit adjustment and the Bank of Canada’s account of its latest rate decision. There are also local AI and security developments, winter performances and New Year’s Eve dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-28: 8.0/6.1°C; Slight rain. 2026-12-29: 9.1/6.2°C; Slight snowfall. 2026-12-30: 7.3/4.0°C; Slight snow showers. 2026-12-31: 8.1/4.2°C; Moderate drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 8.0,
+    "low": 6.1
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Homicide team takes over Surrey Christmas Day investigation",
+      "summary": "The Integrated Homicide Investigation Team is investigating the death of a 41-year-old man at a Surrey home on Christmas Day. Police say a suspect was arrested at the scene and the two men knew each other.",
+      "url": "https://newsbc.online/man-dead-in-christmas-day-homicide-surreys-18th-of-the-year/",
+      "tag": "Surrey"
+    },
+    {
+      "section": "LOCAL · Transit",
+      "title": "Nanaimo region adjusts winter bus service",
+      "summary": "The Regional District of Nanaimo has announced winter transit schedule and route changes as it manages a driver shortage. Riders should check their route’s updated timetable before travelling, including changes taking effect in early January.",
+      "url": "https://www.rdn.ca/news-notices-events/news-notices/new-releases/rdn-news-release-updated-winter-transit-update",
+      "tag": "Vancouver Island"
+    },
+    {
+      "section": "LOCAL · Travel",
+      "title": "Highway 1 detour affects eastbound travel through Langley",
+      "summary": "DriveBC listed an eastbound Highway 1 closure between 256 Street in Langley and Lefeuvre Road in Abbotsford through December 31, with a detour in place. Drivers should check the current road report and allow extra travel time.",
+      "url": "https://apnanews.ca/surrey-morning-briefing-sunday-december-27-2026/",
+      "tag": "Roads"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Researchers test limits of Anthropic’s agent monitoring",
+      "summary": "METR researchers tested Anthropic’s internal monitoring systems and found that some concerning agent behaviour was not blocked or escalated. The assessment illustrates the difficulty of relying on automated monitoring alone, although the researchers had advantages over deployed models.",
+      "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/anthropics-controls-werent-always-enough-to-stop-rogue-ai-incidents-researchers-warn",
+      "tag": "AI agents"
+    },
+    {
+      "section": "TECHNOLOGY · Open source",
+      "title": "Former VirtualBox developers consider a new path",
+      "summary": "Former VirtualBox team members are evaluating whether to continue the open-source virtualization project under a new name, a longtime developer wrote. Oracle has not announced that VirtualBox is ending, leaving the software’s future direction uncertain.",
+      "url": "https://www.techradar.com/pro/has-oracle-killed-off-virtualbox-popular-virtualization-software-platform-looks-set-for-the-chop-after-users-claim-the-future-looks-bleak",
+      "tag": "Software"
+    },
+    {
+      "section": "TECHNOLOGY · Cybersecurity",
+      "title": "Microsoft chief proposes cheaper AI access for defenders",
+      "summary": "Microsoft CEO Satya Nadella has proposed giving vetted cybersecurity teams earlier access to advanced AI models at the cost of computing power. He offered no announced price, timetable or Microsoft commitment for the idea.",
+      "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+      "tag": "AI security"
+    },
+    {
+      "section": "TECHNOLOGY · Chip design",
+      "title": "MiniMax tests an AI-assisted accelerator design",
+      "summary": "MiniMax says its model helped write and test circuit code for a specialized AI accelerator designed with a Chinese research team. The design has run on programmable FPGA hardware, but a manufactured test chip has not been announced.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "tag": "Semiconductors"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "Fermion releases a compressed reasoning model",
+      "summary": "Fermion Research has released Neutrino-2, a compressed 26.4-billion-parameter reasoning model packaged in a 4.8 GB file. It runs through Fermion’s own software; early testers reported looping, making independent evaluation useful before relying on it.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "tag": "Local AI"
+    },
+    {
+      "section": "BUSINESS · US economy",
+      "title": "Poll finds Americans concerned about economic direction",
+      "summary": "A Gallup poll released December 23 found that 66% of Americans believe economic conditions are worsening, up from 57% just before President Donald Trump began his second term. The result points to weak sentiment in Canada’s largest export market.",
+      "url": "https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/",
+      "tag": "Consumer confidence"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,460.25",
+      "change": "2026-12-24 shortened-session close: up 185.41 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "2026-12-24 shortened-session close: up 52.49 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,187.15",
+      "change": "2026-12-24 shortened-session close: up 158.19 points. Source: https://canadanewsmedia.ca/tsx-closes-up-185-points-christmas-eve/"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision: raised 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "2.4%",
+      "change": "2026-12-14 release: November CPI rose 2.4% year over year, down from 3.1% in October. Source: https://globalnews.ca/news/12191549/consumer-price-index-november-2026/"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-17 · Fortune Sound Club, 147 East Pender Street, Vancouver",
+      "title": "Worakls performs in Chinatown",
+      "description": "Composer and producer Worakls performs at Fortune Sound Club on Sunday evening. The venue lists the show from 7:30 to 10 p.m. and provides a ticket link for anyone planning a night out.",
+      "url": "https://www.fortunesoundclub.com/events/worakls26"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest puts bands and an art market under one roof",
+      "description": "United Fest brings bands to two stages at the Waldorf alongside a local art market. Doors open at 7 p.m. and the show begins at 8; admission options are listed by the ticket seller.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange combines movement workshops and performance",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with demonstrations, workshops, a marketplace and live performances. Saturday admission includes the evening circus showcase, and the ticket seller also lists show-only admission.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The event runs from 4 to 7 p.m., with tickets listed on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings innovators, founders, Nations and technology partners together for panels, workshops and an expo. Its themes include digital futures and critical infrastructure; the organizer lists registration options online.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening starts with networking at 6 p.m. and moves to announcements and presentations at 7. Builders are invited to bring a demo; the organizer plans to announce the theme and speakers.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia prepares a three-course New Year’s Eve dinner",
+      "description": "Dahlia’s year-end menu offers choices including scallops with cauliflower velouté and filet mignon, followed by panna cotta or chocolate-hazelnut torta. The restaurant lists two seating periods and live music; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · The Observatory, Grouse Mountain, North Vancouver",
+      "title": "The Observatory plans a mountaintop tasting menu",
+      "description": "The Observatory is serving a six-course New Year’s Eve menu with seafood, foie gras and a choice of venison or rainbow trout. Reservations include mountain admission from 4 p.m.; dinner seatings begin at 5 and 8:30.",
+      "url": "https://www.grousemountain.com/the-observatory/new-year-s-eve-dinner"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 pairs seven courses with live music",
+      "description": "Notch8’s New Year’s Eve dinner includes seven courses and live music through the evening. The hotel restaurant lists an early seating and a later seating that runs through midnight, with a children’s menu also available.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
