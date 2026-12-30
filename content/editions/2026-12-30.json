@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-30",
+  "status": "published",
+  "intro": "Vancouver police investigations and a New Westminster stabbing lead local coverage. Software releases, security incidents and US economic data follow, alongside market figures and plans for concerts, technical gatherings and New Year’s Eve dining.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-30: 9.1/4.5°C; Moderate rain. 2026-12-31: 6.0/4.0°C; Dense drizzle. 2027-01-01: 5.8/3.9°C; Light drizzle. 2027-01-02: 5.3/3.2°C; Light drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.1,
+    "low": 4.5
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Collectibles shop loses Pokémon cards in Christmas break-in",
+      "summary": "Vancouver police say a Southeast Marine Drive shop lost an estimated $300,000 in Pokémon cards during a Christmas Day break-in, four days after an unsuccessful attempt at the same store. Police have warned other collectibles businesses.",
+      "url": "https://globalnews.ca/news/12209513/vancouver-pokemon-card-theft/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "LOCAL · New Westminster",
+      "title": "Hospital fight follows Boxing Day stabbings",
+      "summary": "A fight broke out at a New Westminster hospital after two men with stab wounds arrived on Boxing Day. Multiple people were arrested after the incident, according to CTV News.",
+      "url": "https://www.youtube.com/watch?v=S6eYYQ7_CRQ",
+      "tag": "Public safety"
+    },
+    {
+      "section": "LOCAL · Road safety",
+      "title": "Pedestrian dies after East Vancouver hit-and-run",
+      "summary": "An 82-year-old man has died after being struck by an SUV while crossing Rupert Street near East Broadway on December 8, police say. The driver was released pending further investigation.",
+      "url": "https://thinkpol.ca/2026/12/29/pedestrian-82-hit-in-east-vancouver-crosswalk-on-dec-8-has-died-driver-released-pending-investigation/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Open-source security",
+      "title": "Ansible Galaxy registry infrastructure breached",
+      "summary": "Security firm Lava says attackers breached production infrastructure for the Ansible Galaxy collection registry using a previously unknown vulnerability. Red Hat took the site offline, and organizations should review the integrity of collections obtained during the affected period.",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "tag": "Supply chain"
+    },
+    {
+      "section": "TECHNOLOGY · Software",
+      "title": "OpenSSH 10.7 arrives with fixes and deprecation notices",
+      "summary": "OpenSSH released version 10.7 on December 28 with bug and security fixes and notices about features slated for future removal. Its maintainers also explain that two differently labelled portable release tarballs are identical.",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Qwen Code adds session controls and managed Git",
+      "summary": "Qwen Code 0.34.0 adds a managed Git engine for its server and controls including session rewind and background forks. The open-source release also improves its agent protocol support, giving developers more ways to manage coding sessions.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · Agent frameworks",
+      "title": "Pydantic AI updates agent security controls",
+      "summary": "Pydantic AI 2.85.0 adds security controls for agents discovered in untrusted repositories, including an approval requirement before running them. The release also records message provenance, giving developers additional context when reviewing agent conversations.",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "tag": "Open source"
+    },
+    {
+      "section": "TECHNOLOGY · Cybersecurity",
+      "title": "Citrix reports breach of device-management cloud service",
+      "summary": "Citrix says attackers accessed its Endpoint Management cloud environment, including service credentials, customer databases and backup data. The company says it patched the cloud service and released a fix for the on-premises XenMobile Server.",
+      "url": "https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys",
+      "tag": "Security"
+    },
+    {
+      "section": "BUSINESS · Housing",
+      "title": "US house prices fall in October",
+      "summary": "US house prices fell 0.6% from September to October on a seasonally adjusted basis, according to the Federal Housing Finance Agency. Prices remained 1.5% higher than a year earlier, as annual growth slowed.",
+      "url": "https://www.fhfa.gov/document/d/hpi/fhfa-hpi-monthly-december-2026",
+      "tag": "US economy"
+    },
+    {
+      "section": "BUSINESS · Trade",
+      "title": "US goods trade deficit widens in November",
+      "summary": "The US goods trade deficit widened to US$162.7 billion in November from US$149.7 billion in October, according to advance Census Bureau figures. Goods exports fell while imports rose, a shift relevant to Canada’s largest trading partner.",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+      "tag": "US economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,533.16",
+      "change": "2026-12-29 regular-session close: up 0.21%. Source: https://www.tsx.com/files/trading/daily-trading-report/Daily_Trading_Report_2026-12-29.pdf"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,393.40",
+      "change": "2026-12-29 regular-session close: down 0.34%. Source: https://app.xinhuanet.com/news/article.html?articleId=2026123057f7b82bcecf46e6b3c4a7f8554bb4ee"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,936.33",
+      "change": "2026-12-29 regular-session close: down 0.61%. Source: https://app.xinhuanet.com/news/article.html?articleId=2026123057f7b82bcecf46e6b3c4a7f8554bb4ee"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "2.4%",
+      "change": "2026-12-14 release: November consumer prices rose 2.4% year over year. Source: https://globalnews.ca/news/12191549/consumer-price-index-november-2026/"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-17 · Fortune Sound Club, 147 East Pender Street, Vancouver",
+      "title": "Worakls brings his orchestra show to Chinatown",
+      "description": "Composer and producer Worakls brings his orchestral show to Fortune Sound Club on Sunday evening. The venue lists the performance from 7:30 to 10 p.m. and links to tickets from its event page.",
+      "url": "https://www.fortunesoundclub.com/events/worakls26"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs independent bands with an art market",
+      "description": "United Fest brings independent music to two stages at the Waldorf alongside a local art market. Doors open at 7 p.m. and the show begins at 8; the ticket seller lists admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange gathers movement and performance communities",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with workshops, demonstrations, a marketplace and live performances. Saturday admission includes an evening circus showcase, and the ticket seller also lists show-only admission.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites people to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The event runs from 4 to 7 p.m.; tickets are listed on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings founders, Nations and technology partners together for panels, workshops and an expo. Its themes include digital futures and critical infrastructure; the organizer lists registration options online.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening opens with networking and continues with announcements and presentations. Builders are invited to bring a demo; the organizer plans to announce the theme and speakers on the registration page.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia prepares a three-course New Year’s Eve dinner",
+      "description": "Dahlia’s year-end menu offers choices including scallops with cauliflower velouté and filet mignon, followed by panna cotta or chocolate-hazelnut torta. The restaurant lists two seating periods and live music; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · The Observatory, Grouse Mountain, North Vancouver",
+      "title": "The Observatory plans a mountaintop tasting menu",
+      "description": "The Observatory is serving a six-course New Year’s Eve menu with seafood, foie gras and a choice of venison or rainbow trout. The restaurant lists optional wine pairings and links to reservations on its event page.",
+      "url": "https://www.grousemountain.com/the-observatory/new-year-s-eve-dinner"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 pairs seven courses with live music",
+      "description": "Notch8’s New Year’s Eve dinner includes seven courses and live music through the evening. The hotel restaurant lists an early seating and a later seating that runs through midnight, with a children’s menu also available.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
