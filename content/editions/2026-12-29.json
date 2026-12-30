@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-29",
+  "status": "published",
+  "intro": "A fresh coastal storm warning and an extended avalanche alert lead today’s local coverage. Elsewhere, developers face security incidents and new coding tools, while federal finances, winter performances and Vancouver gatherings round out the edition.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-29: 9.3/6.2°C; Slight rain. 2026-12-30: 9.1/4.1°C; Moderate rain. 2026-12-31: 6.6/3.4°C; Moderate drizzle. 2027-01-01: 5.6/3.1°C; Moderate drizzle. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 9.3,
+    "low": 6.2
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Backcountry",
+      "title": "Avalanche warning extended through January 4",
+      "summary": "Avalanche Canada and partner agencies extended a special warning across parts of BC’s Interior and western Alberta. Weak layers buried beneath thick slabs can produce dangerous slides, so backcountry users should check regional forecasts and choose terrain carefully.",
+      "url": "https://vancouver.citynews.ca/2026/12/29/bc-interior-special-avalanche-warning/?rssa=&zoom=3",
+      "tag": "Mountain travel"
+    },
+    {
+      "section": "LOCAL · Coastal weather",
+      "title": "Another storm threatens the BC coast",
+      "summary": "Environment Canada warned of another intense coastal storm after holiday winds exceeded 100 kilometres an hour in some places. Storm surge and high tides could bring flooding to South Coast communities, including coastal areas of Metro Vancouver.",
+      "url": "https://globalnews.ca/news/12209118/bc-storm-warning-january-29/",
+      "tag": "Storms"
+    },
+    {
+      "section": "TECHNOLOGY · Cybersecurity",
+      "title": "Google reports theft of Gemini model code",
+      "summary": "Alphabet says an attacker copied code from two Gemini models during an intrusion into a cloud testing environment on December 24 and 25. The company says it blocked the attack and found no unauthorized access to customer, user or training data.",
+      "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/?intcid=CNI-00-10aaa3a",
+      "tag": "Security"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Qwen Code expands managed workspace controls",
+      "summary": "Qwen Code 0.33.1 adds shared local worker capacity for managed workspaces and makes pending questions and approvals visible to their owners. The changes give teams more control over how the open-source coding agent runs tasks.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "TECHNOLOGY · AI infrastructure",
+      "title": "Nvidia outlines broader ambitions in AI models",
+      "summary": "Nvidia chief Jensen Huang has described plans to compete in advanced AI models while expanding recurring revenue from AI hardware services. The strategy would put the chipmaker in closer competition with some companies that buy its computing equipment.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "tag": "AI industry"
+    },
+    {
+      "section": "TECHNOLOGY · Data security",
+      "title": "Rogers reports breach of customer-support system",
+      "summary": "Rogers says attackers targeted a system used to support internet and television customers in Ontario, New Brunswick and Newfoundland. The company said payment-card information was not exposed; affected customers should be alert to impersonation attempts.",
+      "url": "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach",
+      "tag": "Telecommunications"
+    },
+    {
+      "section": "TECHNOLOGY · Agent security",
+      "title": "Mistral discloses incident affecting Vibe sandboxes",
+      "summary": "Mistral has notified affected customers about a security incident involving environments used by its Vibe agents. The company says it revoked stolen credentials and decommissioned affected sandboxes, but could not confirm precisely what data had been present.",
+      "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
+      "tag": "AI security"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Dexmal releases an open robot-control model",
+      "summary": "Dexmal has released weights and inference code for DM1-Flash, a five-billion-parameter model combining visual-language reasoning with robot control. Its physical-robot results are internally reported, while the release gives outside researchers a starting point for testing.",
+      "url": "https://shiftainews.com/archive/",
+      "tag": "Open models"
+    },
+    {
+      "section": "BUSINESS · Federal finances",
+      "title": "Federal deficit narrows over seven months",
+      "summary": "Canada’s federal deficit narrowed to about $10.97 billion in the first seven months of the fiscal year, from $18.37 billion a year earlier. Revenue rose 6.5%, outpacing growth in program expenses, according to finance ministry figures.",
+      "url": "https://internationalfinance.com/economy/canadas-gdp-growth-slows-as-contraction-forecast-raises-concerns-over-economic-outlook/",
+      "tag": "Public finances"
+    },
+    {
+      "section": "BUSINESS · Interest rates",
+      "title": "Investors await details of the Fed’s December decision",
+      "summary": "The US Federal Reserve’s December meeting minutes are due Wednesday after policymakers raised their target rate to a range of 4.00% to 4.25%. The account will offer more detail on the inflation and employment considerations behind the decision.",
+      "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+      "tag": "US economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,418.97",
+      "change": "2026-12-28 regular-session close: down 11.96 points. Source: https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision: increased by 0.25 percentage points. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "2.4%",
+      "change": "2026-12-14 release: November consumer prices rose 2.4% year over year. Source: https://globalnews.ca/news/12191549/consumer-price-index-november-2026/"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-17 · Fortune Sound Club, 147 East Pender Street, Vancouver",
+      "title": "Worakls plays Fortune Sound Club",
+      "description": "Composer and producer Worakls brings his orchestral show to the Chinatown venue on Sunday evening. Fortune Sound Club lists the performance from 7:30 to 10 p.m. and links to tickets from its event page.",
+      "url": "https://www.fortunesoundclub.com/events/worakls26"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest combines bands and an art market",
+      "description": "United Fest brings independent bands to two stages at the Waldorf, with a local art market alongside the music. Doors open at 7 p.m. and the show begins at 8; the ticket seller lists admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange brings movement and performance to the PNE",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with workshops, demonstrations, a marketplace and live performances. Saturday admission includes an evening circus showcase, while the ticket seller also lists show-only admission.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites people to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The event runs from 4 to 7 p.m.; tickets are listed on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings innovators, founders, Nations and technology partners together for panels, workshops and an expo. Its themes include digital futures and critical infrastructure; the organizer lists registration options online.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening starts with networking at 6 p.m. and moves to announcements and presentations at 7. Builders are invited to bring a demo; the organizer plans to announce the theme and speakers.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia prepares a three-course New Year’s Eve dinner",
+      "description": "Dahlia’s year-end menu offers choices including scallops with cauliflower velouté and filet mignon, followed by panna cotta or chocolate-hazelnut torta. The restaurant lists two seating periods and live music; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · The Observatory, Grouse Mountain, North Vancouver",
+      "title": "The Observatory plans a mountaintop tasting menu",
+      "description": "The Observatory is serving a six-course New Year’s Eve menu with seafood, foie gras and a choice of venison or rainbow trout. The restaurant lists optional wine pairings and links to reservations on its event page.",
+      "url": "https://www.grousemountain.com/the-observatory/new-year-s-eve-dinner"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 pairs seven courses with live music",
+      "description": "Notch8’s New Year’s Eve dinner includes seven courses and live music through the evening. The hotel restaurant lists an early seating and a later seating that runs through midnight, with a children’s menu also available.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/new-years-eve-dinner/"
+    }
+  ],
+  "watchers": []
+}
