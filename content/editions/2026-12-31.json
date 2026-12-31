@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-31",
+  "status": "published",
+  "intro": "Transit police are seeking bus-fire witnesses as Burnaby households prepare for a utility billing change. New open models, robotics research and US Federal Reserve minutes join market figures and plans for Vancouver’s winter gatherings.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2026-12-31: 7.1/4.1°C; Dense drizzle. 2027-01-01: 5.8/2.7°C; Light drizzle. 2027-01-02: 4.4/2.6°C; Slight rain. 2027-01-03: 5.4/2.1°C; Slight snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.1,
+    "low": 4.1
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Transit",
+      "title": "Transit police seek witnesses after bus fire",
+      "summary": "Metro Vancouver Transit Police are seeking witnesses after a route 211 bus caught fire on December 26 while heading to Phibbs Exchange. Investigators also want dashcam footage from part of the Vancouver route between 6 and 6:30 p.m.",
+      "url": "https://transitpolice.ca/news-posts/transit-police-seek-publics-assistance-in-bus-fire/",
+      "tag": "North Vancouver"
+    },
+    {
+      "section": "LOCAL · Municipal services",
+      "title": "Burnaby moves sewer tax onto utility bills",
+      "summary": "Burnaby property owners will pay the sewer parcel tax through their utility bills in 2027, while residential garbage fees also rise. Owners who defer property taxes or have a mortgage company pay them must now pay the sewer charge themselves.",
+      "url": "https://vancouvercurrent.ca/story/burnaby-moves-sewer-parcel-tax-to-2027-utility-bills/",
+      "tag": "Burnaby"
+    },
+    {
+      "section": "LOCAL · Student aid",
+      "title": "Private-college students await loan review",
+      "summary": "BC has restored student-loan payments at 185 private post-secondary locations while continuing a review prompted by reported financial irregularities. A college association estimated that 80 institutions remained affected; students can check their status with their college and StudentAid BC.",
+      "url": "https://vancouvercurrent.ca/story/bc-private-college-student-loan-freeze-fraud-review-december-2026/",
+      "tag": "Education"
+    },
+    {
+      "section": "TECHNOLOGY · Privacy",
+      "title": "Anthropic disables Claude desktop data collection",
+      "summary": "Anthropic disabled a component of the Claude desktop app that collected device information without warning users, Swedish outlet Omni reports. The component drew scrutiny after its discovery; the report says an update switched it off on Monday.",
+      "url": "https://omni.se/efter-anonymt-tips-anthropic-slutade-samla-in-data/a/3B6AVX",
+      "tag": "AI software"
+    },
+    {
+      "section": "TECHNOLOGY · Local models",
+      "title": "OpenBMB releases MiniCPM-o 5.5 weights",
+      "summary": "OpenBMB has published weights and deployment guides for MiniCPM-o 5.5, a model designed to process live audio and video while speaking and using tools. The release lets developers investigate the system’s real-time capabilities and local deployment requirements.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "tag": "Open models"
+    },
+    {
+      "section": "TECHNOLOGY · Robotics",
+      "title": "Xiaomi describes a generalist robot model",
+      "summary": "Xiaomi Robotics has published a technical description of XR-2, its model for transferring skills across robot tasks. The team reports factory and household demonstrations and says it plans to release the model and offer API access later.",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "tag": "Research"
+    },
+    {
+      "section": "TECHNOLOGY · AI security",
+      "title": "Open-weight model leads a simulated security benchmark",
+      "summary": "A security benchmark placed DeepSeek’s open-weight V4.1 Flash model ahead of other tested models on simulated tasks, according to TechRadar. Scores varied substantially between runs, so the result should not be treated as a universal measure of performance.",
+      "url": "https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack",
+      "tag": "AI evaluation"
+    },
+    {
+      "section": "BUSINESS · Interest rates",
+      "title": "Fed minutes show concern about persistent inflation",
+      "summary": "Minutes of the US Federal Reserve’s December meeting show officials weighing persistent inflation and the prospect of further rate increases. Almost all participants judged that additional increases would likely be appropriate under their baseline outlooks, though future decisions depend on economic conditions.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "tag": "US economy"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P/TSX Composite",
+      "value": "35,318.87",
+      "change": "2026-12-30 regular-session close: down 214.29 points. Source: https://canadanewsmedia.ca/tsx-closes-down-214-points-miners-energy/"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,331.44",
+      "change": "2026-12-30 regular-session close: down 61.96 points. Source: https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,729.82",
+      "change": "2026-12-30 regular-session close: down 206.51 points. Source: https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "2.4%",
+      "change": "2026-12-14 release: November consumer prices rose 2.4% year over year. Source: https://globalnews.ca/news/12191549/consumer-price-index-november-2026/"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year at the Orpheum",
+      "description": "The New Year’s concert brings singers, dancers and an orchestra together for waltzes, overtures, arias and duets. The afternoon performance begins at 2:30 p.m., and the concert page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs bands with an art market",
+      "description": "United Fest brings independent music to two stages at the Waldorf alongside a local art market. Doors open at 7 p.m. and the show begins at 8; the ticket seller lists admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange gathers movement and performance communities",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with workshops, demonstrations, a marketplace and live performances. Saturday admission includes an evening circus showcase, and the ticket seller also lists show-only admission.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites people to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The event runs from 4 to 7 p.m.; tickets are listed on the organizer’s page.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, 7551 Westminster Highway, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings founders, Nations and technology partners together for panels, workshops and an expo. Its themes include digital futures and critical infrastructure; the organizer lists registration options online.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI community meets at the Space Centre",
+      "description": "BC + AI’s community evening opens with networking and continues with announcements and presentations. Builders are invited to bring a demo; the organizer plans to announce the theme and speakers on the registration page.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2026-12-31 · Dahlia, AZUR Legacy Collection Hotel, Vancouver",
+      "title": "Dahlia prepares a three-course New Year’s Eve dinner",
+      "description": "Dahlia’s year-end menu offers choices including scallops with cauliflower velouté and filet mignon, followed by panna cotta or chocolate-hazelnut torta. The restaurant lists two seating periods and live music; prepayment is required.",
+      "url": "https://dahlia-restaurant.ca/festive-dining/"
+    },
+    {
+      "date": "2026-12-31 · The Observatory, Grouse Mountain, North Vancouver",
+      "title": "The Observatory plans a mountaintop tasting menu",
+      "description": "The Observatory is serving a six-course New Year’s Eve menu with seafood, foie gras and a choice of venison or rainbow trout. The restaurant lists optional wine pairings and links to reservations on its event page.",
+      "url": "https://www.grousemountain.com/the-observatory/new-year-s-eve-dinner"
+    },
+    {
+      "date": "2026-12-31 · Notch8, Fairmont Hotel Vancouver",
+      "title": "Notch8 pairs seven courses with live music",
+      "description": "Notch8’s New Year’s Eve dinner includes seven courses and live music through the evening. The hotel restaurant lists an early seating and a later seating that runs through midnight, with a children’s menu also available.",
+      "url": "https://www.fairmont-hotel-vancouver.com/events/new-years-eve-dinner/"
+    },
+    {
+      "date": "2027-01-22 · Gastown, Vancouver",
+      "title": "Punk Rock Pastries joins a mystery dinner series",
+      "description": "Vancouver Mysteries and Burnaby bakery Punk Rock Pastries are collaborating on six catered Murder is a Drag dining experiences during Dine Out Vancouver, from January 22 to February 7. The organizer asks guests to submit food selections before their show.",
+      "url": "https://vancouvermysteries.com/punk-rock-pastries-collab/"
+    }
+  ],
+  "watchers": []
+}
