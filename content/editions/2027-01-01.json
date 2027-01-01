@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-01",
+  "status": "published",
+  "intro": "A bridge climb briefly stopped Lions Gate traffic, while new US tariffs confront Canadian exporters. Virginia has declared a cyber emergency, and Vancouver’s winter calendar offers concerts, technical gatherings and special dining experiences.",
+  "weather": {
+    "title": "Vancouver four-day forecast",
+    "summary": "2027-01-01: 7.8/3.4°C; Overcast. 2027-01-02: 6.3/2.7°C; Moderate rain. 2027-01-03: 5.2/2.3°C; Slight snow showers. 2027-01-04: 5.9/1.9°C; Moderate snowfall. Source: https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FVancouver&forecast_days=4",
+    "high": 7.8,
+    "low": 3.4
+  },
+  "stories": [
+    {
+      "section": "LOCAL · Public safety",
+      "title": "Bridge climb halts Lions Gate traffic",
+      "summary": "Vancouver police say two 18-year-olds climbed the Lions Gate Bridge cables Wednesday night, prompting officers to stop traffic in both directions. Police say the pair climbed down after seeing emergency lights and were fined.",
+      "url": "https://vpd.ca/news/2026/12/31/traffic-halted-as-teens-ticketed-for-climbing-lions-gate-bridge/",
+      "tag": "Vancouver"
+    },
+    {
+      "section": "TECHNOLOGY · Cybersecurity",
+      "title": "Virginia declares a cyber emergency",
+      "summary": "Virginia’s governor declared a state of emergency in response to cyber threats and attacks affecting state agencies. The order authorizes emergency procurement and activates National Guard members to support cybersecurity operations and recovery.",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "tag": "Security"
+    },
+    {
+      "section": "TECHNOLOGY · Coding agents",
+      "title": "Qwen Code adds workspace delegation and isolation",
+      "summary": "Qwen Code 0.35.1 adds cross-workspace session delegation and an opt-in Linux read-only isolation option. The open-source coding agent also gains workflow previews, giving developers more ways to inspect and control tasks before they run.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "tag": "Developer tools"
+    },
+    {
+      "section": "BUSINESS · Commodities",
+      "title": "US tariff on refined copper begins",
+      "summary": "A 15% US tariff on refined copper imports takes effect January 1 and is scheduled to rise to 30% in 2028. The measure matters to Canadian exporters: the United States bought more than 99% of Canada’s refined copper exports in 2024.",
+      "url": "https://toronto.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+      "tag": "Trade"
+    },
+    {
+      "section": "BUSINESS · Regulation",
+      "title": "Federal departments face a business-cost savings rule",
+      "summary": "A federal cabinet directive taking effect December 31 requires departments to identify $2 in savings for businesses for each $1 in new regulatory costs. Estimates accompanying proposed rules will describe anticipated savings, rather than savings already realized.",
+      "url": "https://www.themiddleground.ca/stories/daily-brief-2026-12-31",
+      "tag": "Canadian business"
+    }
+  ],
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,265.61",
+      "change": "2026-12-31 regular-session close: down 65.83 points. Source: https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,493.17",
+      "change": "2026-12-31 regular-session close: down 236.65 points. Source: https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+    },
+    {
+      "name": "Bank of Canada policy rate",
+      "value": "2.75%",
+      "change": "2026-12-15 published remarks on the December 9 policy decision. Source: https://www.bis.org/speeches/20261215-monetary-policy-decision.pdf"
+    },
+    {
+      "name": "Canadian inflation",
+      "value": "2.4%",
+      "change": "2026-12-14 release: November consumer prices rose 2.4% year over year. Source: https://globalnews.ca/news/12191549/consumer-price-index-november-2026/"
+    },
+    {
+      "name": "Recession indicator: Canadian GDP",
+      "value": "−0.1% preliminary",
+      "change": "2026-12-23 release: advance November monthly GDP estimate, subject to revision. Source: https://toronto.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01 · Orpheum, Vancouver",
+      "title": "Salute to Vienna opens the year",
+      "description": "The New Year’s concert brings orchestral music and a Viennese celebration to the Orpheum at 2:30 p.m. The performance runs approximately two hours with an intermission; the orchestra’s page links to tickets.",
+      "url": "https://www.vancouversymphony.ca/event/salute-to-vienna-new-years-concert/"
+    },
+    {
+      "date": "2027-01-23 · The Waldorf, 1489 East Hastings Street, Vancouver",
+      "title": "United Fest pairs bands with an art market",
+      "description": "United Fest brings independent bands to two stages at the Waldorf alongside a local art market. Doors open at 7 p.m. and the show starts at 8; the ticket page lists admission options.",
+      "url": "https://www.vtix.com/united-fest/6140/"
+    },
+    {
+      "date": "2027-01-30 · PNE Forum, Vancouver",
+      "title": "Exchange brings performance and workshops together",
+      "description": "The Exchange Movement & Performance Summit runs January 30 and 31 with workshops, demonstrations, a marketplace and live performances. Saturday includes an evening circus show, and the ticket seller lists several admission options.",
+      "url": "https://www.ticketleader.ca/events/detail/exchange-summit"
+    }
+  ],
+  "meetups": [
+    {
+      "date": "2027-01-08 · FriendsQuarters, 116 West Hastings Street, Vancouver",
+      "title": "AI Happy Hour returns downtown",
+      "description": "BC + AI invites attendees to bring a question or a half-built project to its Friday gathering at FriendsQuarters. The session runs from 4 to 7 p.m.; the organizer’s ticket includes one drink.",
+      "url": "https://luma.com/ahh-fq-2027-01"
+    },
+    {
+      "date": "2027-01-26 · Sheraton Vancouver Airport Hotel, Richmond",
+      "title": "Indigenous Tech Conference opens in Richmond",
+      "description": "The three-day Indigenous Tech Conference brings founders, Nations and technology partners together around digital futures, Indigenous innovation and critical infrastructure. The organizer lists full-conference and opening-day registration options.",
+      "url": "https://luma.com/IITC"
+    },
+    {
+      "date": "2027-01-27 · H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver",
+      "title": "Vancouver AI meets at the Space Centre",
+      "description": "BC + AI’s community evening starts with networking and continues with announcements and presentations. The organizer plans to announce the speakers and theme on the registration page; the gathering runs from 6 to 10 p.m.",
+      "url": "https://luma.com/vanai-2027-01?cta_id=vancouver-ai-upcoming-rsvp"
+    }
+  ],
+  "dining": [
+    {
+      "date": "2027-01-21 · Le Crocodile, 909 Burrard Street, Vancouver",
+      "title": "Le Crocodile hosts a New York chef collaboration",
+      "description": "Chef Rob Feenie welcomes New York chef Gabriel Kreuther for a one-night World Chef Exchange dinner at Le Crocodile. The Dine Out Vancouver listing sets the collaboration for 6 p.m. and provides event details.",
+      "url": "https://www.dineoutvancouver.com/event/vancouver-world-chef-exchange-%7C-new-york-city/24624/"
+    },
+    {
+      "date": "2027-01-21 · Dageraad Brewing, 3191 Thunderbird Crescent, Burnaby",
+      "title": "Paella Guys plans long-table dinners",
+      "description": "Paella Guys and Dageraad Brewing are hosting family-style, six-course dinners on selected evenings through February 7, with live music and paella. The organizers say dietary restrictions cannot be accommodated for this menu.",
+      "url": "https://www.dineoutvancouver.com/event/paella-guys-x-dageraad%3A-live-the-paella-experience-long-table-dinner/24600/"
+    },
+    {
+      "date": "2027-01-23 · UCHU Cevicheria & Raw Bar, 158 East Pender Street, Vancouver",
+      "title": "UCHU offers ceviche and pisco sour sessions",
+      "description": "Chef Ricardo Valverde guides guests through ceviche and pisco sour preparation at UCHU’s raw bar. Sessions are also scheduled for January 30 and February 6, with ten seats per session and tickets linked from the listing.",
+      "url": "https://www.dineoutvancouver.com/event/uchu-cevicheria-%26-raw-bar-presents%3A-seasonal-ceviche-%26-pisco-sours/24606/"
+    }
+  ],
+  "watchers": []
+}
